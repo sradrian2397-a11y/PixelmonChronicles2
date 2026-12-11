@@ -238,6 +238,7 @@
             .day-info {
                 padding-left: 10px;
                 padding-right: 5px;
+                min-width: 0;
 
                 h4 {
                     font-size: 0.95rem;
@@ -251,12 +252,14 @@
             }
 
             .day-action {
-                min-width: 85px;
+                min-width: 0;
+                flex-shrink: 0;
 
                 button, span {
-                    padding: 6px 10px;
-                    font-size: 0.7rem;
-                    gap: 4px;
+                    padding: 5px 8px;
+                    font-size: 0.65rem;
+                    gap: 3px;
+                    white-space: nowrap;
                 }
             }
         }
