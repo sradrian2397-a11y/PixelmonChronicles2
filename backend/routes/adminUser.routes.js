@@ -1,6 +1,7 @@
 import { Router } from 'express';
 import { getUsers, updateUser, deleteUser } from '../controllers/adminUser.controller.js';
 import { verifyToken, verifyAdmin } from '../middlewares/auth.middleware.js';
+import { validateInt, validateText } from '../middlewares/validate.middleware.js';
 
 const router = Router();
 
@@ -9,6 +10,6 @@ router.use(verifyToken, verifyAdmin);
 
 router.get('/', getUsers);
 router.post('/update', updateUser);
-router.delete('/:id/:username', deleteUser);
+router.delete('/:id/:username', validateInt('id'), validateText('username', 50), deleteUser);
 
 export default router;
