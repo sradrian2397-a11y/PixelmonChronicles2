@@ -7,6 +7,9 @@ import { CgPokemon } from "react-icons/cg";
 import { TbBrandMinecraft } from "react-icons/tb";
 import { RiAdminFill } from "react-icons/ri";
 import { FiLogOut } from "react-icons/fi";
+import axios from 'axios';
+import { ENV } from '../utils/env.js';
+
 
 export default function Navbar() {
     const navigate = useNavigate();
@@ -46,11 +49,16 @@ export default function Navbar() {
         return () => document.removeEventListener('mousedown', handleClickOutside);
     }, [menuOpen]);
 
-    const handleLogout = () => {
-        localStorage.removeItem('token');
+    const handleLogout = async () => {
+        try {
+            await axios.post(`${ENV.REACT_APP_BACKEND_URL}/api/auth/logout`, {}, { withCredentials: true });
+        } catch (e) {
+            console.error('Error al cerrar sesión:', e);
+        }
         localStorage.removeItem('user');
         navigate('/login');
     };
+
 
     const toggleMenu = () => setMenuOpen(!menuOpen);
     const closeMenu = () => setMenuOpen(false);

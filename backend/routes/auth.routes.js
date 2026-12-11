@@ -1,9 +1,11 @@
 import { Router } from 'express';
-import { login } from '../controllers/auth.controller.js';
+import { login, logout, me } from '../controllers/auth.controller.js';
+import { verifyToken } from '../middlewares/auth.middleware.js';
 
 const router = Router();
 
-// Ruta POST: http://localhost:3020/api/auth/login
 router.post('/login', login);
+router.post('/logout', logout);
+router.get('/me', verifyToken, me);
 
 export default router;

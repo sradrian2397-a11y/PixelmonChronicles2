@@ -16,9 +16,8 @@ function Footer() {
 
 // Hook de Autenticación REAL (Lee desde el localStorage)
 function useAuth() {
-  const token = localStorage.getItem('token');
   const userString = localStorage.getItem('user');
-  
+
   let user = null;
   try {
     if (userString) {
@@ -29,7 +28,7 @@ function useAuth() {
   }
 
   return {
-    isAuthenticated: !!token, // Es true si el token existe
+    isAuthenticated: !!user,
     user: user,
     loading: false
   };

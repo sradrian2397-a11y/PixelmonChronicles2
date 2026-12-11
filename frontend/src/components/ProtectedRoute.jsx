@@ -1,14 +1,25 @@
 import { Navigate } from 'react-router-dom';
+import { useEffect, useState } from 'react';
+import axios from 'axios';
+import { ENV } from '../utils/env.js';
 
 export default function ProtectedRoute({ children }) {
-    // Buscamos el token en el localStorage
-    const token = localStorage.getItem('token');
-    
-    // Si no hay token, lo mandamos de vuelta al login
-    if (!token) {
+    const [status, setStatus] = useState('checking');
+
+    useEffect(() => {
+        // La cookie httpOnly viaja sola; el backend valida la sesión
+        axios.get(`${ENV.REACT_APP_BACKEND_URL}/api/auth/me`, { withCredentials: true })
+            .then(() => setStatus('ok'))
+            .catch(() => setStatus('denied'));
+    }, []);
+
+    if (status === 'checking') {
+        return <div className="App layout-ct"><p>Cargando...</p></div>;
+    }
+
+    if (status === 'denied') {
         return <Navigate to="/login" replace />;
     }
 
-    // Si hay token, lo dejamos pasar a la página que quería ver
     return children;
 }

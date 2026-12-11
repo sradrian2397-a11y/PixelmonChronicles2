@@ -1,4 +1,6 @@
 import React, { createContext, useState, useContext, useEffect } from 'react';
+import axios from 'axios';
+import { ENV } from '../utils/env.js';
 
 const AuthContext = createContext();
 
@@ -14,47 +16,41 @@ export const AuthProvider = ({ children }) => {
     const [user, setUser] = useState(null);
     const [loading, setLoading] = useState(true);
     const [isAuthenticated, setIsAuthenticated] = useState(false);
-    const SESSION_DURATION = 7 * 24 * 60 * 60 * 1000; // 7 días en milisegundos
 
-    // Cargar usuario del localStorage al iniciar
+    // Al arrancar, preguntamos al backend si hay sesión válida
     useEffect(() => {
-        const storedUser = localStorage.getItem('user');
-        if (storedUser) {
-            try {
-                const userData = JSON.parse(storedUser);
-                setUser(userData);
+        axios.get(`${ENV.REACT_APP_BACKEND_URL}/api/auth/me`, { withCredentials: true })
+            .then((response) => {
+                setUser(response.data.user);
                 setIsAuthenticated(true);
-            } catch (error) {
-                console.error('Error al parsear usuario:', error);
+                localStorage.setItem('user', JSON.stringify(response.data.user));
+            })
+            .catch(() => {
+                setUser(null);
+                setIsAuthenticated(false);
                 localStorage.removeItem('user');
-            }
-        }
-        setLoading(false);
+            })
+            .finally(() => setLoading(false));
     }, []);
 
-    // Función de login
     const login = (userData) => {
-        const expiresAt = Date.now() + SESSION_DURATION;
-
-        const authData = {
-            user: userData,
-            expiresAt: expiresAt
-        };
-
         setUser(userData);
         setIsAuthenticated(true);
-        localStorage.setItem('user', JSON.stringify(authData));
+        localStorage.setItem('user', JSON.stringify(userData));
     };
 
-    // Función de logout
-    const logout = () => {
+    const logout = async () => {
+        try {
+            await axios.post(`${ENV.REACT_APP_BACKEND_URL}/api/auth/logout`, {}, { withCredentials: true });
+        } catch (e) {
+            console.error('Error al cerrar sesión:', e);
+        }
         setUser(null);
         setIsAuthenticated(false);
         localStorage.removeItem('user');
-        window.location.href = '/';
+        window.location.href = '/login';
     };
 
-    // Verificar si el usuario tiene un rol específico
     const hasRole = (role) => {
         return user?.rol === role;
     };

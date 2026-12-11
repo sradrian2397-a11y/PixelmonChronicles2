@@ -30,7 +30,6 @@ export default function FormLogin() {
                 }
             );
 
-            localStorage.setItem('token', response.data.token);
             localStorage.setItem('user', JSON.stringify(response.data.user));
             window.location.href = '/';
             return response.data;
@@ -88,7 +87,7 @@ export default function FormLogin() {
                     {/* --- ENCABEZADO (FUERA DE LA COLUMNA) --- */}
                     <div className="header-container">
                         <div className="logo-title-wrapper">
-                            <img className="logo-icon" src="/img/icono.png" alt="Icono Pixelmon" />
+                            <img className="logo-icon" src="/img/ui/logo.webp" alt="Icono Pixelmon" />
                             <h1 className="main-title">PIXELMON CHRONICLES 2</h1>
                         </div>
                     </div>
