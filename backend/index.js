@@ -3,7 +3,7 @@ import cors from 'cors';
 import dotenv from 'dotenv';
 import http from 'http';
 import helmet from 'helmet';
-import rateLimit from 'express-rate-limit';
+import { rateLimit, ipKeyGenerator } from 'express-rate-limit';
 import cookieParser from 'cookie-parser';
 import { Server } from 'socket.io';
 import authRoutes from './routes/auth.routes.js';
@@ -52,7 +52,7 @@ app.use(express.json({ limit: '1mb' }));
 app.use(cookieParser());
 
 // IP real del cliente (Cloudflare la envía en esta cabecera)
-const clientIp = (req) => req.headers['cf-connecting-ip'] || req.ip;
+const clientIp = (req) => ipKeyGenerator(req.headers['cf-connecting-ip'] || req.ip);
 
 // Límite general de la API
 const apiLimiter = rateLimit({
