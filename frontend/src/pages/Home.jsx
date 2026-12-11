@@ -104,7 +104,7 @@ function Home() {
         {/* FILA 2 */}
         <div className='row'>
           
-          <div className='col-12 col-md-9 mb-3 mb-md-0'>
+          <div className='col-12 col-lg-9 mb-3 mb-lg-0'>
             <div className='menu-row p-4 h-100 streak-container'>
               
               {/* CABECERA DE LA RACHA */}
@@ -155,7 +155,7 @@ function Home() {
             </div>
           </div>
 
-          <div className='col-12 col-md-3'>
+          <div className='col-12 col-lg-3'>
             <div className='menu-row right p-4 h-100'>
               <GachaPanel />
             </div>

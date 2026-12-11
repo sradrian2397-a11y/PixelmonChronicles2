@@ -238,13 +238,17 @@
 
 /* --- AJUSTES RESPONSIVE PARA EL GACHA --- */
 @media (max-width: 991px) {
-    /* Cuando el Gacha está debajo de la racha (móvil/tablet), lo ponemos en cuadrícula 2x2 */
     .gacha-buttons {
         display: grid !important;
-        grid-template-columns: 1fr 1fr; /* 2 columnas */
+        grid-template-columns: 1fr 1fr;
         gap: 10px !important;
+
+        .gacha-btn {
+            min-width: 0;
+        }
     }
 }
+
 
 @media (max-width: 400px) {
     /* En móviles muy pequeños, 1 columna */
@@ -253,16 +257,28 @@
     }
 }
 
-/* Estilos generales para evitar que el texto se rompa */
+/* Estilos generales para evitar que el texto desborde */
 .gacha-btn {
+    min-width: 0;
+    overflow: hidden;
+
     .btn-text {
-        span { 
-            font-size: 1rem; 
-            white-space: nowrap; /* Evita que "GACHA 1" se parta en dos líneas */
+        min-width: 0;
+        flex: 1;
+
+        span {
+            font-size: 1rem;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            max-width: 100%;
         }
-        small { 
-            font-size: 0.75rem; 
-            white-space: nowrap; 
+        small {
+            font-size: 0.75rem;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            max-width: 100%;
         }
     }
 }
