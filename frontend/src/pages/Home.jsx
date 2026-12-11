@@ -15,11 +15,8 @@ function Home() {
   useEffect(() => {
     const fetchStreakData = async () => {
       try {
-        const token = localStorage.getItem('token');
-        if (!token) return; 
-
         const response = await axios.get(`${ENV.REACT_APP_BACKEND_URL}/api/streak`, {
-          headers: { Authorization: `Bearer ${token}` }
+          withCredentials: true
         });
         
         setCurrentStreak(response.data.currentStreak);
@@ -28,7 +25,6 @@ function Home() {
       } catch (error) {
         console.error("Error cargando racha:", error);
         if(error.response?.status === 401) {
-            localStorage.removeItem('token');
             window.location.href = '/login';
         }
       } finally {
@@ -46,10 +42,9 @@ function Home() {
   // 2. FUNCIÓN PARA RECLAMAR
   const handleClaim = async (dayToClaim) => {
     try {
-      const token = localStorage.getItem('token');
-      const response = await axios.post(`${ENV.REACT_APP_BACKEND_URL}/api/streak/claim`, 
+      const response = await axios.post(`${ENV.REACT_APP_BACKEND_URL}/api/streak/claim`,
         { dayToClaim },
-        { headers: { Authorization: `Bearer ${token}` } }
+        { withCredentials: true }
       );
       
       setClaimedRewards(response.data.claimedRewards);

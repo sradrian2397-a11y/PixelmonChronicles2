@@ -17,14 +17,12 @@ export default function GachaPanel() {
     const isRollingRef = useRef(false);
 
     useEffect(() => {
-        const fetchKeys = async () => {
+                const fetchKeys = async () => {
             try {
-                const token = localStorage.getItem('token');
-                if (!token) return;
-
                 const res = await axios.get(`${ENV.REACT_APP_BACKEND_URL}/api/gacha/keys`, {
-                    headers: { Authorization: `Bearer ${token}` }
+                    withCredentials: true
                 });
+
                 setKeys(res.data);
             } catch (error) {
                 console.error("Error cargando llaves:", error);
@@ -49,11 +47,9 @@ export default function GachaPanel() {
         setRollId(prev => prev + 1);
 
         try {
-            const token = localStorage.getItem('token');
-            
-            const res = await axios.post(`${ENV.REACT_APP_BACKEND_URL}/api/gacha/roll`, 
-                { keyType }, 
-                { headers: { Authorization: `Bearer ${token}` } }
+            const res = await axios.post(`${ENV.REACT_APP_BACKEND_URL}/api/gacha/roll`,
+                { keyType },
+                { withCredentials: true }
             );
 
             const realItem = res.data.item;
