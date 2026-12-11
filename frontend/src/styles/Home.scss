@@ -270,13 +270,29 @@
     .streak-container {
         .streak-row {
             .day-info {
+                h4 {
+                    display: none;
+                }
                 p {
                     display: none;
+                }
+            }
+
+            .day-action {
+                min-width: 0;
+                flex-shrink: 0;
+
+                button, span {
+                    padding: 6px 10px;
+                    font-size: 0.7rem;
+                    gap: 4px;
+                    white-space: nowrap;
                 }
             }
         }
     }
 }
+
 
 /* --- LISTADO DE MODS / NORMAS --- */
 .mods-list-container {

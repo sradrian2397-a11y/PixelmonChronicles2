@@ -13,7 +13,6 @@ export default function AdminStreak() {
 
     const fetchRewards = async () => {
         try {
-            const token = localStorage.getItem('token');
             const res = await axios.get(`${ENV.REACT_APP_BACKEND_URL}/api/streak`, {
                 withCredentials: true
             });
@@ -86,7 +85,6 @@ export default function AdminStreak() {
         }
 
         try {
-            const token = localStorage.getItem('token');
             await axios.post(`${ENV.REACT_APP_BACKEND_URL}/api/streak/manage`, {
                 ...formData,
                 reward_data: finalJson
@@ -102,7 +100,6 @@ export default function AdminStreak() {
 
     const confirmDelete = async () => {
         try {
-            const token = localStorage.getItem('token');
             await axios.delete(`${ENV.REACT_APP_BACKEND_URL}/api/streak/manage/${deleteTarget}`, {
                 withCredentials: true
             });

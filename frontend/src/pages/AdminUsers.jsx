@@ -15,7 +15,6 @@ export default function AdminUsers() {
 
     const fetchUsers = async () => {
         try {
-            const token = localStorage.getItem('token');
             const res = await axios.get(`${ENV.REACT_APP_BACKEND_URL}/api/admin/users`, {
                 withCredentials: true
             });
@@ -37,7 +36,6 @@ export default function AdminUsers() {
     const handleSave = async (e) => {
         e.preventDefault();
         try {
-            const token = localStorage.getItem('token');
             await axios.post(`${ENV.REACT_APP_BACKEND_URL}/api/admin/users/update`, formData, {
                 withCredentials: true
             });
@@ -50,7 +48,6 @@ export default function AdminUsers() {
 
     const confirmDelete = async () => {
         try {
-            const token = localStorage.getItem('token');
             await axios.delete(`${ENV.REACT_APP_BACKEND_URL}/api/admin/users/${deleteTarget.id}/${deleteTarget.username}`, {
                 withCredentials: true
             });

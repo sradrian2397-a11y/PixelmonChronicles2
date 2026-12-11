@@ -29,7 +29,6 @@ export default function AdminImages() {
 
     const fetchImages = useCallback(async () => {
         try {
-            const token = localStorage.getItem('token');
             const res = await axios.get(`${ENV.REACT_APP_BACKEND_URL}/api/upload/${category}`, {
                 withCredentials: true
             });
@@ -52,7 +51,6 @@ export default function AdminImages() {
         if (customName) formData.append('customName', customName);
 
         try {
-            const token = localStorage.getItem('token');
             await axios.post(`${ENV.REACT_APP_BACKEND_URL}/api/upload`, formData, {
                 headers: { 'Content-Type': 'multipart/form-data' }, withCredentials: true
             });
@@ -92,7 +90,6 @@ export default function AdminImages() {
         }
 
         try {
-            const token = localStorage.getItem('token');
             await axios.put(`${ENV.REACT_APP_BACKEND_URL}/api/upload/replace/${category}/${editTarget}`, formData, {
                 headers: { 'Content-Type': 'multipart/form-data' }, withCredentials: true
             });
@@ -112,7 +109,6 @@ export default function AdminImages() {
         setIsLoading(true);
         setConvertError('');
         try {
-            const token = localStorage.getItem('token');
             await axios.put(`${ENV.REACT_APP_BACKEND_URL}/api/upload/convert/${category}/${convertTarget}`, {}, {
                 withCredentials: true
             });
@@ -131,7 +127,6 @@ export default function AdminImages() {
     const confirmDelete = async () => {
         setIsLoading(true);
         try {
-            const token = localStorage.getItem('token');
             await axios.delete(`${ENV.REACT_APP_BACKEND_URL}/api/upload/${category}/${deleteTarget}`, {
                 withCredentials: true
             });
