@@ -2,14 +2,14 @@
 
     .arceus {
         color: #debc21c2;
-        filter: drop-shadow(0 0 7px rgb(245, 245, 246));        
+        filter: drop-shadow(0 0 7px rgb(245, 245, 246));
     }
 
     .darkrai {
         color: #252222c2;
         filter: drop-shadow(0 0 7px rgb(245, 245, 246));
     }
-    
+
     .cresselia {
         color: #ee2ccdc2;
         filter: drop-shadow(0 0 7px rgb(245, 245, 246));
@@ -20,8 +20,8 @@
         border-radius: 2rem;
         border: 5px solid rgba(151, 22, 180, 0.731);
 
-        box-shadow: 
-        0 0 25px rgba(107, 81, 81, 0.683), 
+        box-shadow:
+        0 0 25px rgba(107, 81, 81, 0.683),
         0 10px 20px rgba(99, 6, 120, 0.973);
 
         .menu-row {
@@ -34,7 +34,7 @@
             &:last-child {
                 margin-bottom: 0;
             }
-        
+
             &.one {
                 font-size: 1.3rem;
 
@@ -48,11 +48,11 @@
             &.three {
                 display: flex;
                 flex-direction: column;
-                
+
                 h3 {
                     padding-bottom: 10px;
                     border-bottom: 1px solid rgba(151, 22, 180, 0.3);
-                    margin-bottom: 15px; /* Un poco más de margen aquí para separar del contenido */
+                    margin-bottom: 15px;
                     text-align: center;
                 }
 
@@ -116,21 +116,19 @@
             padding: 8px 15px;
             transition: all 0.3s ease;
 
-            flex: 1; 
-            min-height: 60px; 
+            flex: 1;
+            min-height: 60px;
 
-            /* Número gigante izquierda */
             .day-number {
                 font-size: 2rem;
                 font-weight: 900;
-                color: #4b5563; /* Gris por defecto */
+                color: #4b5563;
                 min-width: 50px;
                 text-align: center;
                 line-height: 1;
                 text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
             }
 
-            /* Info central */
             .day-info {
                 flex-grow: 1;
                 text-align: left;
@@ -150,7 +148,6 @@
                 }
             }
 
-            /* Botones derecha */
             .day-action {
                 min-width: 120px;
                 display: flex;
@@ -173,7 +170,7 @@
                     background: linear-gradient(135deg, #ec4899, #be185d);
                     color: white;
                     box-shadow: 0 0 10px rgba(236, 72, 153, 0.4);
-                    
+
                     &:hover {
                         transform: scale(1.05);
                         box-shadow: 0 0 15px rgba(236, 72, 153, 0.6);
@@ -194,7 +191,6 @@
                 }
             }
 
-            /* --- ESTADOS --- */
             &.completed {
                 border-color: rgba(109, 40, 217, 0.5);
                 background: linear-gradient(90deg, rgba(109, 40, 217, 0.1), rgba(20, 20, 20, 0.8));
@@ -207,8 +203,8 @@
                 box-shadow: 0 0 15px rgba(236, 72, 153, 0.2);
                 transform: translateX(5px);
 
-                .day-number { 
-                    color: #ec4899; 
+                .day-number {
+                    color: #ec4899;
                     text-shadow: 0 0 15px rgba(236, 72, 153, 0.6);
                 }
                 .day-info h4 { color: white; }
@@ -245,8 +241,9 @@
 
                 h4 {
                     font-size: 0.95rem;
+                    white-space: nowrap;
                 }
-                
+
                 p {
                     font-size: 0.7rem;
                     line-height: 1.2;
@@ -282,11 +279,11 @@
 .mods-list-container {
   height: 250px;
   padding-top: 10px;
-  overflow-y: auto;  
-  padding-right: 5px; 
+  overflow-y: auto;
+  padding-right: 5px;
   display: flex;
   flex-direction: column;
-  gap: 8px; 
+  gap: 8px;
 
   &::-webkit-scrollbar {
     width: 6px;
@@ -301,7 +298,6 @@
     &:hover { background: #ec4899; }
   }
 
-  /* Enlaces para los mods */
   .mod-link {
     color: #a0aec0;
     text-decoration: none;
@@ -321,12 +317,11 @@
     &:hover {
       color: #ffffff;
       transform: translateX(5px);
-      
+
       &::before { color: #ec4899; }
     }
   }
 
-  /* Textos para las normas */
   .rule-item {
     color: #a0aec0;
     font-size: 0.95rem;
@@ -343,11 +338,11 @@
       margin-top: 2px;
     }
   }
-  
+
 }
 
 .download-link {
-    color: #ec4899; /* Color rosa neón */
+    color: #ec4899;
     text-decoration: none;
     font-weight: bold;
     transition: all 0.2s ease;

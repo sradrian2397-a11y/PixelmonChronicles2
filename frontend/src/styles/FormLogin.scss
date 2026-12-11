@@ -4,7 +4,7 @@
     align-items: center;
     justify-content: center;
     margin-bottom: 20px;
-    width: 100%; /* Asegura que ocupe el ancho */
+    width: 100%;
 }
 
 .logo-title-wrapper {
@@ -12,6 +12,8 @@
     align-items: center;
     justify-content: center;
     gap: 20px;
+    flex-wrap: wrap;      /* Si no cabe al lado del logo, baja debajo */
+    max-width: 100%;
 }
 
 .logo-icon {
@@ -40,8 +42,7 @@
 }
 
 .main-title {
-    /* Ajustamos el clamp para que el máximo sea 2.8rem en lugar de 3rem */
-    font-size: clamp(1.5rem, 4vw, 2.8rem); 
+    font-size: clamp(1.2rem, 5vw, 2.8rem);
     font-weight: 900;
     letter-spacing: 2px;
     color: transparent;
@@ -50,18 +51,24 @@
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent; 
     filter: drop-shadow(0 0 15px rgba(116, 3, 145, 0.8)); 
-    
-    /* Esto evita que el número 2 salte a la siguiente línea */
+
     white-space: nowrap; 
     margin: 0;
     padding: 0;
+    max-width: 100%;
+
+    /* En móvil, más pequeño y con menos espaciado entre letras */
+    @media (max-width: 576px) {
+        font-size: 1.25rem;
+        letter-spacing: 0.5px;
+    }
 }
 
 .separator {
     height: 3px;
     background: linear-gradient(90deg, transparent 0%, #91119f 50%, transparent 100%);
     margin: 0 auto 30px auto;
-    width: 60%; /* Un poco más corto para que se vea elegante */
+    width: 60%;
     border-radius: 50%;
     box-shadow: 0 0 10px rgba(145, 17, 159, 0.5);
 }
@@ -278,18 +285,12 @@
             &:-webkit-autofill:hover, 
             &:-webkit-autofill:focus, 
             &:-webkit-autofill:active {
-                /* Usamos un gris muy oscuro que encaje con el fondo del form, en lugar de negro puro */
                 -webkit-box-shadow: 0 0 0 30px #1a1a1a inset !important; 
                 -webkit-text-fill-color: #ffffff !important; 
-                
-                /* Forzamos que el borde sea el original (#474545) y no el blanco del navegador */
                 border: 1px solid #474545 !important;
-                
-                /* Mantenemos la transición para que no parpadee en blanco */
                 transition: background-color 5000s ease-in-out 0s; 
             }
 
-            /* Si el input autocompletado recibe un clic (focus), que se ponga morado */
             &:-webkit-autofill:focus {
                 border-color: #6d28d9 !important;
                 -webkit-box-shadow: 0 0 0 30px #1a1a1a inset  0 0 0 2px rgba(109, 40, 217, 0.2) !important; 
