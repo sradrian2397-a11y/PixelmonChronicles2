@@ -17,7 +17,7 @@ export default function AdminUsers() {
         try {
             const token = localStorage.getItem('token');
             const res = await axios.get(`${ENV.REACT_APP_BACKEND_URL}/api/admin/users`, {
-                headers: { Authorization: `Bearer ${token}` }
+                withCredentials: true
             });
             setUsers(res.data);
         } catch (error) {
@@ -39,7 +39,7 @@ export default function AdminUsers() {
         try {
             const token = localStorage.getItem('token');
             await axios.post(`${ENV.REACT_APP_BACKEND_URL}/api/admin/users/update`, formData, {
-                headers: { Authorization: `Bearer ${token}` }
+                withCredentials: true
             });
             setIsModalOpen(false);
             fetchUsers();
@@ -52,7 +52,7 @@ export default function AdminUsers() {
         try {
             const token = localStorage.getItem('token');
             await axios.delete(`${ENV.REACT_APP_BACKEND_URL}/api/admin/users/${deleteTarget.id}/${deleteTarget.username}`, {
-                headers: { Authorization: `Bearer ${token}` }
+                withCredentials: true
             });
             setDeleteTarget(null);
             fetchUsers();

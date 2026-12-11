@@ -31,7 +31,7 @@ export default function AdminImages() {
         try {
             const token = localStorage.getItem('token');
             const res = await axios.get(`${ENV.REACT_APP_BACKEND_URL}/api/upload/${category}`, {
-                headers: { Authorization: `Bearer ${token}` }
+                withCredentials: true
             });
             setImages(res.data);
         } catch (error) {
@@ -54,7 +54,7 @@ export default function AdminImages() {
         try {
             const token = localStorage.getItem('token');
             await axios.post(`${ENV.REACT_APP_BACKEND_URL}/api/upload`, formData, {
-                headers: { 'Content-Type': 'multipart/form-data', Authorization: `Bearer ${token}` }
+                headers: { 'Content-Type': 'multipart/form-data' }, withCredentials: true
             });
             setMessage('¡Imagen agregada!');
             setIsAddModalOpen(false);
@@ -94,7 +94,7 @@ export default function AdminImages() {
         try {
             const token = localStorage.getItem('token');
             await axios.put(`${ENV.REACT_APP_BACKEND_URL}/api/upload/replace/${category}/${editTarget}`, formData, {
-                headers: { 'Content-Type': 'multipart/form-data', Authorization: `Bearer ${token}` }
+                headers: { 'Content-Type': 'multipart/form-data' }, withCredentials: true
             });
             setMessage('¡Imagen actualizada!');
             setIsEditModalOpen(false);
@@ -114,7 +114,7 @@ export default function AdminImages() {
         try {
             const token = localStorage.getItem('token');
             await axios.put(`${ENV.REACT_APP_BACKEND_URL}/api/upload/convert/${category}/${convertTarget}`, {}, {
-                headers: { Authorization: `Bearer ${token}` }
+                withCredentials: true
             });
             setMessage('¡Imagen convertida a WebP!');
             setConvertTarget(null);
@@ -133,7 +133,7 @@ export default function AdminImages() {
         try {
             const token = localStorage.getItem('token');
             await axios.delete(`${ENV.REACT_APP_BACKEND_URL}/api/upload/${category}/${deleteTarget}`, {
-                headers: { Authorization: `Bearer ${token}` }
+                withCredentials: true
             });
             setDeleteTarget(null);
             fetchImages();

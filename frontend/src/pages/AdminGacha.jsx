@@ -22,7 +22,7 @@ export default function AdminGacha() {
         try {
             const token = localStorage.getItem('token');
             const res = await axios.get(`${ENV.REACT_APP_BACKEND_URL}/api/gacha/manage`, {
-                headers: { Authorization: `Bearer ${token}` }
+                withCredentials: true
             });
             setItems(res.data);
         } catch (error) {
@@ -41,7 +41,7 @@ export default function AdminGacha() {
             try {
                 const token = localStorage.getItem('token');
                 const res = await axios.get(`${ENV.REACT_APP_BACKEND_URL}/api/upload/${imageCategory}`, {
-                    headers: { Authorization: `Bearer ${token}` }
+                    withCredentials: true
                 });
                 setAvailableImages(res.data);
             } catch (error) {
@@ -72,7 +72,7 @@ export default function AdminGacha() {
         try {
             const token = localStorage.getItem('token');
             await axios.post(`${ENV.REACT_APP_BACKEND_URL}/api/gacha/manage`, formData, {
-                headers: { Authorization: `Bearer ${token}` }
+                withCredentials: true
             });
             setIsModalOpen(false);
             fetchItems();
@@ -85,7 +85,7 @@ export default function AdminGacha() {
         try {
             const token = localStorage.getItem('token');
             await axios.delete(`${ENV.REACT_APP_BACKEND_URL}/api/gacha/manage/${deleteTarget}`, {
-                headers: { Authorization: `Bearer ${token}` }
+                withCredentials: true
             });
             setDeleteTarget(null);
             fetchItems();

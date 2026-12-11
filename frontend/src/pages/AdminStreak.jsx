@@ -15,7 +15,7 @@ export default function AdminStreak() {
         try {
             const token = localStorage.getItem('token');
             const res = await axios.get(`${ENV.REACT_APP_BACKEND_URL}/api/streak`, {
-                headers: { Authorization: `Bearer ${token}` }
+                withCredentials: true
             });
             setRewards(res.data.rewardsConfig);
         } catch (error) {
@@ -91,7 +91,7 @@ export default function AdminStreak() {
                 ...formData,
                 reward_data: finalJson
             }, {
-                headers: { Authorization: `Bearer ${token}` }
+                withCredentials: true
             });
             setIsModalOpen(false);
             fetchRewards();
@@ -104,7 +104,7 @@ export default function AdminStreak() {
         try {
             const token = localStorage.getItem('token');
             await axios.delete(`${ENV.REACT_APP_BACKEND_URL}/api/streak/manage/${deleteTarget}`, {
-                headers: { Authorization: `Bearer ${token}` }
+                withCredentials: true
             });
             setDeleteTarget(null);
             fetchRewards();

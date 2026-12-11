@@ -84,10 +84,11 @@ export default function GachaPanel() {
                 isRollingRef.current = false;
 
                 try {
-                    await axios.post(`${ENV.REACT_APP_BACKEND_URL}/api/gacha/claim`, 
-                        { claimToken }, 
-                        { headers: { Authorization: `Bearer ${token}` } }
+                    await axios.post(`${ENV.REACT_APP_BACKEND_URL}/api/gacha/claim`,
+                        { claimToken },
+                        { withCredentials: true }
                     );
+
                 } catch (error) {
                     console.error("Error al confirmar la recompensa:", error);
                 }
