@@ -23,10 +23,8 @@
         box-shadow: 
         0 0 25px rgba(107, 81, 81, 0.683), 
         0 10px 20px rgba(99, 6, 120, 0.973);
-     
 
         .menu-row {
-
             background-color: rgba(47, 41, 41, 0.995);
             color: #a0aec0;
             border: 2px solid rgb(106, 0, 255);
@@ -45,7 +43,38 @@
                     margin: 0;
                     hyphens: auto;
                 }
+            }
 
+            &.three {
+                display: flex;
+                flex-direction: column;
+                
+                h3 {
+                    padding-bottom: 10px;
+                    border-bottom: 1px solid rgba(151, 22, 180, 0.3);
+                    margin-bottom: 15px; /* Un poco más de margen aquí para separar del contenido */
+                    text-align: center;
+                }
+
+                p {
+                    padding-top: 10px;
+                    font-size: 1.3rem;
+                    letter-spacing: 1px;
+                    text-align: justify;
+                    margin: 0;
+                    hyphens: auto;
+                }
+
+                a {
+                    color: #a0aec0;
+                    text-decoration: none;
+                    transition: all 0.2s;
+
+                    &:hover {
+                        color: #ec4899;
+                        text-decoration: underline;
+                    }
+                }
             }
         }
     }
@@ -76,7 +105,6 @@
             flex-direction: column;
             gap: 8px;
             flex-grow: 1;
-
         }
 
         .streak-row {
@@ -196,18 +224,18 @@
 
 @media (max-width: 1032px) {
     .one {
-        display: none; /* Ajusta este valor si es necesario */
+        display: none;
     }
 }
 
 @media (max-width: 768px) {
     .streak-container {
         .streak-row {
-            padding: 8px 10px; /* Menos padding lateral */
+            padding: 8px 10px;
             min-height: 50px;
 
             .day-number {
-                font-size: 1.5rem; /* Número más pequeño */
+                font-size: 1.5rem;
                 min-width: 35px;
             }
 
@@ -220,13 +248,13 @@
                 }
                 
                 p {
-                    font-size: 0.7rem; /* Texto de recompensas más pequeño */
+                    font-size: 0.7rem;
                     line-height: 1.2;
                 }
             }
 
             .day-action {
-                min-width: 85px; /* Botón más compacto */
+                min-width: 85px;
 
                 button, span {
                     padding: 6px 10px;
@@ -238,15 +266,95 @@
     }
 }
 
-/* En móviles muy pequeños (como el de tu captura), ocultamos el texto largo de recompensas para que quepa todo */
 @media (max-width: 576px) {
     .streak-container {
         .streak-row {
             .day-info {
                 p {
-                    display: none; /* Ocultamos la descripción de recompensas */
+                    display: none;
                 }
             }
         }
+    }
+}
+
+/* --- LISTADO DE MODS / NORMAS --- */
+.mods-list-container {
+  height: 250px;
+  padding-top: 10px;
+  overflow-y: auto;  
+  padding-right: 5px; 
+  display: flex;
+  flex-direction: column;
+  gap: 8px; 
+
+  &::-webkit-scrollbar {
+    width: 6px;
+  }
+  &::-webkit-scrollbar-track {
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+  }
+  &::-webkit-scrollbar-thumb {
+    background: #6d28d9;
+    border-radius: 10px;
+    &:hover { background: #ec4899; }
+  }
+
+  /* Enlaces para los mods */
+  .mod-link {
+    color: #a0aec0;
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+
+    &::before {
+      content: "•";
+      color: #6d28d9;
+      margin-right: 8px;
+      font-size: 1.2rem;
+      line-height: 1;
+    }
+
+    &:hover {
+      color: #ffffff;
+      transform: translateX(5px);
+      
+      &::before { color: #ec4899; }
+    }
+  }
+
+  /* Textos para las normas */
+  .rule-item {
+    color: #a0aec0;
+    font-size: 0.95rem;
+    display: flex;
+    align-items: flex-start;
+    line-height: 1.4;
+
+    &::before {
+      content: "•";
+      color: #6d28d9;
+      margin-right: 8px;
+      font-size: 1.2rem;
+      line-height: 1;
+      margin-top: 2px;
+    }
+  }
+  
+}
+
+.download-link {
+    color: #ec4899; /* Color rosa neón */
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.2s ease;
+
+    &:hover {
+        color: #ffffff;
+        border-bottom: 1px solid #ffffff;
+        text-shadow: 0 0 10px rgba(236, 72, 153, 0.8);
     }
 }

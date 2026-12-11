@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import axios from 'axios';
 import { ENV } from '../utils/env.js';
-import '../styles/AdminStreak.scss';
+import '../styles/AdminPages.scss';
 
 export default function AdminStreak() {
     const [rewards, setRewards] = useState([]);

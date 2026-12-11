@@ -61,7 +61,7 @@ export default function Navbar() {
                 
                 {/* Logo - izquierda */}
                 <div className="d-flex flex-wrap align-items-center">
-                    <Link to="/"><img className="logo p-1" src="/img/icono.png" alt="" title='Multiserver'/></Link>
+                    <Link to="/"><img className="logo p-1" src="/img/ui/logo.webp" alt="" title='Multiserver'/></Link>
                 </div>
 
                 {/* Hamburguesa - Solo móvil/tablet */}
@@ -121,11 +121,11 @@ export default function Navbar() {
                                     <h5 className="m-0 ms-2"> ADMIN ▼</h5>
                                 </button>
                                 <div className="dropdown-content">
-                                    <Link to="/pixelmonstore" className="d-flex px-3 align-items-center ">
+                                    <Link to="/admin/images" className="d-flex px-3 align-items-center ">
                                         <FaImage />
                                         <h5 className="m-0 ms-2">IMAGENES</h5>
                                     </Link>
-                                    <Link to="/minecraftstore" className="d-flex px-3 align-items-center ">
+                                    <Link to="/admin/users" className="d-flex px-3 align-items-center ">
                                         <FaUser />
                                         <h5 className="m-0 ms-2">USUARIOS</h5>
                                     </Link>
@@ -173,8 +173,8 @@ export default function Navbar() {
                                     <RiAdminFill /> <span>ADMIN</span>
                                 </div>
                                 <div className="mobile-submenu">
-                                    <Link to="/pixelmonstore" onClick={closeMenu}>Imágenes</Link>
-                                    <Link to="/minecraftstore" onClick={closeMenu}>Usuarios</Link>
+                                    <Link to="/admin/images" onClick={closeMenu}>Imágenes</Link>
+                                    <Link to="/admin/users" onClick={closeMenu}>Usuarios</Link>
                                     <Link to="/admin/streak" onClick={closeMenu}>Login Diario</Link>
                                     <Link to="/admin/gacha" onClick={closeMenu}>Gachapón</Link>
                                 </div>

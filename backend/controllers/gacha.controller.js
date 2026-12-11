@@ -1,4 +1,5 @@
 import { pool } from '../config/db.js';
+import jwt from 'jsonwebtoken';
 
 // 1. TIRADA DE GACHA
 export const rollGacha = async (req, res) => {
@@ -47,30 +48,65 @@ export const rollGacha = async (req, res) => {
             randomItemNum -= (item.peso || 10);
         }
 
+        // Restamos la llave al usuario
         await pool.query(`UPDATE coins SET ${keyColumn} = ${keyColumn} - 1 WHERE id = ?`, [userDiscordId]);
 
-        const [userRows] = await pool.query('SELECT pending_gacha FROM users WHERE id = ?', [userId]);
-        let newPending = userRows[0].pending_gacha 
-            ? `${userRows[0].pending_gacha}||${selectedItem.comando_mc}` 
-            : selectedItem.comando_mc;
-        await pool.query('UPDATE users SET pending_gacha = ? WHERE id = ?', [newPending, userId]);
+        // 🔥 GENERAMOS LA TIRA DE LA RULETA (50 items reales de la BD)
+        const allowedRarities = rarities.map(r => r.rareza);
+        const placeholders = allowedRarities.map(() => '?').join(',');
+        const [allItemsForKey] = await pool.query(`SELECT * FROM gacha_items WHERE rareza IN (${placeholders})`, allowedRarities);
 
-        // 🔥 NUEVO: Extraemos un array simple con las rarezas válidas para esta Key
-        const availableRarities = rarities.map(r => r.rareza);
+        const rouletteItems = [];
+        for (let i = 0; i < 50; i++) {
+            if (i === 45) {
+                rouletteItems.push(selectedItem); // Ponemos el ganador real en la posición 45
+            } else {
+                const randomItem = allItemsForKey[Math.floor(Math.random() * allItemsForKey.length)];
+                rouletteItems.push(randomItem);
+            }
+        }
+
+        // 🔥 GENERAMOS EL TICKET TEMPORAL (No guardamos nada en la BD aún)
+        const claimToken = jwt.sign(
+            { userId, commandToGive: selectedItem.comando_mc },
+            process.env.JWT_SECRET || 'secreto_por_defecto_cambiar_en_produccion',
+            { expiresIn: '10m' } // El token caduca en 10 minutos
+        );
 
         res.json({
             message: '¡Tirada exitosa!',
-            item: {
-                name: selectedItem.name,
-                rareza: selectedItem.rareza,
-                imagen: selectedItem.imagen
-            },
-            availableRarities: availableRarities // <-- Se lo enviamos al frontend
+            item: selectedItem, // El ganador
+            rouletteItems: rouletteItems, // La tira visual para la animación
+            claimToken: claimToken // El ticket que el frontend debe confirmar
         });
 
     } catch (error) {
         console.error("Error en el gacha:", error);
         res.status(500).json({ message: 'Error del servidor' });
+    }
+};
+
+// 🔥 NUEVA FUNCIÓN: CONFIRMAR RECOMPENSA Y ENVIARLA A MINECRAFT
+export const claimGacha = async (req, res) => {
+    const { claimToken } = req.body;
+    
+    try {
+        // Verificamos que el ticket es válido y no ha caducado
+        const decoded = jwt.verify(claimToken, process.env.JWT_SECRET || 'secreto_por_defecto_cambiar_en_produccion');
+        const { userId, commandToGive } = decoded;
+
+        // Ahora sí, lo añadimos a la cola de pendientes del bot de Minecraft
+        const [userRows] = await pool.query('SELECT pending_gacha FROM users WHERE id = ?', [userId]);
+        let newPending = userRows[0].pending_gacha 
+            ? `${userRows[0].pending_gacha}||${commandToGive}` 
+            : commandToGive;
+            
+        await pool.query('UPDATE users SET pending_gacha = ? WHERE id = ?', [newPending, userId]);
+
+        res.json({ message: 'Recompensa confirmada y enviada a Minecraft' });
+    } catch (error) {
+        console.error("Error al confirmar gacha:", error);
+        res.status(400).json({ message: 'Token inválido o caducado. No se ha entregado el ítem.' });
     }
 };
 

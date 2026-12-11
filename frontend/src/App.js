@@ -7,6 +7,8 @@ import ProtectedRoute from './components/ProtectedRoute.jsx';
 import './App.css';
 import AdminStreak from './pages/AdminStreak.jsx';
 import AdminGacha from './pages/AdminGacha';
+import AdminUsers from './pages/AdminUsers.jsx';
+import AdminImages from './pages/AdminImages.jsx';
 
 function Footer() {
   return <footer style={{ padding: '10px', background: '#282c34', color: 'white', marginTop: '20px' }}>Pie de Página de Pixelmon (Temporal)</footer>;
@@ -99,7 +101,22 @@ function AppLayout() {
               </ProtectedRoute>} 
           />
 
-          
+          <Route 
+            path="/admin/users" 
+            element={
+              <ProtectedRoute>
+                <AdminUsers />
+              </ProtectedRoute>} 
+          />
+
+          <Route 
+            path="/admin/images" 
+            element={
+              <ProtectedRoute>
+                <AdminImages />
+              </ProtectedRoute>} 
+          />
+
         </Routes>
       </main>
       {!hideNavAndFooter && <Footer />}

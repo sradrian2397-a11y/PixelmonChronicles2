@@ -3,8 +3,7 @@ import axios from 'axios';
 import '../styles/Home.scss';
 import { ENV } from '../utils/env.js';
 import { FaCheck, FaGift, FaLock } from 'react-icons/fa';
-import GachaPanel from '../components/GachaPanel'; // <-- AÑADE ESTE IMPORT
-
+import GachaPanel from '../components/GachaPanel';
 
 function Home() {
   const [currentStreak, setCurrentStreak] = useState(0);
@@ -17,9 +16,8 @@ function Home() {
     const fetchStreakData = async () => {
       try {
         const token = localStorage.getItem('token');
-        if (!token) return; // Si no hay token, no hacemos nada (el ProtectedRoute debería echarlo)
+        if (!token) return; 
 
-        // Enviamos el token en el header Authorization
         const response = await axios.get(`${ENV.REACT_APP_BACKEND_URL}/api/streak`, {
           headers: { Authorization: `Bearer ${token}` }
         });
@@ -30,7 +28,6 @@ function Home() {
       } catch (error) {
         console.error("Error cargando racha:", error);
         if(error.response?.status === 401) {
-            // Token caducado
             localStorage.removeItem('token');
             window.location.href = '/login';
         }
@@ -46,7 +43,7 @@ function Home() {
   const startDayOfWeek = (currentWeek - 1) * 7 + 1;
   const visibleDays = Array.from({ length: 7 }, (_, i) => startDayOfWeek + i);
 
-  // 2. FUNCIÓN PARA RECLAMAR (Con Token JWT)
+  // 2. FUNCIÓN PARA RECLAMAR
   const handleClaim = async (dayToClaim) => {
     try {
       const token = localStorage.getItem('token');
@@ -60,6 +57,35 @@ function Home() {
       alert(error.response?.data?.message || "Error al reclamar");
     }
   };
+
+  const modsList = [
+    { name: "AddonsLib -", url: "https://www.curseforge.com/minecraft/mc-mods/addonslib" },
+    { name: "Advancement Plaques", url: "https://www.curseforge.com/minecraft/mc-mods/advancement-plaques" },
+    { name: "AppleSkin", url: "https://www.curseforge.com/minecraft/mc-mods/apple-skin" },
+    { name: "Architectury API", url: "https://www.curseforge.com/minecraft/mc-mods/architectury-api" },
+    { name: "Pixelmon Reforged", url: "https://pixelmonmod.com/wiki/Main_Page" },
+    { name: "Biomes O' Plenty", url: "https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty" },
+    { name: "JEI", url: "https://www.curseforge.com/minecraft/mc-mods/jei" },
+    { name: "OptiFine", url: "https://optifine.net/downloads" },
+    { name: "Xaero's Minimap", url: "https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap" },
+    { name: "Xaero's World Map", url: "https://www.curseforge.com/minecraft/mc-mods/xaeros-world-map" },
+    { name: "Iron Chests", url: "https://www.curseforge.com/minecraft/mc-mods/iron-chests" },
+    { name: "Simple Voice Chat", url: "https://www.curseforge.com/minecraft/mc-mods/simple-voice-chat" },
+    { name: "Decimal Coins", url: "https://www.curseforge.com/minecraft/mc-mods/decimal-coins" },
+    { name: "Diagonal Fences", url: "https://www.curseforge.com/minecraft/mc-mods/diagonal-fences" },
+    { name: "Decorative Blocks", url: "https://www.curseforge.com/minecraft/mc-mods/decorative-blocks" },
+    { name: "Extra Utilities Reborn", url: "https://www.curseforge.com/minecraft/mc-mods/extra-utilities-reborn" }
+  ];
+
+  const rulesList = [
+    ".",
+    ".",
+  ];
+
+  // Añadimos la lista de normas semanales para que tenga la misma estructura
+  const weeklyRulesList = [
+    "Próximamente se añadirán las normas semanales.",
+  ];
 
   if (isLoading) return <div className="text-white text-center mt-5">Cargando datos...</div>;
 
@@ -83,7 +109,7 @@ function Home() {
         {/* FILA 2 */}
         <div className='row'>
           
-          <div className='col-12 col-md-10 mb-3 mb-md-0'>
+          <div className='col-12 col-md-9 mb-3 mb-md-0'>
             <div className='menu-row p-4 h-100 streak-container'>
               
               {/* CABECERA DE LA RACHA */}
@@ -134,12 +160,80 @@ function Home() {
             </div>
           </div>
 
-          <div className='col-12 col-md-2'>
+          <div className='col-12 col-md-3'>
             <div className='menu-row right p-4 h-100'>
               <GachaPanel />
             </div>
-            
           </div>
+        </div>
+
+        {/* FILA 3 */}
+        <div className="row mt-4">
+          
+          {/* MODS */}
+          <div className='col-12 col-md-4 mb-3 mb-md-0'>
+            <div className='menu-row three p-4 h-100'>
+              <h3 className="m-0">📋 LISTADO DE MODS</h3>
+              
+              <div className="mods-list-container">
+                {modsList.map((mod, index) => (
+                  <a 
+                    key={index} 
+                    href={mod.url} 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    className="mod-link"
+                  >
+                    {mod.name}
+                  </a>
+                ))}
+              </div>
+
+              <div className="mods-footer mt-3">
+                <p className=" small">
+                  * Tambien puedes descargar el .zip -{'>'} 
+                  <a 
+                    href="/download/Mods_Pixelmon_Chronicles.zip" 
+                    download="Mods_Pixelmon_Chronicles.zip" 
+                    className="download-link"
+                  >
+                    Download
+                  </a>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          {/* NORMAS */}
+          <div className='col-12 col-md-4 mb-3 mb-md-0'>
+            <div className='menu-row three p-4 h-100'>
+              <h3 className="m-0">📜 NORMAS</h3>
+              
+              <div className="mods-list-container">
+                {rulesList.map((rule, index) => (
+                  <div key={index} className="rule-item">
+                    {rule}
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+
+          {/* NORMAS SEMANALES */}
+          <div className='col-12 col-md-4 mb-3 mb-md-0'>
+            <div className='menu-row three p-4 h-100'>
+              <h3 className="m-0">📜 NORMAS SEMANALES</h3>
+              
+              <div className="mods-list-container">
+                {weeklyRulesList.map((rule, index) => (
+                  <div key={index} className="rule-item">
+                    {rule}
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+
         </div>
       </div>
     </div>

@@ -13,8 +13,7 @@ export default function GachaPanel() {
     const [wonItem, setWonItem] = useState(null);
     const [showResult, setShowResult] = useState(false);
     const [rollId, setRollId] = useState(0);
-    const [lineOffset, setLineOffset] = useState(0); 
-
+    
     const isRollingRef = useRef(false);
 
     useEffect(() => {
@@ -49,16 +48,6 @@ export default function GachaPanel() {
         setTranslateX(0); 
         setRollId(prev => prev + 1);
 
-        // 🔥 SOLUCIÓN 1: Definimos las rarezas permitidas según la llave directamente en el Frontend.
-        // Así es imposible que salga una Mítica en la Key 1.
-        const rarityMap = {
-            1: ['Comun', 'Poco Comun'],
-            2: ['Poco Comun', 'Rara'],
-            3: ['Rara', 'Muy Rara', 'Mitica'],
-            4: ['Muy Rara', 'Mitica']
-        };
-        const allowedRarities = rarityMap[keyType] || ['Comun'];
-
         try {
             const token = localStorage.getItem('token');
             
@@ -68,39 +57,44 @@ export default function GachaPanel() {
             );
 
             const realItem = res.data.item;
+            const claimToken = res.data.claimToken;
+            const rouletteItems = res.data.rouletteItems; 
 
-            // Generamos la tira de 50 ítems usando SOLO las rarezas permitidas
-            const fakeItems = Array.from({ length: 50 }).map((_, i) => ({
-                id: `fake-${i}`,
-                name: '...',
-                imagen: 'icono.png',
-                rareza: allowedRarities[Math.floor(Math.random() * allowedRarities.length)]
-            }));
+            setSpinItems(rouletteItems);
 
-            const winnerIndex = 45;
-            const finalItems = [...fakeItems];
-            finalItems[winnerIndex] = realItem;
-            setSpinItems(finalItems);
+            const winnerIndex = 45; // El backend pone el ganador en la posición 45
 
             // 🔥 DETECCIÓN DEL TAMAÑO DE PANTALLA PARA LA ANIMACIÓN
             const isMobile = window.innerWidth <= 768;
-            const itemWidth = isMobile ? 120 : 170; // 100px + 20 de margen vs 140 + 30 de margen
+            const itemWidth = isMobile ? 120 : 170; // Ancho total (caja + márgenes)
             const containerWidth = isMobile ? (window.innerWidth * 0.95) : 1100;
             const centerOffset = containerWidth / 2; 
             
-            const randomOffset = (Math.random() * 120) - 60; 
-            const targetPosition = (winnerIndex * itemWidth) - centerOffset + randomOffset;
+            // 🔥 SOLUCIÓN: Limitamos el offset para que la flecha siempre caiga dentro de la cajita
+            const maxOffset = isMobile ? 25 : 40; 
+            const randomOffset = (Math.random() * (maxOffset * 2)) - maxOffset; 
+            
+            const targetPosition = (winnerIndex * itemWidth) + (itemWidth / 2) - centerOffset + randomOffset;
             
             setTimeout(() => {
                 setTranslateX(-targetPosition);
             }, 100);
 
-            setTimeout(() => {
+            setTimeout(async() => {
                 setSpinning(false);
                 setWonItem(realItem);
                 setShowResult(true);
                 setKeys(prev => ({ ...prev, [`Key${keyType}`]: prev[`Key${keyType}`] - 1 }));
                 isRollingRef.current = false;
+
+                try {
+                    await axios.post(`${ENV.REACT_APP_BACKEND_URL}/api/gacha/claim`, 
+                        { claimToken }, 
+                        { headers: { Authorization: `Bearer ${token}` } }
+                    );
+                } catch (error) {
+                    console.error("Error al confirmar la recompensa:", error);
+                }
             }, 5500);
 
         } catch (error) {
@@ -108,6 +102,13 @@ export default function GachaPanel() {
             setSpinning(false);
             isRollingRef.current = false;
         }
+    };
+
+    const nombresGachas = {
+        1: "Poke Ball",
+        2: "Super Ball",
+        3: "Ultra Ball",
+        4: "Master Ball"
     };
 
     return (
@@ -127,7 +128,7 @@ export default function GachaPanel() {
                     >
                         <div className="btn-icon"><FaKey /></div>
                         <div className="btn-text">
-                            <span>GACHA {keyNum}</span>
+                            <span>{nombresGachas[keyNum]}</span>
                             {keys[`Key${keyNum}`] > 0 ? (
                                 <small>Tienes {keys[`Key${keyNum}`]} Llaves</small>
                             ) : (
@@ -143,7 +144,6 @@ export default function GachaPanel() {
                     
                     {spinning && (
                         <div className="roulette-container">
-                            {/* La flecha se mueve con el lineOffset */}
                             <div className="roulette-center-line"></div>
                             
                             <div 
@@ -153,7 +153,11 @@ export default function GachaPanel() {
                             >
                                 {spinItems.map((item, index) => (
                                     <div key={index} className={`roulette-item rareza-${item.rareza.replace(' ', '')}`}>
-                                        <img src={`/img/gacha/${item.imagen}`} alt={item.name} onError={(e) => e.target.src='/img/icono.png'} />
+                                        <img 
+                                            src={`/img/pokemon/${item.imagen}`} 
+                                            alt={item.name} 
+                                            onError={(e) => e.target.src='/img/icono.png'} 
+                                        />
                                     </div>
                                 ))}
                             </div>
@@ -165,7 +169,7 @@ export default function GachaPanel() {
                             <h2>¡ENHORABUENA!</h2>
                             <p>Has ganado:</p>
                             <div className={`result-item-box rareza-${wonItem.rareza.replace(' ', '')}`}>
-                                <img src={`/img/gacha/${wonItem.imagen}`} alt={wonItem.name} onError={(e) => e.target.src='/img/icono.png'} />
+                                <img src={`/img/pokemon/${wonItem.imagen}`} alt={wonItem.name} onError={(e) => e.target.src='/img/icono.png'} />
                                 <h3>{wonItem.name}</h3>
                                 <span>{wonItem.rareza}</span>
                             </div>

@@ -1,7 +1,8 @@
 import React, { useState, useEffect } from 'react';
 import axios from 'axios';
 import { ENV } from '../utils/env.js';
-import '../styles/AdminStreak.scss'; 
+import '../styles/AdminPages.scss'; 
+import { FaImage } from 'react-icons/fa';
 
 export default function AdminGacha() {
     const [items, setItems] = useState([]);
@@ -9,10 +10,13 @@ export default function AdminGacha() {
     const [modalMode, setModalMode] = useState('add');
     const [deleteTarget, setDeleteTarget] = useState(null);
     
-    // Formulario simplificado
     const [formData, setFormData] = useState({ 
-        id: null, name: '', rareza: 'Comun', peso: 10, imagen: '', comando_mc: ''
+        id: null, name: '', rareza: 'Comun', peso: 10, imagen: '', comando_mc: '' 
     });
+
+    // 🔥 NUEVOS ESTADOS PARA EL SELECTOR DE IMÁGENES
+    const [imageCategory, setImageCategory] = useState('pokemon');
+    const [availableImages, setAvailableImages] = useState([]);
 
     const fetchItems = async () => {
         try {
@@ -30,15 +34,36 @@ export default function AdminGacha() {
         fetchItems();
     }, []);
 
+    // 🔥 CARGAR IMÁGENES CUANDO SE ABRE EL MODAL O CAMBIA LA CATEGORÍA
+    useEffect(() => {
+        const fetchImages = async () => {
+            if (!isModalOpen) return;
+            try {
+                const token = localStorage.getItem('token');
+                const res = await axios.get(`${ENV.REACT_APP_BACKEND_URL}/api/upload/${imageCategory}`, {
+                    headers: { Authorization: `Bearer ${token}` }
+                });
+                setAvailableImages(res.data);
+            } catch (error) {
+                console.error("Error cargando imágenes:", error);
+            }
+        };
+        fetchImages();
+    }, [imageCategory, isModalOpen]);
+
     const openAddModal = () => {
         setModalMode('add');
         setFormData({ id: null, name: '', rareza: 'Comun', peso: 10, imagen: '', comando_mc: '' });
+        setImageCategory('pokemon'); // Resetear a pokemon por defecto
         setIsModalOpen(true);
     };
 
     const openEditModal = (item) => {
         setModalMode('edit');
         setFormData(item);
+        // Si la imagen actual tiene una ruta (ej: pokemon/ball.png), la limpiamos
+        // Nota: Asumimos que las del gacha son de pokemon por defecto, pero el usuario puede cambiarla
+        setImageCategory('pokemon'); 
         setIsModalOpen(true);
     };
 
@@ -116,54 +141,89 @@ export default function AdminGacha() {
                 </div>
             </div>
 
-            {/* MODAL DE AÑADIR / EDITAR */}
+            {/* MODAL DE AÑADIR / EDITAR (REDISEÑADO) */}
             {isModalOpen && (
                 <div className="modal-overlay">
-                    <div className="modal-content" style={{ maxWidth: '700px' }}>
+                    <div className="modal-content" style={{ maxWidth: '800px' }}>
                         <h3>{modalMode === 'add' ? 'Añadir Ítem al Catálogo' : `Editar Ítem: ${formData.name}`}</h3>
-                        <form onSubmit={handleSave} className="row">
-                            
-                            <div className="col-md-6 form-group">
-                                <label>Nombre del Ítem</label>
-                                <input type="text" value={formData.name} onChange={(e) => setFormData({...formData, name: e.target.value})} required />
-                            </div>
+                        
+                        <form onSubmit={handleSave}>
+                            <div className="row"> {/* Usamos el Grid de Bootstrap */}
+                                
+                                {/* Fila 1: Nombre y Rareza */}
+                                <div className="col-md-6 form-group">
+                                    <label>Nombre del Ítem</label>
+                                    <input type="text" className="form-control bg-dark text-white border-secondary" value={formData.name} onChange={(e) => setFormData({...formData, name: e.target.value})} required />
+                                </div>
 
-                            <div className="col-md-6 form-group">
-                                <label>Rareza</label>
-                                <select className="form-select bg-dark text-white border-secondary" value={formData.rareza} onChange={(e) => setFormData({...formData, rareza: e.target.value})}>
-                                    <option value="Comun">Común (Gris)</option>
-                                    <option value="Poco Comun">Poco Común (Verde)</option>
-                                    <option value="Rara">Rara (Azul)</option>
-                                    <option value="Muy Rara">Muy Rara (Morada)</option>
-                                    <option value="Mitica">Mítica (Naranja)</option>
-                                </select>
-                            </div>
+                                <div className="col-md-6 form-group">
+                                    <label>Rareza</label>
+                                    <select className="form-select bg-dark text-white border-secondary" value={formData.rareza} onChange={(e) => setFormData({...formData, rareza: e.target.value})}>
+                                        <option value="Comun">Común (Gris)</option>
+                                        <option value="Poco Comun">Poco Común (Verde)</option>
+                                        <option value="Rara">Rara (Azul)</option>
+                                        <option value="Muy Rara">Muy Rara (Morada)</option>
+                                        <option value="Mitica">Mítica (Naranja)</option>
+                                    </select>
+                                </div>
 
-                            <div className="col-md-6 form-group">
-                                <label>Peso Interno (Probabilidad dentro de su rareza)</label>
-                                <input type="number" value={formData.peso} onChange={(e) => setFormData({...formData, peso: e.target.value})} required />
-                            </div>
+                                {/* Fila 2: Peso y Selector de Carpeta */}
+                                <div className="col-md-6 form-group mt-3">
+                                    <label>Peso Interno (Probabilidad)</label>
+                                    <input type="number" className="form-control bg-dark text-white border-secondary" value={formData.peso} onChange={(e) => setFormData({...formData, peso: e.target.value})} required />
+                                </div>
 
-                            <div className="col-md-6 form-group">
-                                <label>Nombre Imagen (ej: ball.png)</label>
-                                <input type="text" value={formData.imagen} onChange={(e) => setFormData({...formData, imagen: e.target.value})} required />
-                            </div>
+                                <div className="col-md-6 form-group mt-3">
+                                    <label>Categoría de Imagen</label>
+                                    <select className="form-select bg-dark text-white border-secondary" value={imageCategory} onChange={(e) => { setImageCategory(e.target.value); setFormData({...formData, imagen: ''}); }}>
+                                        <option value="pokemon">Pokémon</option>
+                                        <option value="minecraft">Minecraft</option>
+                                        <option value="ui">Interfaz / UI</option>
+                                    </select>
+                                </div>
 
-                            <div className="col-12 form-group">
-                                <label>Comando de Minecraft (usa %player% para el nombre)</label>
-                                <input type="text" value={formData.comando_mc} onChange={(e) => setFormData({...formData, comando_mc: e.target.value})} placeholder="Ej: /give %player% pixelmon:poke_ball 5" required />
-                            </div>
+                                {/* Fila 3: Selector de Imagen y Vista Previa */}
+                                <div className="col-md-8 form-group mt-3">
+                                    <label>Seleccionar Imagen</label>
+                                    <select className="form-select bg-dark text-white border-secondary" value={formData.imagen} onChange={(e) => setFormData({...formData, imagen: e.target.value})} required>
+                                        <option value="">-- Elige una imagen --</option>
+                                        {availableImages.map(img => (
+                                            <option key={img} value={img}>{img}</option>
+                                        ))}
+                                    </select>
+                                </div>
 
-                            <div className="col-12 modal-actions">
-                                <button type="button" className="btn-cancel" onClick={() => setIsModalOpen(false)}>Cancelar</button>
-                                <button type="submit" className="btn-confirm">Guardar</button>
+                                <div className="col-md-4 form-group mt-3 d-flex align-items-center justify-content-center">
+                                    {/* 🔥 VISTA PREVIA */}
+                                    {formData.imagen ? (
+                                        <img 
+                                            src={`/img/${imageCategory}/${formData.imagen}`} 
+                                            alt="Preview" 
+                                            style={{ height: '60px', objectFit: 'contain', border: '1px solid #6d28d9', borderRadius: '8px', padding: '5px', background: '#111' }} 
+                                        />
+                                    ) : (
+                                        <span style={{ color: '#4b5563', fontSize: '0.8rem' }}><FaImage /> Sin imagen</span>
+                                    )}
+                                </div>
+
+                                {/* Fila 4: Comando */}
+                                <div className="col-12 form-group mt-3">
+                                    <label>Comando de Minecraft (usa %player% para el nombre)</label>
+                                    <input type="text" className="form-control bg-dark text-white border-secondary" value={formData.comando_mc} onChange={(e) => setFormData({...formData, comando_mc: e.target.value})} placeholder="Ej: /give %player% pixelmon:poke_ball 5" required />
+                                </div>
+
+                                {/* Botones */}
+                                <div className="col-12 modal-actions mt-4">
+                                    <button type="button" className="btn-cancel" onClick={() => setIsModalOpen(false)}>Cancelar</button>
+                                    <button type="submit" className="btn-confirm">Guardar Ítem</button>
+                                </div>
                             </div>
                         </form>
                     </div>
                 </div>
             )}
 
-            {/* MODAL DE ELIMINAR */}
+            {/* MODAL DE ELIMINAR (Se mantiene igual) */}
             {deleteTarget !== null && (
                 <div className="modal-overlay">
                     <div className="modal-content">

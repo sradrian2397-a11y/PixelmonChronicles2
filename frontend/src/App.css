@@ -16,3 +16,13 @@
         padding-top: 120px; /* Ajusta este valor si es necesario */
     }
 }
+
+.home-ct {
+    
+    h3  {
+        color: #e0aaff;
+        font-weight: 800;
+        text-shadow: 0 0 10px rgba(151, 22, 180, 0.5);
+        
+    }
+}

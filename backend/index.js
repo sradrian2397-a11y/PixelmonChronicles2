@@ -6,6 +6,8 @@ import { Server } from 'socket.io';
 import authRoutes from './routes/auth.routes.js';
 import streakRoutes from './routes/streak.routes.js';
 import gachaRoutes from './routes/gacha.routes.js';
+import adminUserRoutes from './routes/adminUser.routes.js';
+import uploadRoutes from './routes/upload.routes.js';
 
 dotenv.config();
 
@@ -33,6 +35,8 @@ app.get('/api/status', (req, res) => {
 app.use('/api/auth', authRoutes);
 app.use('/api/streak', streakRoutes);
 app.use('/api/gacha', gachaRoutes);
+app.use('/api/admin/users', adminUserRoutes);
+app.use('/api/upload', uploadRoutes);
 
 io.on('connection', (socket) => {
   console.log('⚡ Cliente conectado por Socket al nuevo backend:', socket.id);

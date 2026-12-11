@@ -1,5 +1,5 @@
 import { Router } from 'express';
-import { rollGacha, getMyKeys, getGachaItems, manageGachaItem, deleteGachaItem } from '../controllers/gacha.controller.js';
+import { rollGacha, claimGacha, getMyKeys, getGachaItems, manageGachaItem, deleteGachaItem } from '../controllers/gacha.controller.js';
 import { verifyToken, verifyAdmin } from '../middlewares/auth.middleware.js';
 
 const router = Router();
@@ -13,5 +13,6 @@ router.post('/roll', rollGacha);
 router.get('/manage', verifyAdmin, getGachaItems);
 router.post('/manage', verifyAdmin, manageGachaItem);
 router.delete('/manage/:id', verifyAdmin, deleteGachaItem);
+router.post('/claim', claimGacha);
 
 export default router;
