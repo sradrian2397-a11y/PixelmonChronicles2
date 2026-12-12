@@ -1,48 +1,85 @@
+
 /* ============================================
    RESET Y CONFIGURACIÓN GLOBAL
    ============================================ */
-* {
-    margin: 0;
-    padding: 0;
+
+*,
+*::before,
+*::after {
     box-sizing: border-box;
 }
 
-html, body {
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html,
+body,
+#root {
     width: 100%;
+    min-width: 0;
     min-height: 100vh;
+    min-height: 100dvh;
 }
 
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background: linear-gradient(135deg, #0a0a0a 0%, #2e0a23 30%, #3d0631 70%, #2e0224 100%);
-    background-attachment: fixed; /* Para que el fondo no se corte al bajar */
+
+    background: linear-gradient(
+        135deg,
+        #0a0a0a 0%,
+        #2e0a23 30%,
+        #3d0631 70%,
+        #2e0224 100%
+    );
+
+    background-attachment: fixed;
 }
 
 /* ============================================
    BARRA DE SCROLL PERSONALIZADA
    ============================================ */
 
-/* Para Chrome, Edge y Safari */
 ::-webkit-scrollbar {
     width: 10px;
+    height: 10px;
 }
 
 ::-webkit-scrollbar-track {
-    background: #0a0a0a; /* Fondo negro */
+    background: #0a0a0a;
 }
 
 ::-webkit-scrollbar-thumb {
-    background: linear-gradient(180deg, rgb(16, 218, 249), rgb(84, 2, 156)); /* Degradado azul a morado */
+    background: linear-gradient(
+        180deg,
+        rgb(16, 218, 249),
+        rgb(84, 2, 156)
+    );
+
     border-radius: 10px;
     border: 2px solid #0a0a0a;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-    background: linear-gradient(180deg, rgb(84, 2, 156), rgb(16, 218, 249)); 
+    background: linear-gradient(
+        180deg,
+        rgb(84, 2, 156),
+        rgb(16, 218, 249)
+    );
 }
 
-/* Para Firefox */
 * {
     scrollbar-width: thin;
     scrollbar-color: rgb(84, 2, 156) #0a0a0a;
+}
+
+/* ============================================
+   ADAPTACIÓN A DISPOSITIVOS MÓVILES
+   ============================================ */
+
+@media (max-width: 768px) {
+    body {
+        background-attachment: scroll;
+    }
 }

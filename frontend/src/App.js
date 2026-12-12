@@ -68,7 +68,7 @@ function AppLayout() {
   return (
     <>
       {!hideNavAndFooter && <Navbar />}
-      <main className='main-ct'>
+      <main className={`main-ct ${hideNavAndFooter ? 'main-ct-public' : ''}`}>
         <Routes>
           {/* Ruta PÚBLICA */}
           <Route path="/login" element={<Login />} />

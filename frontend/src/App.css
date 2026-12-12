@@ -1,28 +1,57 @@
+
+/* ============================================
+   VARIABLES DEL LAYOUT
+   ============================================ */
+
+:root {
+    --navbar-height: 120px;
+}
+
+/* ============================================
+   ESTRUCTURA PRINCIPAL
+   ============================================ */
+
 .App {
     text-align: center;
+    width: 100%;
+    min-width: 0;
     min-height: 100vh;
+    min-height: 100dvh;
     display: flex;
     flex-direction: column;
 }
 
+/* ============================================
+   CONTENIDO PRINCIPAL
+   ============================================ */
+
 .main-ct {
-    padding-top: 120px; /* Espacio para que el navbar no tape el contenido inicial */
     flex: 1;
     width: 100%;
+    min-width: 0;
+    padding-top: var(--navbar-height);
 }
 
-@media (max-width: 992px) {
-    .main-ct {
-        padding-top: 120px; /* Ajusta este valor si es necesario */
-    }
+/* Páginas sin navbar ni footer */
+
+.main-ct-public {
+    padding-top: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
 }
+
+/* ============================================
+   ESTILOS COMUNES DE PÁGINAS
+   ============================================ */
 
 .home-ct {
-    
-    h3  {
-        color: #e0aaff;
-        font-weight: 800;
-        text-shadow: 0 0 10px rgba(151, 22, 180, 0.5);
-        
-    }
+    width: 100%;
+    min-width: 0;
+}
+
+.home-ct h3 {
+    color: #e0aaff;
+    font-weight: 800;
+    text-shadow: 0 0 10px rgba(151, 22, 180, 0.5);
 }
