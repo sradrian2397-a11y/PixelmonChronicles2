@@ -1,0 +1,78 @@
+.gacha-widget .gacha-buttons .gacha-btn .btn-text {min-width:0;}
+.gacha-widget .gacha-buttons .gacha-btn .btn-text span {white-space:normal;overflow-wrap:anywhere;line-height:1.28;}
+dialog.chronicles-modal.gacha-chamber-preview {
+  width:min(660px,calc(100% - 24px));
+  .chamber-preview-content {
+    display:grid;
+    gap:14px;
+    text-align:left;
+  }
+  .chamber-preview-hero {
+    display:grid;
+    grid-template-columns:112px minmax(0,1fr);
+    gap:15px;
+    align-items:center;
+    padding:13px;
+    background:linear-gradient(120deg,var(--chamber-dark),#24202b 85%);
+    border:1px solid color-mix(in srgb,var(--chamber-accent) 60%,#574065);
+    border-radius:12px;
+  }
+  .chamber-preview-art {
+    display:grid;
+    place-items:center;
+    width:112px;
+    height:112px;
+    background:radial-gradient(circle,color-mix(in srgb,var(--chamber-accent) 20%,transparent),#15131f 75%);
+    border:1px solid color-mix(in srgb,var(--chamber-accent) 50%,transparent);
+    border-radius:12px;
+    color:var(--chamber-accent);
+    img {width:102px;height:102px;object-fit:contain;filter:drop-shadow(0 5px 8px #0008);}
+    svg {font-size:38px;}
+  }
+  .chamber-preview-intro {
+    strong {color:var(--chamber-accent);font-size:1.14rem;}
+    p {font-size:.88rem;color:#e3d9e8;margin:6px 0;line-height:1.45;}
+    small {color:#d8c6df;font-size:.78rem;}
+  }
+  .chamber-preview-rates {
+    border:1px solid #66516f;
+    background:#201c27;
+    border-radius:10px;
+    padding:14px;
+    display:grid;
+    gap:10px;
+    h4 {font-size:.96rem;margin:0;color:#eadbef;}
+    p {font-size:.77rem;line-height:1.4;margin:0;color:#c4b5ca;}
+  }
+  .chamber-preview-rate {display:grid;gap:4px;}
+  .chamber-preview-rate-label {
+    display:flex;
+    align-items:center;
+    gap:9px;
+    strong {color:var(--rate-color);font-size:.83rem;}
+    small {color:#a99bb5;font-size:.72rem;}
+    b {margin-left:auto;color:var(--rate-color);font-variant-numeric:tabular-nums;font-size:.86rem;}
+  }
+  .chamber-preview-track {
+    height:7px;
+    background:#3a3042;
+    border-radius:8px;
+    overflow:hidden;
+    >div {height:100%;background:var(--rate-color);border-radius:8px;}
+  }
+  .chamber-preview-actions {
+    display:flex;
+    gap:10px;
+    button {flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:3px;padding:10px 6px;}
+    small {font-size:.72rem;font-weight:500;line-height:1.2;}
+    button:disabled {opacity:.45;cursor:not-allowed;}
+  }
+  .chamber-preview-error {color:#ffbcbf;font-size:.85rem;}
+}
+@media(max-width:480px) {
+  dialog.chronicles-modal.gacha-chamber-preview {
+    .chamber-preview-hero {grid-template-columns:72px minmax(0,1fr);gap:10px;padding:10px;}
+    .chamber-preview-art {width:72px;height:72px;img {width:66px;height:66px;}}
+    .chamber-preview-intro p {font-size:.8rem;}
+  }
+}

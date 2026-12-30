@@ -1,0 +1,165 @@
+oran_berry | own | BayaAranja.webp
+sitrus_berry | own | BayaZidra.webp
+cheri_berry | own | BayaZreza.webp
+chesto_berry | own | BayaAtania.webp
+pecha_berry | own | BayaMeloc.webp
+rawst_berry | own | BayaSafre.webp
+aspear_berry | own | BayaPerasi.webp
+persim_berry | own | BayaCaquic.webp
+lum_berry | own | BayaZiuela.webp
+figy_berry | own | BayaHigog.webp
+wiki_berry | own | BayaWiki.webp
+mago_berry | wiki | https://www.wikidex.net/wiki/Baya_Ango | https://images.wikidexcdn.net/mwuploads/wikidex/0/0c/latest/20230102201845/Baya_Ango_EP.png | Ilustración de la Baya Ango
+aguav_berry | own | BayaGuaya.webp
+iapapa_berry | own | BayaPabaya.webp
+leftovers | own | Restos.webp
+shell_bell | own | CascabelConcha.webp
+black_sludge | own | LodoNegro.webp
+quick_claw | wiki | https://www.wikidex.net/wiki/Garra_r%C3%A1pida | https://images.wikidexcdn.net/mwuploads/wikidex/c/ca/latest/20230122134153/Garra_R%C3%A1pida_EP.png | Ilustración de Garra Rápida
+mental_herb | own | HierbaMental.webp
+white_herb | wiki | https://www.wikidex.net/wiki/Hierba_blanca | https://images.wikidexcdn.net/mwuploads/wikidex/e/e3/latest/20230122142847/Hierba_blanca_EP.png | Ilustración de Hierba Blanca
+muscle_band | wiki | https://www.wikidex.net/wiki/Cinta_fuerte | https://images.wikidexcdn.net/mwuploads/wikidex/f/f0/latest/20230122133343/Cinta_fuerte_EP.png | Ilustración de Cinta Fuerte
+wise_glasses | wiki | https://www.wikidex.net/wiki/Gafas_especiales | https://images.wikidexcdn.net/mwuploads/wikidex/c/c1/latest/20230122133301/Gafas_especiales_EP.png | Ilustración de Lentes Especiales/Gafas Especiales
+scope_lens | wiki | https://www.wikidex.net/wiki/Periscopio | https://images.wikidexcdn.net/mwuploads/wikidex/a/ab/latest/20230122133600/Periscopio_EP.png | Ilustración de Periscopio
+wide_lens | wiki | https://www.wikidex.net/wiki/Lupa | https://images.wikidexcdn.net/mwuploads/wikidex/e/e2/latest/20230122133405/Lupa_EP.png | Ilustración de Lupa
+expert_belt | wiki | https://www.wikidex.net/wiki/Cinta_experto | https://images.wikidexcdn.net/mwuploads/wikidex/7/7c/latest/20230122125327/Cintur%C3%B3n_de_experto_EP.png | Ilustración de Cinturón de Experto
+black_belt | wiki | https://www.wikidex.net/wiki/Cintur%C3%B3n_negro | https://images.wikidexcdn.net/mwuploads/wikidex/9/9c/latest/20230122125149/Cintur%C3%B3n_negro_EP.png | Ilustración de Cinturón Negro
+black_glasses | wiki | https://www.wikidex.net/wiki/Gafas_de_sol | https://images.wikidexcdn.net/mwuploads/wikidex/e/ea/latest/20230122125126/Gafas_de_sol_EP.png | Ilustración de Lentes de Sol/Gafas de Sol
+charcoal | wiki | https://www.wikidex.net/wiki/Carb%C3%B3n | https://images.wikidexcdn.net/mwuploads/wikidex/d/dd/latest/20230122124901/Carb%C3%B3n_EP.png | Ilustración de Carbón
+dragon_fang | wiki | https://www.wikidex.net/wiki/Colmillo_drag%C3%B3n | https://images.wikidexcdn.net/mwuploads/wikidex/1/10/latest/20230122125507/Colmillo_de_Drag%C3%B3n_EP.png | Ilustración de Colmillo Dragón/Colmillo de Dragón
+hard_stone | wiki | https://www.wikidex.net/wiki/Piedra_dura | https://images.wikidexcdn.net/mwuploads/wikidex/7/7c/latest/20230122125726/Piedra_dura_EP.png | Ilustración de Piedra Dura
+miracle_seed | wiki | https://www.wikidex.net/wiki/Semilla_milagro | https://images.wikidexcdn.net/mwuploads/wikidex/a/a2/latest/20230122124801/Semilla_milagro_EP.png | Ilustración de Semilla Milagro
+mystic_water | wiki | https://www.wikidex.net/wiki/Agua_m%C3%ADstica | https://images.wikidexcdn.net/mwuploads/wikidex/7/75/latest/20230122124919/Agua_m%C3%ADstica_EP.png | Ilustración de Agua Mística
+never_melt_ice | wiki | https://www.wikidex.net/wiki/Antiderretir | https://images.wikidexcdn.net/mwuploads/wikidex/5/57/latest/20230122125418/Hielo_perpetuo_EP.png | Ilustración de Hielo Perpetuo
+poison_barb | wiki | https://www.wikidex.net/wiki/Flecha_venenosa | https://images.wikidexcdn.net/mwuploads/wikidex/f/fa/latest/20230122125743/Flecha_venenosa_EP.png | Ilustración de Flecha Venenosa
+sharp_beak | wiki | https://www.wikidex.net/wiki/Pico_afilado | https://images.wikidexcdn.net/mwuploads/wikidex/b/bf/latest/20230122125002/Pico_afilado_EP.png | Ilustración de Pico Afilado
+silver_powder | wiki | https://www.wikidex.net/wiki/Polvo_plata | https://images.wikidexcdn.net/mwuploads/wikidex/8/8d/latest/20230122125025/Polvo_plata_EP.png | Ilustración de Polvo Plata
+soft_sand | wiki | https://www.wikidex.net/wiki/Arena_fina | https://images.wikidexcdn.net/mwuploads/wikidex/7/7d/latest/20230122125106/Arena_fina_EP.png | Ilustración de Arena Fina
+spell_tag | wiki | https://www.wikidex.net/wiki/Hechizo | https://images.wikidexcdn.net/mwuploads/wikidex/5/5d/latest/20230122125806/Hechizo_EP.png | Ilustración de Hechizo
+silk_scarf | wiki | https://www.wikidex.net/wiki/Pa%C3%B1uelo_de_seda | https://images.wikidexcdn.net/mwuploads/wikidex/5/52/latest/20230122124940/Pa%C3%B1uelo_de_seda_EP.png | Ilustración de Pañuelo de Seda
+twisted_spoon | wiki | https://www.wikidex.net/wiki/Cuchara_torcida | https://images.wikidexcdn.net/mwuploads/wikidex/9/90/latest/20230122125444/Cuchara_torcida_EP.png | Ilustración de Cuchara Torcida
+choice_band | wiki | https://www.wikidex.net/wiki/Cinta_elecci%C3%B3n | https://images.wikidexcdn.net/mwuploads/wikidex/8/85/latest/20230122133125/Cinta_Elecci%C3%B3n_EP.png | Ilustración de Cinta Elección
+choice_scarf | wiki | https://www.wikidex.net/wiki/Pa%C3%B1uelo_elecci%C3%B3n | https://images.wikidexcdn.net/mwuploads/wikidex/d/d0/latest/20230122133034/Pa%C3%B1uelo_elecci%C3%B3n_EP.png | Ilustración de Pañuelo Elección
+choice_specs | wiki | https://www.wikidex.net/wiki/Gafas_elecci%C3%B3n | https://images.wikidexcdn.net/mwuploads/wikidex/d/d0/latest/20230122133103/Gafas_Elecci%C3%B3n_EP.png | Ilustración de Lentes Elección/Gafas Elección
+life_orb | wiki | https://www.wikidex.net/wiki/Vidasfera | https://images.wikidexcdn.net/mwuploads/wikidex/5/57/latest/20230122133202/Vidasfera_EP.png | Ilustración de Vidaesfera/Vidasfera
+focus_sash | wiki | https://www.wikidex.net/wiki/Banda_focus | https://images.wikidexcdn.net/mwuploads/wikidex/b/be/latest/20230122140856/Banda_aguante_EP.png | Ilustración de Banda Aguante
+focus_band | wiki | https://www.wikidex.net/wiki/Cinta_focus | https://images.wikidexcdn.net/mwuploads/wikidex/f/ff/latest/20230122140924/Cinta_aguante_EP.png | Ilustración de Cinta Aguante
+eviolite | wiki | https://www.wikidex.net/wiki/Mineral_evolutivo | https://images.wikidexcdn.net/mwuploads/wikidex/6/6a/latest/20230122133225/Mineral_evolutivo_EP.png | Ilustración de Mineral Evolutivo
+assault_vest | wiki | https://www.wikidex.net/wiki/Chaleco_asalto | https://images.wikidexcdn.net/mwuploads/wikidex/b/bc/latest/20230122133013/Chaleco_asalto_EP.png | Ilustración de Chaleco Asalto
+rocky_helmet | wiki | https://www.wikidex.net/wiki/Casco_dentado | https://images.wikidexcdn.net/mwuploads/wikidex/c/c6/latest/20230122002043/Casco_Dentado_EP.png | Ilustración de Casco Dentado
+weakness_policy | wiki | https://www.wikidex.net/wiki/Seguro_debilidad | https://images.wikidexcdn.net/mwuploads/wikidex/3/30/latest/20230122130358/Seguro_de_debilidad_EP.png | Ilustración de Seguro de Debilidad
+light_clay | wiki | https://www.wikidex.net/wiki/Refleluz | https://images.wikidexcdn.net/mwuploads/wikidex/f/f9/latest/20230122142356/Refleluz_EP.png | Ilustración de Refleluz
+air_balloon | wiki | https://www.wikidex.net/wiki/Globo_helio | https://images.wikidexcdn.net/mwuploads/wikidex/c/cf/latest/20230122142813/Globo_Helio_EP.png | Ilustración de Globo con Helio/Globo Helio
+heavy_duty_boots | wiki | https://www.wikidex.net/wiki/Botas_gruesas | https://images.wikidexcdn.net/mwuploads/wikidex/b/b1/latest/20230122141203/Botas_gruesas_EP.png | Ilustración de Botas Gruesas
+covert_cloak | wiki | https://www.wikidex.net/wiki/Capa_Furtiva | https://images.wikidexcdn.net/mwuploads/wikidex/1/11/latest/20221230202817/Capa_furtiva_EP.png | Ilustración de Capa Furtiva
+loaded_dice | wiki | https://www.wikidex.net/wiki/Dado_Trucado | https://images.wikidexcdn.net/mwuploads/wikidex/8/8b/latest/20221213211136/Dado_trucado_EP.png | Ilustración de Dado Cargado/Dado Trucado
+mirror_herb | wiki | https://www.wikidex.net/wiki/Hierba_copia | https://images.wikidexcdn.net/mwuploads/wikidex/2/29/latest/20221213205601/Hierba_Copia_EP.png | Ilustración de Hierba Copia
+red_card | wiki | https://www.wikidex.net/wiki/Tarjeta_roja | https://images.wikidexcdn.net/mwuploads/wikidex/4/45/latest/20230122141242/Tarjeta_roja_EP.png | Ilustración de Tarjeta Roja
+eject_button | wiki | https://www.wikidex.net/wiki/Bot%C3%B3n_escape | https://images.wikidexcdn.net/mwuploads/wikidex/a/af/latest/20230122141333/Bot%C3%B3n_Escape_EP.png | Ilustración de Botón de Escape/Botón Escape
+protective_pads | wiki | https://www.wikidex.net/wiki/Paracontacto | https://images.wikidexcdn.net/mwuploads/wikidex/8/8e/latest/20230122141133/Paracontacto_EP.png | Ilustración de Almohadillas/Paracontacto
+ability_shield | wiki | https://www.wikidex.net/wiki/Escudo_Habilidad | https://images.wikidexcdn.net/mwuploads/wikidex/8/87/latest/20230122135448/Escudo_habilidad_EP.png | Ilustración de Escudo Habilidad
+booster_energy | wiki | https://www.wikidex.net/wiki/Energ%C3%ADa_potenciadora | https://images.wikidexcdn.net/mwuploads/wikidex/2/23/latest/20221219014602/Energ%C3%ADa_potenciadora_EP.png | Ilustración de Energía Potenciadora
+ever_stone | wiki | https://www.wikidex.net/wiki/Piedra_eterna | https://images.wikidexcdn.net/mwuploads/wikidex/0/02/latest/20230122134055/Piedra_eterna_EP.png | Ilustración de Piedra Eterna
+destiny_knot | wiki | https://www.wikidex.net/wiki/Lazo_destino | https://images.wikidexcdn.net/mwuploads/wikidex/f/f1/latest/20230122134131/Lazo_destino_EP.png | Ilustración de Hilo Destino/Lazo Destino
+xs_exp_candy | wiki | https://www.wikidex.net/wiki/Caramelo_experiencia_XS | https://images.wikidexcdn.net/mwuploads/wikidex/d/d2/latest/20230102191804/Caramelo_experiencia_XS_EP.png | Ilustración de Caramelo Experiencia XS
+s_exp_candy | wiki | https://www.wikidex.net/wiki/Caramelo_experiencia_S | https://images.wikidexcdn.net/mwuploads/wikidex/c/c3/latest/20230102191818/Caramelo_experiencia_S_EP.png | Ilustración de Caramelo Experiencia S
+m_exp_candy | wiki | https://www.wikidex.net/wiki/Caramelo_experiencia_M | https://images.wikidexcdn.net/mwuploads/wikidex/a/a5/latest/20230102191835/Caramelo_experiencia_M_EP.png | Ilustración de Caramelo Experiencia M
+l_exp_candy | wiki | https://www.wikidex.net/wiki/Caramelo_experiencia_L | https://images.wikidexcdn.net/mwuploads/wikidex/5/58/latest/20230102191848/Caramelo_experiencia_L_EP.png | Ilustración de Caramelo Experiencia L
+xl_exp_candy | wiki | https://www.wikidex.net/wiki/Caramelo_experiencia_XL | https://images.wikidexcdn.net/mwuploads/wikidex/c/c1/latest/20230102191903/Caramelo_experiencia_XL_EP.png | Ilustración de Caramelo Experiencia XL
+rare_candy | wiki | https://www.wikidex.net/wiki/Caramelo_raro | https://images.wikidexcdn.net/mwuploads/wikidex/f/fa/latest/20221031204856/Caramelo_raro_%28Ilustraci%C3%B3n%29.png | Ilustración de Caramelo Raro
+exp_share | mod | assets/pixelmon/textures/item/helditems/expshare.png
+exp_all | mod | assets/pixelmon/textures/item/expall.png
+pp_up | existing | pp_up.webp
+pp_max | existing | pp_max.webp
+ability_capsule | wiki | https://www.wikidex.net/wiki/C%C3%A1psula_habilidad | https://images.wikidexcdn.net/mwuploads/wikidex/3/3a/latest/20230102183819/C%C3%A1psula_habilidad_EP.png | Ilustración de Cápsula Habilidad
+ability_patch | wiki | https://www.wikidex.net/wiki/Parche_habilidad | https://images.wikidexcdn.net/mwuploads/wikidex/2/23/latest/20230102183852/Parche_habilidad_EP.png | Ilustración de Parche Habilidad
+silver_bottle_cap | wiki | https://www.wikidex.net/wiki/Chapa_plateada | https://images.wikidexcdn.net/mwuploads/wikidex/e/e0/latest/20230102191644/Chapa_Plateada_EP.png | Ilustración de Tapa Plateada/Chapa Plateada
+gold_bottle_cap | wiki | https://www.wikidex.net/wiki/Chapa_dorada | https://images.wikidexcdn.net/mwuploads/wikidex/1/1a/latest/20230102191658/Chapa_Dorada_EP.png | Ilustración de Tapa Dorada/Chapa Dorada
+protein | existing | protein.webp
+iron | existing | iron.webp
+zinc | existing | zinc.webp
+carbos | existing | carbos.webp
+calcium | existing | calcium.webp
+hp_up | existing | hp_up.webp
+clever_mochi | wiki | https://www.wikidex.net/wiki/Mochi_mente | https://images.wikidexcdn.net/mwuploads/wikidex/a/a5/latest/20230914212932/Mochi_mente_EP.png | Ilustración de Mochi Mente
+fresh_start_mochi | wiki | https://www.wikidex.net/wiki/Mochi_reinicio | https://images.wikidexcdn.net/mwuploads/wikidex/6/65/latest/20230914213011/Mochi_reinicio_EP.png | Ilustración de Mochi Reinicio
+pomeg_berry | wiki | https://www.wikidex.net/wiki/Baya_Grana | https://images.wikidexcdn.net/mwuploads/wikidex/d/d7/latest/20230102201051/Baya_Grana_EP.png | Ilustración de la Baya Grana
+kelpsy_berry | wiki | https://www.wikidex.net/wiki/Baya_Algama | https://images.wikidexcdn.net/mwuploads/wikidex/a/ae/latest/20230102201110/Baya_Algama_EP.png | Ilustración de la Baya Algama
+qualot_berry | wiki | https://www.wikidex.net/wiki/Baya_Ispero | https://images.wikidexcdn.net/mwuploads/wikidex/3/31/latest/20230102201127/Baya_Ispero_EP.png | Ilustración de la Baya Ispero
+hondew_berry | wiki | https://www.wikidex.net/wiki/Baya_Meluce | https://images.wikidexcdn.net/mwuploads/wikidex/3/30/latest/20230102201143/Baya_Meluce_EP.png | Ilustración de la Baya Meluce
+grepa_berry | wiki | https://www.wikidex.net/wiki/Baya_Uvav | https://images.wikidexcdn.net/mwuploads/wikidex/0/04/latest/20230102201207/Baya_Uvav_EP.png | Ilustración de la Baya Uvav
+tamato_berry | wiki | https://www.wikidex.net/wiki/Baya_Tamate | https://images.wikidexcdn.net/mwuploads/wikidex/d/d9/latest/20230102201228/Baya_Tamate_EP.png | Ilustración de la Baya Tamate
+macho_brace | wiki | https://www.wikidex.net/wiki/Brazal_firme | https://images.wikidexcdn.net/mwuploads/wikidex/e/e5/latest/20130831141332/Brazal_firme_%28Dream_World%29.png | Ilustración de Brazalete Firme/Brazal Firme
+power_anklet | wiki | https://www.wikidex.net/wiki/Franja_recia | https://images.wikidexcdn.net/mwuploads/wikidex/d/d8/latest/20230122143810/Tobillera_recia_EP.png | Ilustración de Tobillera Recia
+power_band | wiki | https://www.wikidex.net/wiki/Banda_recia | https://images.wikidexcdn.net/mwuploads/wikidex/5/50/latest/20230122143745/Banda_recia_EP.png | Ilustración de Banda Recia
+power_belt | wiki | https://www.wikidex.net/wiki/Cinto_recio | https://images.wikidexcdn.net/mwuploads/wikidex/0/08/latest/20230122143702/Cinto_recio_EP.png | Ilustración de Cinturón Recio/Cinto Recio
+power_bracer | wiki | https://www.wikidex.net/wiki/Brazal_recio | https://images.wikidexcdn.net/mwuploads/wikidex/8/88/latest/20230122143638/Brazal_recio_EP.png | Ilustración de Brazalete Recio/Brazal Recio
+power_lens | wiki | https://www.wikidex.net/wiki/Lente_recia | https://images.wikidexcdn.net/mwuploads/wikidex/3/37/latest/20230122143719/Lente_recia_EP.png | Ilustración de Lente Recio/Lente Recia
+power_weight | wiki | https://www.wikidex.net/wiki/Pesa_recia | https://images.wikidexcdn.net/mwuploads/wikidex/2/24/latest/20230122143610/Pesa_recia_EP.png | Ilustración de Pesa Recia
+mint_adamant | existing | mint_adamant.webp
+mint_bashful | wiki-shared | mint_serious.webp (misma ilustración amarilla)
+mint_bold | wiki | https://www.wikidex.net/wiki/Menta_osada | https://images.wikidexcdn.net/mwuploads/wikidex/d/d8/latest/20230102193740/Menta_azul_EP.png | Ilustración de Menta Osada
+mint_brave | wiki | https://www.wikidex.net/wiki/Menta_audaz | https://images.wikidexcdn.net/mwuploads/wikidex/a/ae/latest/20230102193234/Menta_roja_EP.png | Ilustración de Menta Audaz
+mint_calm | wiki | https://www.wikidex.net/wiki/Menta_serena | https://images.wikidexcdn.net/mwuploads/wikidex/2/22/latest/20230102192345/Menta_rosa_EP.png | Ilustración de Menta Serena
+mint_careful | wiki | https://www.wikidex.net/wiki/Menta_cauta | https://images.wikidexcdn.net/mwuploads/wikidex/2/22/latest/20230102192345/Menta_rosa_EP.png | Ilustración de Menta Cauta
+mint_docile | wiki-shared | mint_serious.webp (misma ilustración amarilla)
+mint_gentle | wiki | https://www.wikidex.net/wiki/Menta_amable | https://images.wikidexcdn.net/mwuploads/wikidex/2/22/latest/20230102192345/Menta_rosa_EP.png | Ilustración de Menta Amable
+mint_hardy | wiki-shared | mint_serious.webp (misma ilustración amarilla)
+mint_hasty | wiki | https://www.wikidex.net/wiki/Menta_activa | https://images.wikidexcdn.net/mwuploads/wikidex/f/f7/latest/20230102192136/Menta_verde_EP.png | Ilustración de Menta Activa
+mint_impish | wiki | https://www.wikidex.net/wiki/Menta_agitada | https://images.wikidexcdn.net/mwuploads/wikidex/d/d8/latest/20230102193740/Menta_azul_EP.png | Ilustración de Menta Agitada
+mint_jolly | existing | mint_jolly.webp
+mint_lax | wiki | https://www.wikidex.net/wiki/Menta_floja | https://images.wikidexcdn.net/mwuploads/wikidex/d/d8/latest/20230102193740/Menta_azul_EP.png | Ilustración de Menta Descuidada/Menta Floja
+mint_lonely | wiki | https://www.wikidex.net/wiki/Menta_hura%C3%B1a | https://images.wikidexcdn.net/mwuploads/wikidex/a/ae/latest/20230102193234/Menta_roja_EP.png | Ilustración de Menta Huraña
+mint_mild | wiki | https://www.wikidex.net/wiki/Menta_afable | https://images.wikidexcdn.net/mwuploads/wikidex/6/65/latest/20230102193920/Menta_cian_EP.png | Ilustración de Menta Cordial/Menta Afable
+mint_modest | existing | mint_modest.webp
+mint_naive | wiki | https://www.wikidex.net/wiki/Menta_ingenua | https://images.wikidexcdn.net/mwuploads/wikidex/f/f7/latest/20230102192136/Menta_verde_EP.png | Ilustración de Menta Ingenua
+mint_naughty | wiki | https://www.wikidex.net/wiki/Menta_p%C3%ADcara | https://images.wikidexcdn.net/mwuploads/wikidex/a/ae/latest/20230102193234/Menta_roja_EP.png | Ilustración de Menta Pícara
+mint_quiet | wiki | https://www.wikidex.net/wiki/Menta_mansa | https://images.wikidexcdn.net/mwuploads/wikidex/6/65/latest/20230102193920/Menta_cian_EP.png | Ilustración de Menta Apacible/Menta Mansa
+mint_quirky | wiki-shared | mint_serious.webp (misma ilustración amarilla)
+mint_rash | wiki | https://www.wikidex.net/wiki/Menta_alocada | https://images.wikidexcdn.net/mwuploads/wikidex/6/65/latest/20230102193920/Menta_cian_EP.png | Ilustración de Menta Alocada
+mint_relaxed | wiki | https://www.wikidex.net/wiki/Menta_pl%C3%A1cida | https://images.wikidexcdn.net/mwuploads/wikidex/d/d8/latest/20230102193740/Menta_azul_EP.png | Ilustración de Menta Relajada/Menta Plácida
+mint_sassy | wiki | https://www.wikidex.net/wiki/Menta_grosera | https://images.wikidexcdn.net/mwuploads/wikidex/2/22/latest/20230102192345/Menta_rosa_EP.png | Ilustración de Menta Grosera
+mint_serious | wiki | https://www.wikidex.net/wiki/Menta_seria | https://images.wikidexcdn.net/mwuploads/wikidex/d/d2/latest/20230102192923/Menta_amarilla_EP.png | Ilustración de Menta Seria
+mint_timid | existing | mint_timid.webp
+flame_orb | wiki | https://www.wikidex.net/wiki/Llamasfera | https://images.wikidexcdn.net/mwuploads/wikidex/8/88/latest/20230122141810/Llamasfera_EP.png | Ilustración de Llamaesfera/Llamasfera
+toxic_orb | wiki | https://www.wikidex.net/wiki/Toxisfera | https://images.wikidexcdn.net/mwuploads/wikidex/4/40/latest/20230122141748/Toxisfera_EP.png | Ilustración de Toxiesfera/Toxisfera
+heat_rock | wiki | https://www.wikidex.net/wiki/Roca_calor | https://images.wikidexcdn.net/mwuploads/wikidex/b/b9/latest/20230122143903/Roca_calor_EP.png | Ilustración de Roca Calor
+damp_rock | wiki | https://www.wikidex.net/wiki/Roca_lluvia | https://images.wikidexcdn.net/mwuploads/wikidex/0/05/latest/20230122143925/Roca_lluvia_EP.png | Ilustración de Roca Lluvia
+smooth_rock | wiki | https://www.wikidex.net/wiki/Roca_suave | https://images.wikidexcdn.net/mwuploads/wikidex/4/44/latest/20230122143944/Roca_Suave_EP.png | Ilustración de Roca Suave
+icy_rock | wiki | https://www.wikidex.net/wiki/Roca_helada | https://images.wikidexcdn.net/mwuploads/wikidex/1/10/latest/20230122144016/Roca_helada_EP.png | Ilustración de Roca Helada
+terrain_extender | wiki | https://www.wikidex.net/wiki/Cubresuelos | https://images.wikidexcdn.net/mwuploads/wikidex/4/44/latest/20230122142726/Cubresuelos_EP.png | Ilustración de Cubresuelos
+electric_seed | wiki | https://www.wikidex.net/wiki/Semilla_electro | https://images.wikidexcdn.net/mwuploads/wikidex/a/a0/latest/20230122144056/Semilla_electro_EP.png | Ilustración de Semilla Electro
+grassy_seed | wiki | https://www.wikidex.net/wiki/Semilla_hierba | https://images.wikidexcdn.net/mwuploads/wikidex/a/ae/latest/20230122144151/Semilla_hierba_EP.png | Ilustración de Semilla Césped/Semilla Hierba
+misty_seed | wiki | https://www.wikidex.net/wiki/Semilla_bruma | https://images.wikidexcdn.net/mwuploads/wikidex/0/0c/latest/20230122144119/Semilla_bruma_EP.png | Ilustración de Semilla Bruma
+psychic_seed | wiki | https://www.wikidex.net/wiki/Semilla_psique | https://images.wikidexcdn.net/mwuploads/wikidex/a/a9/latest/20230122144137/Semilla_psique_EP.png | Ilustración de Semilla Psique
+throat_spray | wiki | https://www.wikidex.net/wiki/Espray_bucal | https://images.wikidexcdn.net/mwuploads/wikidex/b/bd/latest/20221214022057/Espray_Bucal_EP.png | Ilustración de Aerosol Bucal/Espray Bucal
+room_service | wiki | https://www.wikidex.net/wiki/Servicio_raro | https://images.wikidexcdn.net/mwuploads/wikidex/2/24/latest/20221216145613/Servicio_raro_EP.png | Ilustración de Servicio Raro
+blunder_policy | wiki | https://www.wikidex.net/wiki/Seguro_fallo | https://images.wikidexcdn.net/mwuploads/wikidex/5/5d/latest/20230122130423/Seguro_de_fallo_EP.png | Ilustración de Seguro de Fallo
+adrenaline_orb | wiki | https://www.wikidex.net/wiki/Nerviosfera | https://images.wikidexcdn.net/mwuploads/wikidex/8/81/latest/20230122133645/Nerviosfera_EP.png | Ilustración de Nervioesfera/Nerviosfera
+punching_glove | wiki | https://www.wikidex.net/wiki/Guante_de_boxeo | https://images.wikidexcdn.net/mwuploads/wikidex/2/20/latest/20230121233247/Guante_de_boxeo_EP.png | Ilustración de Guante de Boxeo
+big_root | wiki | https://www.wikidex.net/wiki/Ra%C3%ADz_grande | https://images.wikidexcdn.net/mwuploads/wikidex/9/97/latest/20230122142302/Ra%C3%ADz_grande_EP.png | Ilustración de Raíz Grande
+zoom_lens | wiki | https://www.wikidex.net/wiki/Telescopio | https://images.wikidexcdn.net/mwuploads/wikidex/2/28/latest/20230122133537/Telescopio_EP.png | Ilustración de Telescopio
+bright_powder | wiki | https://www.wikidex.net/wiki/Polvo_brillo | https://images.wikidexcdn.net/mwuploads/wikidex/f/f8/latest/20230122142324/Polvo_brillo_EP.png | Ilustración de Polvo Brillo
+iron_ball | wiki | https://www.wikidex.net/wiki/Bola_f%C3%A9rrea | https://images.wikidexcdn.net/mwuploads/wikidex/f/f5/latest/20230122141727/Bola_f%C3%A9rrea_EP.png | Ilustración de Bola Férrea
+lagging_tail | wiki | https://www.wikidex.net/wiki/Cola_pl%C3%BAmbea | https://images.wikidexcdn.net/mwuploads/wikidex/e/e8/latest/20230122141840/Cola_pl%C3%BAmbea_EP.png | Ilustración de Cola Plúmbea
+sticky_barb | wiki | https://www.wikidex.net/wiki/Toxiestrella | https://images.wikidexcdn.net/mwuploads/wikidex/f/fe/latest/20230122142030/Toxiestrella_EP.png | Ilustración de Toxiestrella
+grip_claw | wiki | https://www.wikidex.net/wiki/Garra_garfio | https://images.wikidexcdn.net/mwuploads/wikidex/e/ef/latest/20230122134212/Garra_garfio_EP.png | Ilustración de Garra Garfio
+binding_band | wiki | https://www.wikidex.net/wiki/Banda_atadura | https://images.wikidexcdn.net/mwuploads/wikidex/a/ab/latest/20230122141944/Banda_atadura_EP.png | Ilustración de Banda Atadura
+absorb_bulb | wiki | https://www.wikidex.net/wiki/Tub%C3%A9rculo | https://images.wikidexcdn.net/mwuploads/wikidex/a/ae/latest/20230122130057/Tub%C3%A9rculo_EP.png | Ilustración de Tubérculo
+cell_battery | wiki | https://www.wikidex.net/wiki/Pila | https://images.wikidexcdn.net/mwuploads/wikidex/c/c3/latest/20230122130041/Pila_EP.png | Ilustración de Pila
+snowball | wiki | https://www.wikidex.net/wiki/Bola_de_nieve | https://images.wikidexcdn.net/mwuploads/wikidex/8/8d/latest/20230122130151/Bola_de_nieve_EP.png | Ilustración de Bola de Nieve
+luminous_moss | wiki | https://www.wikidex.net/wiki/Musgo_brillante | https://images.wikidexcdn.net/mwuploads/wikidex/2/29/latest/20230122130120/Musgo_brillante_EP.png | Ilustración de Musgo Brillante
+clear_amulet | wiki | https://www.wikidex.net/wiki/Clear_Amulet | https://images.wikidexcdn.net/mwuploads/wikidex/5/5c/latest/20230122134304/Amuleto_puro_EP.png | Ilustración de Amuleto Puro
+eject_pack | wiki | https://www.wikidex.net/wiki/Eject_Pack | https://images.wikidexcdn.net/mwuploads/wikidex/c/c4/latest/20221214023555/Mochila_escape_EP.png | Ilustración de Mochila de Escape/Mochila Escape
+fairy_feather | wiki | https://www.wikidex.net/wiki/Fairy_Feather | https://images.wikidexcdn.net/mwuploads/wikidex/d/d2/latest/20230914191008/Pluma_fe%C3%A9rica_EP.png | Ilustración de Pluma Feérica
+genius_mochi | wiki | https://www.wikidex.net/wiki/Mochi_intelecto | https://images.wikidexcdn.net/mwuploads/wikidex/6/62/latest/20230914212914/Mochi_intelecto_EP.png | Ilustración de Mochi Intelecto
+health_mochi | wiki | https://www.wikidex.net/wiki/Mochi_vigor | https://images.wikidexcdn.net/mwuploads/wikidex/9/9b/latest/20230914212527/Mochi_vigor_EP.png | Ilustración de Mochi Vigor
+magnet | wiki | https://www.wikidex.net/wiki/Magnet | https://images.wikidexcdn.net/mwuploads/wikidex/3/3c/latest/20230122125707/Im%C3%A1n_EP.png | Ilustración de Imán
+metal_coat | wiki | https://www.wikidex.net/wiki/Metal_Coat | https://images.wikidexcdn.net/mwuploads/wikidex/a/ae/latest/20230115182735/Revestimiento_met%C3%A1lico_EP.png | Ilustración de Revestimiento Metálico
+muscle_mochi | wiki | https://www.wikidex.net/wiki/Mochi_m%C3%BAsculo | https://images.wikidexcdn.net/mwuploads/wikidex/0/0c/latest/20230914212707/Mochi_m%C3%BAsculo_EP.png | Ilustración de Mochi Músculo
+power_herb | wiki | https://www.wikidex.net/wiki/Hierba_%C3%BAnica | https://images.wikidexcdn.net/mwuploads/wikidex/3/38/latest/20230122142915/Hierba_%C3%BAnica_EP.png | Ilustración de Hierba Única
+resist_mochi | wiki | https://www.wikidex.net/wiki/Mochi_aguante | https://images.wikidexcdn.net/mwuploads/wikidex/1/1d/latest/20230914212855/Mochi_aguante_EP.png | Ilustración de Mochi Aguante
+safety_goggles | wiki | https://www.wikidex.net/wiki/Safety_Goggles | https://images.wikidexcdn.net/mwuploads/wikidex/5/58/latest/20230122141114/Gafa_protectora_EP.png | Ilustración de Visor Protector/Gafa Protectora
+swift_mochi | wiki | https://www.wikidex.net/wiki/Mochi_%C3%ADmpetu | https://images.wikidexcdn.net/mwuploads/wikidex/7/77/latest/20230914212955/Mochi_%C3%ADmpetu_EP.png | Ilustración de Mochi Ímpetu
+leppa_berry | wiki | https://www.wikidex.net/wiki/Baya_Zanama | https://images.wikidexcdn.net/mwuploads/wikidex/3/3e/latest/20230205160315/Baya_Zanama_EP.png | Ilustración de la Baya Zanama
+metronome | wiki | https://www.wikidex.net/wiki/Metr%C3%B3nomo_%28objeto%29 | https://images.wikidexcdn.net/mwuploads/wikidex/1/11/latest/20230122130011/Metr%C3%B3nomo_EP.png | Ilustración de Metrónomo

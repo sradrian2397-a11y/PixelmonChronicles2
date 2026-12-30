@@ -130,7 +130,9 @@
             }
 
             .day-info {
-                flex-grow: 1;
+                flex: 1 1 0;
+                min-width: 0;
+                overflow-wrap: anywhere;
                 text-align: left;
                 padding-left: 15px;
 
@@ -150,6 +152,7 @@
 
             .day-action {
                 min-width: 120px;
+                flex-shrink: 0;
                 display: flex;
                 justify-content: flex-end;
 
@@ -201,7 +204,7 @@
                 border-color: #ec4899;
                 background: linear-gradient(90deg, rgba(236, 72, 153, 0.15), rgba(20, 20, 20, 0.8));
                 box-shadow: 0 0 15px rgba(236, 72, 153, 0.2);
-                transform: translateX(5px);
+                /* El estado destacado no desplaza la fila fuera del contenedor. */
 
                 .day-number {
                     color: #ec4899;
@@ -218,87 +221,115 @@
     }
 }
 
-@media (max-width: 1032px) {
-    .one {
-        display: none;
+/* --- DISTRIBUCIÓN RESPONSIVE EXCLUSIVA DE HOME --- */
+.home-page {
+    padding-inline: clamp(8px, 2vw, 24px);
+
+    > .home-menu {
+        min-width: 0;
+        max-width: 100%;
     }
-}
 
-@media (max-width: 768px) {
-    .streak-container {
-        .streak-row {
-            padding: 8px 10px;
-            min-height: 50px;
+    .menu-row {
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
 
-            .day-number {
-                font-size: 1.5rem;
-                min-width: 35px;
-            }
+    @media (max-width: 1032px) {
+        .menu-row.one {
+            display: none; /* Conservamos el comportamiento original del lore. */
+        }
+    }
 
-            .day-info {
-                padding-left: 10px;
-                padding-right: 5px;
-                min-width: 0;
+    @media (max-width: 767.98px) {
+        > .home-menu {
+            border-width: 3px;
+            border-radius: 20px;
+        }
 
-                h4 {
-                    font-size: 0.95rem;
-                    white-space: nowrap;
+        .home-menu .menu-row {
+            border-radius: 18px;
+        }
+
+        .streak-container {
+            .streak-row {
+                padding: 8px 10px;
+                min-height: 50px;
+
+                .day-number {
+                    font-size: 1.5rem;
+                    min-width: 35px;
+                    flex-shrink: 0;
                 }
 
-                p {
-                    font-size: 0.7rem;
-                    line-height: 1.2;
+                .day-info {
+                    padding-left: 8px;
+                    padding-right: 5px;
+
+                    h4 { font-size: 0.95rem; }
+                    p { font-size: 0.75rem; line-height: 1.3; }
                 }
-            }
 
-            .day-action {
-                min-width: 0;
-                flex-shrink: 0;
+                .day-action {
+                    min-width: 0;
 
-                button, span {
-                    padding: 5px 8px;
-                    font-size: 0.65rem;
-                    gap: 3px;
-                    white-space: nowrap;
+                    button, span {
+                        padding: 7px 8px;
+                        font-size: 0.75rem;
+                        gap: 4px;
+                        white-space: nowrap;
+                    }
+
+                    button { min-height: 44px; }
                 }
             }
         }
     }
-}
 
-@media (max-width: 576px) {
-    .streak-container {
-        .streak-row {
-            .day-info {
-                h4 {
-                    display: none;
+    @media (max-width: 575.98px) {
+        .streak-container {
+            .streak-row {
+                display: grid;
+                grid-template-columns: minmax(35px, 1fr) auto;
+                grid-template-areas:
+                    "number action"
+                    "info info";
+                gap: 6px 8px;
+
+                .day-number {
+                    grid-area: number;
+                    text-align: left;
+                    padding-left: 6px;
                 }
-                p {
-                    display: none;
+
+                .day-info {
+                    grid-area: info;
+                    padding: 0 6px;
+                    h4 { display: none; } /* El número de día ya está visible. */
+                    p { display: block; margin: 0; }
                 }
-            }
 
-            .day-action {
-                min-width: 0;
-                flex-shrink: 0;
-
-                button, span {
-                    padding: 6px 10px;
-                    font-size: 0.7rem;
-                    gap: 4px;
-                    white-space: nowrap;
+                .day-action {
+                    grid-area: action;
+                    justify-content: flex-end;
                 }
             }
         }
+
+        .home-menu .menu-row.three p {
+            font-size: 1rem;
+            text-align: left;
+        }
     }
 }
-
 
 /* --- LISTADO DE MODS / NORMAS --- */
 .mods-list-container {
   height: 250px;
   padding-top: 10px;
   overflow-y: auto;
+  overflow-wrap: anywhere;
+  min-width: 0;
   padding-right: 5px;
   display: flex;
   flex-direction: column;

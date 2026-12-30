@@ -1,11 +1,14 @@
 import bcrypt from 'bcryptjs';
-import crypto from 'crypto';
 import jwt from 'jsonwebtoken';
+import { credentialTag } from '../services/sessionCredentials.js';
+import {passwordBytesOk,checkLoginPassword,upgradeLegacyPassword} from '../services/passwordPolicy.js';
+import {createWebSession,revokeWebSession} from '../services/webSessions.js';
+import {cookieOptions} from '../middlewares/security.middleware.js';
 import { pool } from '../config/db.js';
 import { checkAndUpdateStreak } from '../utils/streakHelper.js';
 
 export const login = async (req, res) => {
-    const { usuario, password } = req.body;
+    const { usuario, password } = req.body || {};
 
     if (!usuario || !password) {
         return res.status(400).json({ message: 'Usuario y contraseña son requeridos.' });
@@ -15,7 +18,7 @@ export const login = async (req, res) => {
         return res.status(400).json({ message: 'Datos no válidos.' });
     }
 
-    if (usuario.length > 100 || password.length > 200) {
+    if (usuario.length > 100 || !passwordBytesOk(password)) {
         return res.status(400).json({ message: 'Datos no válidos.' });
     }
 
@@ -25,25 +28,13 @@ export const login = async (req, res) => {
             [usuario]
         );
 
-        if (rows.length === 0) {
-            return res.status(401).json({ message: 'Usuario o contraseña incorrectos.' });
-        }
-
-        const user = rows[0];
-        let dbPassword = user.passwd.toString();
-        let isValid = false;
-
-        if (dbPassword.startsWith('$2y$') || dbPassword.startsWith('$2a$') || dbPassword.startsWith('$2b$')) {
-            let bcryptHash = dbPassword;
-            if (dbPassword.startsWith('$2y$')) bcryptHash = dbPassword.replace('$2y$', '$2a$');
-            isValid = await bcrypt.compare(password, bcryptHash);
-        } else if (dbPassword.length === 64) {
-            const sha256Hash = crypto.createHash('sha256').update(password).digest('hex');
-            isValid = (sha256Hash === dbPassword);
-        }
-
-        if (!isValid) {
-            return res.status(401).json({ message: 'Usuario o contraseña incorrectos.' });
+        const user = rows.length===1?rows[0]:null;
+        const checked=await checkLoginPassword(bcrypt,password,user?.passwd);
+        if(!user||!checked.valid)return res.status(401).json({message:'Usuario o contraseña incorrectos.'});
+        let dbPassword=String(user.passwd);
+        if(checked.legacy){
+            dbPassword=await upgradeLegacyPassword(pool,bcrypt,user,password);
+            if(!dbPassword)return res.status(401).json({message:'Inicia sesión de nuevo.'});
         }
 
         await checkAndUpdateStreak(user.id);
@@ -53,26 +44,14 @@ export const login = async (req, res) => {
             return res.status(500).json({ message: 'Configuración del servidor incompleta' });
         }
 
+        const {jti,seconds}=await createWebSession(pool,user.id,user.rol);
         const token = jwt.sign(
-            {
-                id: user.id,
-                username: user.username,
-                rol: user.rol,
-                discordid: user.discordid,
-                minecraftuser: user.minecraftuser
-            },
+            {id:user.id,username:user.username,rol:user.rol,jti,
+             credential:credentialTag(process.env.JWT_SECRET,user.id,dbPassword)},
             process.env.JWT_SECRET,
-            { expiresIn: '24h' }
+            {algorithm:'HS256',expiresIn:seconds}
         );
-
-        // El token va en una cookie httpOnly: el JavaScript no puede leerla
-        res.cookie('pixelmon_token', token, {
-            httpOnly: true,
-            secure: process.env.NODE_ENV === 'production',
-            sameSite: 'lax',
-            path: '/',
-            maxAge: 24 * 60 * 60 * 1000
-        });
+        res.cookie('pixelmon_token',token,{...cookieOptions(),maxAge:seconds*1000});
 
         // Ya no devolvemos el token en el cuerpo
         res.json({
@@ -88,14 +67,18 @@ export const login = async (req, res) => {
         });
 
     } catch (error) {
-        console.error("🔥 Error en login:", error);
+        console.error('web-login-failed',error.code||error.name);
         res.status(500).json({ message: 'Error de conexión con el servidor.' });
     }
 };
 
-export const logout = (req, res) => {
-    res.clearCookie('pixelmon_token', { path: '/' });
-    res.json({ message: 'Sesión cerrada' });
+export const logout = async (req, res) => {
+    let decoded;
+    try{if(req.cookies?.pixelmon_token)decoded=jwt.verify(req.cookies.pixelmon_token,process.env.JWT_SECRET,{algorithms:['HS256']});}catch{}
+    try{if(decoded)await revokeWebSession(pool,decoded.id,decoded.jti);}
+    catch{console.warn('web-session-revocation-failed');return res.status(503).json({message:'No se pudo cerrar la sesión. Reintenta.'});}
+    res.clearCookie('pixelmon_token',cookieOptions());
+    res.json({message:'Sesión cerrada'});
 };
 
 export const me = async (req, res) => {
@@ -111,7 +94,7 @@ export const me = async (req, res) => {
 
         res.json({ user: rows[0] });
     } catch (error) {
-        console.error('Error en /me:', error);
+        console.error('web-profile-failed',error.code||error.name);
         res.status(500).json({ message: 'Error interno del servidor' });
     }
 };

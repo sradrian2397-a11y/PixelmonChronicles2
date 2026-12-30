@@ -1,0 +1,5 @@
+name: ChroniclesShopDelivery
+version: 0.1.3
+main: chronicles.shop.ChroniclesShopDelivery
+api-version: '1.21'
+description: Entrega independiente de los pedidos web.

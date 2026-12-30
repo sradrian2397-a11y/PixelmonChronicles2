@@ -1,0 +1,460 @@
+/* Pokédex: todos los estilos quedan limitados a esta página. */
+.pokedex-page {
+  --pdx-purple: #8b5cf6;
+  --pdx-pink: #f472b6;
+  --pdx-text: #e8e1ef;
+  --pdx-muted: #b6aabd;
+  width: 100%;
+  min-width: 0;
+  padding: clamp(10px, 3vw, 36px);
+  text-align: left;
+  color: var(--pdx-text);
+  overflow-wrap: anywhere;
+}
+.pokedex-page *, .pokedex-page *::before, .pokedex-page *::after { box-sizing: border-box; }
+.pokedex-page .pdx-shell { width: 100%; max-width: 1500px; margin: 0 auto; padding: clamp(12px, 2.5vw, 32px); background: rgba(57, 27, 55, .94); border: 2px solid #a132b5; border-radius: clamp(16px, 2.5vw, 32px); box-shadow: 0 0 22px #ac23bd55; min-width: 0; }
+.pokedex-page h1, .pokedex-page h2, .pokedex-page h3, .pokedex-page h4 { color: #e9b9ff; margin: 0 0 12px; font-weight: 800; line-height: 1.2; text-shadow: 0 0 10px #9716b44d; }
+.pokedex-page h1 { font-size: clamp(1.65rem, 3.5vw, 2.7rem); text-transform: uppercase; margin-bottom: 4px; }
+.pokedex-page h2 { font-size: clamp(1.5rem, 4vw, 2.6rem); margin: 8px 0 12px; }
+.pokedex-page h3 { font-size: clamp(1.15rem, 2vw, 1.45rem); }
+.pokedex-page h4 { font-size: 1rem; margin-top: 16px; }
+.pokedex-page p { margin: 0 0 10px; line-height: 1.5; }
+.pokedex-page a { color: #e9b9ff; text-decoration: none; }
+.pokedex-page .pdx-heading { display: flex; align-items: center; gap: 16px; padding-bottom: 20px; border-bottom: 1px solid #a855b44d; margin-bottom: 20px; }
+.pokedex-page .pdx-heading > svg { flex: 0 0 auto; color: var(--pdx-pink); font-size: clamp(1.6rem, 4vw, 2.4rem); }
+.pokedex-page .pdx-heading p { color: var(--pdx-muted); margin: 0; font-size: .9rem; }
+.pokedex-page .pdx-tabs { display: flex; gap: 8px; flex-wrap: wrap; margin: 0 0 18px; }
+.pokedex-page .pdx-button { display: inline-flex; min-height: 44px; align-items: center; justify-content: center; gap: 7px; padding: 8px 14px; border: 1px solid #7c3aed; border-radius: 9px; color: #e9c8ff; background: #17131c; font: inherit; font-size: .88rem; font-weight: 700; line-height: 1.3; cursor: pointer; text-decoration: none; max-width: 100%; white-space: normal; }
+.pokedex-page .pdx-button:hover:not(:disabled), .pokedex-page .pdx-button.is-active { background: #6d28d9; border-color: #b994ff; color: white; }
+.pokedex-page .pdx-button:disabled { opacity: .46; cursor: not-allowed; }
+.pokedex-page :focus-visible { outline: 2px solid #ff8bcc; outline-offset: 3px; }
+.pokedex-page .pdx-filters { display: flex; flex-wrap: wrap; align-items: end; gap: 12px; padding: clamp(10px, 1.7vw, 18px); background: #2e272e; border: 1px solid #74409a; border-radius: 14px; margin: 0 0 18px; }
+.pokedex-page .pdx-field { display: flex; flex: 1 1 145px; min-width: 0; flex-direction: column; gap: 6px; color: var(--pdx-muted); font-weight: 600; font-size: .84rem; }
+.pokedex-page .pdx-search { flex-basis: 245px; }
+.pokedex-page .pdx-search-box { display: flex; align-items: center; min-width: 0; border: 1px solid #7543a2; background: #151219; border-radius: 8px; padding: 0 11px; gap: 9px; }
+.pokedex-page .pdx-search-box svg { flex-shrink: 0; color: #caa3ef; }
+.pokedex-page input[type=search], .pokedex-page select { min-width: 0; width: 100%; max-width: 100%; min-height: 44px; color: #eee5f9; background: #151219; font: inherit; font-size: 1rem; }
+.pokedex-page input[type=search] { border: 0; background: transparent; padding: 7px 0; }
+.pokedex-page input[type=search]::placeholder { color: #b2a1bd; opacity: 1; }
+.pokedex-page select { border: 1px solid #7543a2; border-radius: 8px; padding: 8px; }
+.pokedex-page .pdx-switch { display: flex; min-height: 44px; align-items: center; gap: 7px; font-size: .88rem; font-weight: 700; color: #f5b5e5; cursor: pointer; }
+.pokedex-page .pdx-switch input { accent-color: #c94ca7; width: 18px; height: 18px; margin: 0; }
+.pokedex-page .pdx-results { font-size: .88rem; color: var(--pdx-muted); margin-bottom: 12px; }
+.pokedex-page .pdx-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(150px, 100%), 1fr)); gap: clamp(8px, 1.4vw, 16px); }
+.pokedex-page .pdx-pokemon { display: flex; flex-direction: column; min-width: 0; align-items: center; justify-content: flex-start; gap: 8px; padding: 12px 8px; color: #f6eafa; background: linear-gradient(145deg,#322a32,#211c27); border: 1px solid #8245ca; border-radius: 14px; text-align: center; transition: border-color .2s, background .2s; }
+.pokedex-page .pdx-pokemon:hover { border-color: #f472b6; background: #3d293e; }
+.pokedex-page .pdx-number { color: #c5acdf; font-size: .82rem; font-weight: 700; }
+.pokedex-page .pdx-pokemon .pdx-number { align-self: flex-start; }
+.pokedex-page .pdx-pokemon strong { font-size: 1rem; line-height: 1.2; }
+.pokedex-page .pdx-sprite, .pokedex-page .pdx-no-sprite { width: min(100%,108px); height: 96px; object-fit: contain; image-rendering: pixelated; }
+.pokedex-page .pdx-no-sprite { display: grid; place-items: center; font-size: 2.3rem; font-weight: 800; color: #ae8dc7; }
+.pokedex-page .pdx-types, .pokedex-page .pdx-move-stats { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; min-width: 0; }
+.pokedex-page .pdx-pokemon .pdx-types { justify-content: center; margin-top: auto; }
+.pokedex-page .pdx-type { display: inline-block; padding: 4px 8px; border-radius: 6px; font-weight: 700; font-size: .73rem; line-height: 1.2; background: #57515f; color: white; }
+.pokedex-page .pdx-type-normal { background: #595b51; }
+.pokedex-page .pdx-type-fire { background: #a63c25; }
+.pokedex-page .pdx-type-water { background: #275baf; }
+.pokedex-page .pdx-type-electric { background: #806007; }
+.pokedex-page .pdx-type-grass { background: #306c36; }
+.pokedex-page .pdx-type-ice { background: #256c80; }
+.pokedex-page .pdx-type-fighting { background: #9c3d31; }
+.pokedex-page .pdx-type-poison { background: #873a91; }
+.pokedex-page .pdx-type-ground { background: #78512b; }
+.pokedex-page .pdx-type-flying { background: #6156a0; }
+.pokedex-page .pdx-type-psychic { background: #ac3469; }
+.pokedex-page .pdx-type-bug { background: #60730f; }
+.pokedex-page .pdx-type-rock { background: #78612f; }
+.pokedex-page .pdx-type-ghost { background: #64408d; }
+.pokedex-page .pdx-type-dragon { background: #5535ac; }
+.pokedex-page .pdx-type-dark { background: #52404e; }
+.pokedex-page .pdx-type-steel { background: #526371; }
+.pokedex-page .pdx-type-fairy { background: #9e4679; }
+.pokedex-page .pdx-pager { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; margin-top: 18px; color: var(--pdx-muted); font-size: .85rem; }
+.pokedex-page .pdx-pager > div { display: flex; flex-wrap: wrap; gap: 8px; }
+.pokedex-page .pdx-notice { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 12px; border: 1px solid #88639e; border-radius: 10px; background: #251c2c; color: #e2c9ea; margin: 12px 0; font-size: .9rem; }
+.pokedex-page .pdx-back { margin-bottom: 16px; }
+.pokedex-page .pdx-hero { display: grid; grid-template-columns: minmax(0,200px) minmax(0,1fr); align-items: center; gap: clamp(12px,3vw,28px); padding: clamp(12px,2.4vw,24px); background: linear-gradient(135deg,#25202e,#37243b); border: 1px solid #ad5ee8; border-radius: 18px; margin-bottom: 20px; min-width: 0; }
+.pokedex-page .pdx-hero-art { display: grid; place-items: center; background: radial-gradient(ellipse,#6a3b805e,transparent 72%); min-width: 0; }
+.pokedex-page .pdx-hero-art .pdx-sprite, .pokedex-page .pdx-hero-art .pdx-no-sprite { width: min(100%, 180px); height: 160px; }
+.pokedex-page .pdx-form-controls { display: flex; align-items: end; gap: 12px; flex-wrap: wrap; margin-top: 16px; }
+.pokedex-page .pdx-form-controls .pdx-field { max-width: 360px; }
+.pokedex-page .pdx-detail-body { min-width: 0; }
+.pokedex-page .pdx-overview { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; }
+.pokedex-page .pdx-panel, .pokedex-page .pdx-row { min-width: 0; background: #2c262c; border: 1px solid #7746a7; border-radius: 12px; padding: clamp(12px,1.8vw,20px); }
+.pokedex-page .pdx-panel { border-width: 2px; }
+.pokedex-page .pdx-stat { display: grid; grid-template-columns: minmax(78px, .7fr) minmax(0,1fr) 32px; align-items: center; gap: 8px; margin: 12px 0; font-size: .84rem; }
+.pokedex-page .pdx-stat-track { width: 100%; height: 9px; border: 0; border-radius: 8px; background: #17131c; overflow: hidden; appearance: none; }
+.pokedex-page .pdx-stat-track::-webkit-progress-bar { background: #17131c; border-radius: 8px; }
+.pokedex-page .pdx-stat-track::-webkit-progress-value { background: linear-gradient(90deg,#8043dc,#f27ab9); border-radius: 8px; }
+.pokedex-page .pdx-stat-track::-moz-progress-bar { background: linear-gradient(90deg,#8043dc,#f27ab9); border-radius: 8px; }
+.pokedex-page .pdx-total { text-align: right; color: #e8b3fb; padding-top: 8px; }
+.pokedex-page .pdx-facts { margin: 8px 0; }
+.pokedex-page .pdx-facts > div { display: flex; justify-content: space-between; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; padding: 7px 0; border-bottom: 1px solid #ac91ad20; }
+.pokedex-page .pdx-facts dt { color: var(--pdx-muted); font-size: .85rem; font-weight: 500; }
+.pokedex-page .pdx-facts dd { margin: 0; text-align: right; font-size: .9rem; }
+.pokedex-page .pdx-ability { padding: 10px 0; border-bottom: 1px solid #ac91ad20; }
+.pokedex-page .pdx-ability small { color: #f4a8d7; }
+.pokedex-page .pdx-ability p { font-size: .9rem; color: var(--pdx-muted); margin-top: 6px; margin-bottom: 0; }
+.pokedex-page .pdx-rows { display: grid; gap: 10px; margin-bottom: 15px; }
+.pokedex-page .pdx-row-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 6px 16px; margin-bottom: 8px; }
+.pokedex-page .pdx-row-top strong { font-size: 1.05rem; }
+.pokedex-page .pdx-row-top > span, .pokedex-page .pdx-row p { font-size: .88rem; color: var(--pdx-muted); }
+.pokedex-page .pdx-move-stats { gap: 7px 14px; font-size: .85rem; margin-bottom: 8px; }
+.pokedex-page details summary { color: #e4b7f9; cursor: pointer; padding: 8px 0; font-size: .85rem; }
+.pokedex-page .pdx-biome { border-top: 1px solid #ac91ad20; padding: 8px 0; }
+.pokedex-page .pdx-biome small { display: block; color: var(--pdx-muted); font-size: .76rem; }
+.pokedex-page .pdx-biome ul { margin: 0; padding-left: 20px; font-size: .85rem; max-height: 240px; overflow-y: auto; }
+@media (max-width: 767px) {
+  .pokedex-page .pdx-overview { grid-template-columns: minmax(0,1fr); }
+  .pokedex-page .pdx-hero { grid-template-columns: minmax(0,120px) minmax(0,1fr); }
+  .pokedex-page .pdx-hero-art .pdx-sprite, .pokedex-page .pdx-hero-art .pdx-no-sprite { height: 120px; }
+}
+@media (max-width: 480px) {
+  .pokedex-page { padding: 8px; }
+  .pokedex-page .pdx-shell { padding: 10px; }
+  .pokedex-page .pdx-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .pokedex-page .pdx-filters { gap: 9px; }
+  .pokedex-page .pdx-field { flex-basis: 100%; }
+  .pokedex-page .pdx-tabs { gap: 6px; }
+  .pokedex-page .pdx-tabs .pdx-button { flex: 1 1 105px; padding: 7px 9px; }
+  .pokedex-page .pdx-hero { grid-template-columns: minmax(0,1fr); }
+  .pokedex-page .pdx-hero-art .pdx-sprite { width: 140px; height: 140px; }
+  .pokedex-page .pdx-pager { flex-direction: column; align-items: stretch; }
+  .pokedex-page .pdx-pager > div { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .pokedex-page .pdx-pokemon .pdx-sprite { height: 82px; }
+}
+@media (prefers-reduced-motion: reduce) { .pokedex-page .pdx-pokemon { transition: none; } }
+
+/* Fichas compactas y cuadrícula sincronizada con la paginación. */
+.pokedex-page .pdx-shell { padding: clamp(10px, 1.8vw, 24px); }
+.pokedex-page .pdx-heading { padding-bottom: 12px; margin-bottom: 14px; }
+.pokedex-page .pdx-heading h1 { font-size: clamp(1.55rem, 3vw, 2.25rem); }
+.pokedex-page .pdx-tabs { margin-bottom: 12px; }
+.pokedex-page .pdx-filters { padding: 10px 12px; margin-bottom: 12px; gap: 10px; }
+.pokedex-page .pdx-grid { gap: clamp(8px, 1vw, 13px); }
+.pokedex-page .pdx-cols-2 { grid-template-columns: repeat(2,minmax(0,1fr)); }
+.pokedex-page .pdx-cols-3 { grid-template-columns: repeat(3,minmax(0,1fr)); }
+.pokedex-page .pdx-cols-4 { grid-template-columns: repeat(4,minmax(0,1fr)); }
+.pokedex-page .pdx-cols-6 { grid-template-columns: repeat(6,minmax(0,1fr)); }
+.pokedex-page .pdx-cols-7 { grid-template-columns: repeat(7,minmax(0,1fr)); }
+.pokedex-page .pdx-cols-8 { grid-template-columns: repeat(8,minmax(0,1fr)); }
+.pokedex-page .pdx-pokemon { padding: 9px 5px; gap: 5px; border-radius: 12px; }
+.pokedex-page .pdx-pokemon .pdx-sprite, .pokedex-page .pdx-pokemon .pdx-no-sprite { height: 82px; width: min(100%,92px); }
+.pokedex-page .pdx-pokemon strong { font-size: .92rem; }
+.pokedex-page .pdx-type { padding: 3px 6px; font-size: .72rem; }
+.pokedex-page .pdx-hero { grid-template-columns: minmax(0,140px) minmax(0,1fr); padding: 12px 16px; margin-bottom: 12px; gap: 16px; }
+.pokedex-page .pdx-hero h2 { font-size: clamp(1.4rem,3vw,2rem); margin: 4px 0 7px; }
+.pokedex-page .pdx-hero-art .pdx-sprite, .pokedex-page .pdx-hero-art .pdx-no-sprite { width: min(100%,128px); height: 112px; }
+.pokedex-page .pdx-form-controls { margin-top: 8px; }
+.pokedex-page .pdx-back { margin-bottom: 10px; }
+.pokedex-page .pdx-panel, .pokedex-page .pdx-row { padding: clamp(10px,1vw,15px); }
+.pokedex-page .pdx-rows, .pokedex-page .pdx-overview { gap: 10px; }
+.pokedex-page .pdx-stat { margin: 8px 0; }
+.pokedex-page .pdx-facts { margin: 4px 0; }
+.pokedex-page .pdx-facts > div { padding: 5px 0; }
+.pokedex-page .pdx-row-top { margin-bottom: 5px; }
+.pokedex-page .pdx-row p { margin: 4px 0 0; }
+.pokedex-page .pdx-ability { padding: 7px 0; }
+.pokedex-page .pdx-extra { margin-top: 12px; }
+.pokedex-page .pdx-extra h4, .pokedex-page .pdx-row h4 { font-size: .9rem; margin: 8px 0 4px; }
+.pokedex-page .pdx-condition { padding: 7px 0; border-top: 1px solid #ac91ad30; font-size: .85rem; }
+.pokedex-page .pdx-hint { color: var(--pdx-muted); font-size: .82rem; margin-bottom: 8px; }
+.pokedex-page .pdx-move-table { border: 1px solid #7746a7; border-radius: 10px; background: #2c262c; overflow: hidden; min-width: 0; }
+.pokedex-page .pdx-move-header, .pokedex-page .pdx-move-line { display: grid; grid-template-columns: minmax(0,1.8fr) minmax(66px,.9fr) minmax(64px,.85fr) minmax(34px,.42fr) minmax(34px,.42fr) minmax(28px,.35fr) minmax(0,1.45fr); gap: 8px; align-items: start; padding: 8px 12px; }
+.pokedex-page .pdx-move-header { background: #3a2846; color: #e9c8ff; font-size: .75rem; font-weight: 700; }
+.pokedex-page .pdx-move-line { font-size: .85rem; line-height: 1.35; min-height: 38px; border-top: 1px solid #ac91ad26; }
+.pokedex-page .pdx-move-line:nth-child(odd) { background: #251f29; }
+.pokedex-page .pdx-move-line > * { min-width: 0; }
+.pokedex-page .pdx-move-name { font-weight: 700; }
+.pokedex-page .pdx-move-description summary { color: #e9c8ff; font-size: inherit; padding: 0; }
+.pokedex-page .pdx-move-description p { color: var(--pdx-muted); font-size: .78rem; font-weight: 400; margin: 6px 0 0; }
+.pokedex-page .pdx-move-number { font-weight: 700; font-variant-numeric: tabular-nums; }
+.pokedex-page .pdx-move-number small { display: none; }
+.pokedex-page .pdx-move-method { color: var(--pdx-muted); font-size: .78rem; }
+.pokedex-page .pdx-evolution-grid, .pokedex-page .pdx-spawn-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px; align-items: start; margin-bottom: 12px; }
+.pokedex-page .pdx-biomes { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(150px,100%),1fr)); gap: 6px; }
+.pokedex-page .pdx-biome { border: 1px solid #ac91ad24; border-radius: 7px; padding: 7px; font-size: .83rem; }
+.pokedex-page .pdx-biome-names { max-height: 180px; }
+.pokedex-page .pdx-materials { list-style: none; margin: 4px 0 0; padding: 0; }
+.pokedex-page .pdx-materials li { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 7px 0; border-bottom: 1px solid #ac91ad24; }
+.pokedex-page .pdx-materials b { color: #f5b5e5; white-space: nowrap; }
+.pokedex-page .pdx-catalog-moves .pdx-row { padding: 8px 12px; }
+.pokedex-page .pdx-catalog-moves .pdx-row-top { margin: 0; }
+.pokedex-page .pdx-catalog-moves .pdx-move-stats { margin-bottom: 0; }
+@media (max-width: 900px) {
+  .pokedex-page .pdx-spawn-grid { grid-template-columns: minmax(0,1fr); }
+}
+@media (max-width: 640px) {
+  .pokedex-page .pdx-evolution-grid { grid-template-columns: minmax(0,1fr); }
+  .pokedex-page .pdx-move-header { display: none; }
+  .pokedex-page .pdx-move-line { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 5px 8px; padding: 9px; }
+  .pokedex-page .pdx-move-name { grid-column: 1 / -1; }
+  .pokedex-page .pdx-move-category { grid-column: span 2; }
+  .pokedex-page .pdx-move-number small { display: inline; font-weight: 400; color: var(--pdx-muted); margin-right: 4px; }
+  .pokedex-page .pdx-move-method { grid-column: 1 / -1; }
+}
+@media (max-width: 480px) {
+  .pokedex-page .pdx-shell { padding: 10px; }
+  .pokedex-page .pdx-hero { grid-template-columns: minmax(0,1fr); padding: 10px; gap: 6px; }
+  .pokedex-page .pdx-hero-art .pdx-sprite, .pokedex-page .pdx-hero-art .pdx-no-sprite { height: 94px; }
+  .pokedex-page .pdx-pokemon .pdx-sprite { height: 72px; }
+}
+
+/* Rediseño inspirado en la Pokédex PHP del proyecto. No se modifica el layout global. */
+.pokedex-page .pdx-list-layout { display: grid; grid-template-columns: minmax(210px,250px) minmax(0,1fr); align-items: start; gap: clamp(12px,1.7vw,22px); }
+.pokedex-page .pdx-sidebar { min-width: 0; border: 2px solid #7944a2; border-radius: 15px; padding: 14px; background: #29232c; position: sticky; top: 130px; }
+.pokedex-page .pdx-sidebar-title { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; border-bottom: 1px solid #ad62c447; padding-bottom: 10px; margin-bottom: 12px; }
+.pokedex-page .pdx-sidebar-title h2 { display: flex; align-items: center; gap: 8px; font-size: 1.15rem; margin: 0; }
+.pokedex-page .pdx-sidebar-title svg { font-size: .9rem; color: var(--pdx-pink); }
+.pokedex-page .pdx-sidebar-fields { display: grid; gap: 14px; }
+.pokedex-page .pdx-sidebar-fields .pdx-field { min-width: 0; }
+.pokedex-page .pdx-sidebar-fields .pdx-field > span:first-child { text-transform: uppercase; font-size: .75rem; letter-spacing: .04em; font-weight: 700; }
+.pokedex-page .pdx-sidebar-fields .pdx-search-box { padding: 0 8px; gap: 6px; }
+.pokedex-page .pdx-sidebar-fields input[type=search] { font-size: .86rem; }
+.pokedex-page .pdx-reset { width: 100%; background: linear-gradient(135deg,#6824ae,#9e2c91); color: white; }
+.pokedex-page .pdx-mobile-filter { display: none; }
+.pokedex-page .pdx-list-content { min-width: 0; }
+.pokedex-page .pdx-cols-5 { grid-template-columns: repeat(5,minmax(0,1fr)); }
+.pokedex-page .pdx-pokemon { background: #2a252c; border: 2px solid #7746a7; padding: 8px; gap: 6px; transition: border-color .2s,box-shadow .2s; }
+.pokedex-page .pdx-pokemon:hover { border-color: #ef78b9; box-shadow: 0 0 18px #ed57bd33; }
+.pokedex-page .pdx-card-art { display: grid; place-items: center; background: radial-gradient(ellipse at center,#5a396c55,transparent 70%),#17131d; border: 1px solid #8050a333; border-radius: 9px; width: 100%; min-width: 0; height: 100px; }
+.pokedex-page .pdx-card-art .pdx-sprite, .pokedex-page .pdx-card-art .pdx-no-sprite { width: min(100%,100px); height: 86px; }
+.pokedex-page .pdx-card-cta { display: flex; justify-content: center; align-items: center; gap: 5px; background: #3a2244; color: #e6b9f1; font-size: .74rem; border-radius: 6px; padding: 5px; width: 100%; font-weight: 600; }
+.pokedex-page .pdx-pokemon:hover .pdx-card-cta { background: #7527a8; color: white; }
+.pokedex-page .pdx-detail-nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 12px; }
+.pokedex-page .pdx-detail-nav .pdx-back { margin-bottom: 0; }
+.pokedex-page .pdx-neighbors { display: flex; flex-wrap: wrap; gap: 8px; }
+.pokedex-page .pdx-neighbors .pdx-button { border-color: #a64b9f; border-radius: 20px; }
+.pokedex-page .pdx-hero-new { grid-template-columns: minmax(0,150px) minmax(0,1fr) minmax(0,240px); align-items: center; background: #2b2430; border: 2px solid #8e48b0; gap: 18px; padding: 16px; }
+.pokedex-page .pdx-hero-new .pdx-hero-art { border: 2px solid #a748bc; border-radius: 14px; background: radial-gradient(ellipse,#65408050,transparent 70%),#18131d; height: 140px; }
+.pokedex-page .pdx-hero-new .pdx-sprite { width: min(100%,132px); height: 128px; }
+.pokedex-page .pdx-hero-identity { min-width: 0; }
+.pokedex-page .pdx-hero-facts { display: flex; flex-wrap: wrap; gap: 5px 13px; font-size: .84rem; color: var(--pdx-muted); margin: 10px 0 6px; }
+.pokedex-page .pdx-hero-facts b { color: #efe4f5; }
+.pokedex-page .pdx-gender { display: flex; flex-wrap: wrap; gap: 6px; font-size: .85rem; }
+.pokedex-page .pdx-gender span { border: 1px solid #ac91ad35; border-radius: 6px; padding: 3px 8px; }
+.pokedex-page .pdx-male { color: #9dc8ff; background: #243650; }
+.pokedex-page .pdx-female { color: #ffc0e4; background: #4a2b44; }
+.pokedex-page .pdx-mega { font-size: .73rem; font-weight: 700; color: #ffe8a6; background: #554019; border-radius: 6px; padding: 3px 7px; }
+.pokedex-page .pdx-hero-new .pdx-form-controls { display: grid; gap: 8px; margin: 0; padding: 12px; border: 1px solid #8653a84f; background: #241e29; border-radius: 10px; min-width: 0; }
+.pokedex-page .pdx-section-nav, .pokedex-page .pdx-method-tabs { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 12px; }
+.pokedex-page .pdx-section-nav { padding: 8px; background: #241c2a; border: 1px solid #8153a04d; border-radius: 10px; }
+.pokedex-page .pdx-sheet { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; align-items: start; }
+.pokedex-page .pdx-sheet > *, .pokedex-page .pdx-overview-new > * { min-width: 0; scroll-margin-top: 136px; }
+.pokedex-page .pdx-sheet-wide { grid-column: 1 / -1; }
+.pokedex-page .pdx-overview-new { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; align-items: start; }
+.pokedex-page .pdx-overview-new > .pdx-panel, .pokedex-page .pdx-sheet-section { border: 1px solid #7d459f; border-left: 4px solid #d15cba; border-radius: 12px; background: #2c262e; padding: 13px; }
+.pokedex-page .pdx-overview-new h3, .pokedex-page .pdx-sheet-section > h3 { font-size: 1.1rem; padding-bottom: 9px; border-bottom: 1px solid #a855b44d; margin-bottom: 10px; }
+.pokedex-page .pdx-description { color: #f0e2f4; font-size: .9rem; }
+.pokedex-page .pdx-stat-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; }
+.pokedex-page .pdx-stat-tile { background: #201a26; border: 1px solid #8261a037; border-radius: 7px; padding: 8px; }
+.pokedex-page .pdx-stat-tile > div { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 3px; margin-bottom: 5px; font-size: .78rem; }
+.pokedex-page .pdx-stat-tile b { color: #f5bbeb; font-size: .96rem; }
+.pokedex-page .pdx-stat-tile .pdx-stat-track { display: block; height: 7px; }
+.pokedex-page .pdx-stat-total { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-top: 10px; padding: 9px; background: #43274c; border-radius: 7px; font-size: .82rem; }
+.pokedex-page .pdx-stat-total strong { color: #f6b9e8; font-size: 1.05rem; }
+.pokedex-page .pdx-sheet-section .pdx-evolution-grid { grid-template-columns: minmax(0,1fr); }
+.pokedex-page .pdx-sheet-section .pdx-evolution-grid .pdx-row { background: #231d29; }
+.pokedex-page .pdx-sheet-section .pdx-evolution-grid ~ h3, .pokedex-page .pdx-sheet-section > h3:not(:first-child) { font-size: .96rem; }
+.pokedex-page .pdx-sheet-section .pdx-notice { font-size: .8rem; margin: 8px 0; }
+.pokedex-page .pdx-lazy-note { color: var(--pdx-muted); font-size: .83rem; }
+.pokedex-page .pdx-mini-table { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: .82rem; }
+.pokedex-page .pdx-mini-table th, .pokedex-page .pdx-mini-table td { text-align: left; padding: 8px 5px; border-bottom: 1px solid #ac91ad30; overflow-wrap: anywhere; }
+.pokedex-page .pdx-mini-table th { background: #3a2846; color: #e8b3fb; font-size: .75rem; }
+.pokedex-page .pdx-mini-table th:first-child { width: 50%; }
+.pokedex-page .pdx-mini-table td:not(:first-child) { color: #e4c2ed; }
+.pokedex-page .pdx-stab, .pokedex-page .pdx-stab summary { color: #ffd77e; }
+.pokedex-page .pdx-category-physical { color: #ff9a94; }
+.pokedex-page .pdx-category-special { color: #9dc4ff; }
+.pokedex-page .pdx-category-status { color: #d3b9f7; }
+@media (max-width: 1199px) {
+  .pokedex-page .pdx-sheet { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .pokedex-page .pdx-overview-new { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .pokedex-page .pdx-overview-new > :last-child { grid-column: 1 / -1; }
+  .pokedex-page .pdx-hero-new { grid-template-columns: minmax(0,130px) minmax(0,1fr); }
+  .pokedex-page .pdx-hero-new .pdx-form-controls { grid-column: 1 / -1; grid-template-columns: minmax(0,1fr) auto; align-items: end; }
+}
+@media (max-width: 1023px) {
+  .pokedex-page .pdx-list-layout { grid-template-columns: minmax(0,1fr); gap: 12px; }
+  .pokedex-page .pdx-sidebar { position: static; padding: 10px; }
+  .pokedex-page .pdx-sidebar-title { margin: 0; border-bottom: 0; padding: 0; }
+  .pokedex-page .pdx-mobile-filter { display: inline-flex; }
+  .pokedex-page .pdx-sidebar-fields { display: none; }
+  .pokedex-page .pdx-sidebar-fields.is-open { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px; border-top: 1px solid #ad62c447; margin-top: 10px; padding-top: 10px; }
+}
+@media (max-width: 767px) {
+  .pokedex-page .pdx-sheet, .pokedex-page .pdx-overview-new { grid-template-columns: minmax(0,1fr); }
+  .pokedex-page .pdx-overview-new > :last-child { grid-column: auto; }
+  .pokedex-page .pdx-sheet > * { scroll-margin-top: 130px; }
+  .pokedex-page .pdx-section-nav .pdx-button { flex: 1 1 105px; }
+}
+@media (max-width: 480px) {
+  .pokedex-page .pdx-sidebar-fields.is-open { grid-template-columns: minmax(0,1fr); }
+  .pokedex-page .pdx-pokemon { padding: 6px; }
+  .pokedex-page .pdx-card-art { height: 83px; }
+  .pokedex-page .pdx-card-art .pdx-sprite { height: 73px; }
+  .pokedex-page .pdx-hero-new { grid-template-columns: minmax(0,1fr); gap: 10px; padding: 10px; }
+  .pokedex-page .pdx-hero-new .pdx-hero-art { height: 118px; }
+  .pokedex-page .pdx-hero-new .pdx-sprite { height: 108px; }
+  .pokedex-page .pdx-hero-new .pdx-form-controls { grid-template-columns: minmax(0,1fr); }
+  .pokedex-page .pdx-detail-nav { align-items: stretch; }
+  .pokedex-page .pdx-neighbors { width: 100%; }
+  .pokedex-page .pdx-neighbors .pdx-button { flex: 1 1 0; }
+}
+@media (prefers-reduced-motion: reduce) { .pokedex-page .pdx-pokemon { transition: none; } }
+
+/* Listado a pantalla completa como el PHP anterior, sin contenedor central. */
+.pokedex-page.pdx-full-list {
+  padding: clamp(10px,1.3vw,24px);
+}
+.pokedex-page.pdx-full-list > .pdx-shell {
+  max-width: none;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.pokedex-page.pdx-full-list .pdx-heading { margin-bottom: 12px; }
+.pokedex-page.pdx-full-list .pdx-list-layout { gap: clamp(12px,1.3vw,24px); }
+.pokedex-page.pdx-full-list .pdx-sidebar {
+  background: rgba(34,32,32,.96);
+  border: 3px solid #7b4898b3;
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 8px 20px #0005;
+}
+.pokedex-page.pdx-full-list .pdx-grid { gap: clamp(8px,1vw,16px); }
+.pokedex-page.pdx-full-list .pdx-card-art { height: 110px; }
+.pokedex-page.pdx-full-list .pdx-card-art .pdx-sprite { width: min(100%,104px); height: 96px; }
+.pokedex-page.pdx-full-list .pdx-list-scroll { min-width: 0; padding: 4px; }
+.pokedex-page.pdx-full-list .pdx-list-scroll::-webkit-scrollbar { width: 8px; }
+.pokedex-page.pdx-full-list .pdx-list-scroll::-webkit-scrollbar-track { background: #17131b; border-radius: 8px; }
+.pokedex-page.pdx-full-list .pdx-list-scroll::-webkit-scrollbar-thumb { background: linear-gradient(135deg,#740391,#ff00bf); border-radius: 8px; }
+.pokedex-page.pdx-full-list .pdx-list-scroll { scrollbar-width: thin; scrollbar-color: #b647b8 #17131b; }
+.pokedex-page.pdx-full-list .pdx-results { margin: 0 4px 10px; }
+.pokedex-page.pdx-full-list .pdx-pager { margin-top: 10px; padding: 8px 4px 0; border-top: 1px solid #9a5cad55; }
+
+/* La clase viene del ancho real medido en el panel derecho. */
+.pokedex-page.pdx-full-list .pdx-cols-2 { grid-template-columns: repeat(2,minmax(0,1fr)); }
+.pokedex-page.pdx-full-list .pdx-cols-3 { grid-template-columns: repeat(3,minmax(0,1fr)); }
+.pokedex-page.pdx-full-list .pdx-cols-4 { grid-template-columns: repeat(4,minmax(0,1fr)); }
+.pokedex-page.pdx-full-list .pdx-cols-5 { grid-template-columns: repeat(5,minmax(0,1fr)); }
+.pokedex-page.pdx-full-list .pdx-cols-6 { grid-template-columns: repeat(6,minmax(0,1fr)); }
+.pokedex-page.pdx-full-list .pdx-cols-7 { grid-template-columns: repeat(7,minmax(0,1fr)); }
+.pokedex-page.pdx-full-list .pdx-cols-8 { grid-template-columns: repeat(8,minmax(0,1fr)); }
+.pokedex-page.pdx-full-list .pdx-cols-9 { grid-template-columns: repeat(9,minmax(0,1fr)); }
+.pokedex-page.pdx-full-list .pdx-cols-10 { grid-template-columns: repeat(10,minmax(0,1fr)); }
+.pokedex-page.pdx-full-list .pdx-cols-11 { grid-template-columns: repeat(11,minmax(0,1fr)); }
+.pokedex-page.pdx-full-list .pdx-cols-12 { grid-template-columns: repeat(12,minmax(0,1fr)); }
+.pokedex-page.pdx-full-list .pdx-cols-13 { grid-template-columns: repeat(13,minmax(0,1fr)); }
+.pokedex-page.pdx-full-list .pdx-cols-14 { grid-template-columns: repeat(14,minmax(0,1fr)); }
+@media (min-width: 1024px) {
+  .pokedex-page.pdx-full-list .pdx-list-layout { grid-template-columns: clamp(240px,18vw,300px) minmax(0,1fr); }
+  .pokedex-page.pdx-full-list .pdx-sidebar { top: calc(var(--navbar-height,116px) + 10px); }
+}
+/* En escritorio el panel derecho se desplaza independientemente, como en PHP.
+   En ventanas bajas y móviles dejamos el scroll normal para no comprimir el contenido. */
+@media (min-width: 1024px) and (min-height: 650px) {
+  .pokedex-page.pdx-full-list {
+    height: calc(100vh - var(--navbar-height,116px) - 66px);
+    height: calc(100dvh - var(--navbar-height,116px) - 66px);
+    min-height: 0;
+  }
+  .pokedex-page.pdx-full-list > .pdx-shell { height: 100%; display: flex; flex-direction: column; min-height: 0; }
+  .pokedex-page.pdx-full-list .pdx-heading, .pokedex-page.pdx-full-list .pdx-tabs { flex: 0 0 auto; }
+  .pokedex-page.pdx-full-list .pdx-list-layout { flex: 1 1 0; min-height: 0; align-items: stretch; grid-template-rows: minmax(0,1fr); }
+  .pokedex-page.pdx-full-list .pdx-sidebar { position: static; align-self: start; max-height: 100%; overflow-y: auto; }
+  .pokedex-page.pdx-full-list .pdx-list-content { display: flex; flex-direction: column; min-height: 0; }
+  .pokedex-page.pdx-full-list .pdx-results, .pokedex-page.pdx-full-list .pdx-pager { flex: 0 0 auto; }
+  .pokedex-page.pdx-full-list .pdx-list-scroll { flex: 1 1 0; min-height: 0; overflow-y: auto; overflow-x: hidden; overscroll-behavior-y: contain; scrollbar-gutter: stable; }
+}
+@media (max-width: 1023px) {
+  .pokedex-page.pdx-full-list .pdx-sidebar { padding: 10px; }
+  .pokedex-page.pdx-full-list .pdx-list-scroll { padding: 2px; }
+}
+@media (max-width: 480px) {
+  .pokedex-page.pdx-full-list { padding: 8px; }
+  .pokedex-page.pdx-full-list .pdx-card-art { height: 84px; }
+  .pokedex-page.pdx-full-list .pdx-card-art .pdx-sprite { height: 73px; }
+}
+/* Pestañas reales: un panel visible, sin saltar al contenido de otra sección. */
+.pokedex-page .pdx-tab-content { width: 100%; min-width: 0; min-height: 160px; }
+.pokedex-page .pdx-tab-content .pdx-sheet-section .pdx-evolution-grid { grid-template-columns: repeat(auto-fill,minmax(min(320px,100%),1fr)); }
+.pokedex-page .pdx-tab-content .pdx-mini-table { max-width: 860px; }
+
+/* Forma alternativa que satisface la combinación de filtros. */
+.pokedex-page .pdx-form-match { color: #d7acff; font-size: .73rem; line-height: 1.2; overflow-wrap: anywhere; }
+@media (min-width: 1024px) {
+  .pokedex-page.pdx-full-list .pdx-sidebar-fields { gap: 10px; }
+}
+
+/* Guía de objetos: resumen compacto y usos al desplegar cada ficha. */
+.pokedex-page .pdx-item-filters { align-items: flex-end; }
+.pokedex-page .pdx-item-filters .pdx-reset { width: auto; flex: 0 0 auto; margin: 0; min-height: 44px; }
+.pokedex-page .pdx-item-card { padding: clamp(10px,1vw,15px); min-width: 0; }
+.pokedex-page .pdx-item-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+.pokedex-page .pdx-item-title { flex: 1 1 0; min-width: 0; display: grid; gap: 6px; overflow-wrap: anywhere; }
+.pokedex-page .pdx-item-title > small, .pokedex-page .pdx-item-meta { color: var(--pdx-muted); font-size: .79rem; }
+.pokedex-page .pdx-item-header > button { flex: 0 0 auto; }
+.pokedex-page .pdx-item-tags { display: flex; flex-wrap: wrap; gap: 5px; }
+.pokedex-page .pdx-item-tag { font-size: .72rem; color: #e6cef9; font-weight: 700; border: 1px solid #925cc880; background: #47295e; padding: 3px 7px; border-radius: 6px; }
+.pokedex-page .pdx-use-evolution { background: #57254a; color: #ffc0e8; }
+.pokedex-page .pdx-use-combat { background: #5b332f; color: #ffd1c2; }
+.pokedex-page .pdx-use-drop, .pokedex-page .pdx-use-wild_held { background: #294d41; color: #bce6cf; }
+.pokedex-page .pdx-use-medicine { background: #264759; color: #b9e8ff; }
+.pokedex-page .pdx-item-description { margin: 8px 0 0; overflow-wrap: anywhere; }
+.pokedex-page .pdx-item-preview { color: var(--pdx-muted); font-size: .87rem; }
+.pokedex-page .pdx-item-guide { display: grid; gap: 12px; margin-top: 12px; padding-top: 12px; border-top: 1px solid #a477bf55; min-width: 0; }
+.pokedex-page .pdx-item-guide > p { margin: 0; }
+.pokedex-page .pdx-item-section { border-radius: 9px; background: #19151f75; padding: 10px 12px; min-width: 0; }
+.pokedex-page .pdx-item-section h4 { margin: 0 0 8px; color: #edbbf8; }
+.pokedex-page .pdx-item-section h4 small { color: var(--pdx-muted); font-weight: 400; }
+.pokedex-page .pdx-item-relations { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(260px,100%),1fr)); gap: 6px; min-width: 0; }
+.pokedex-page .pdx-item-relation { display: flex; flex-direction: column; gap: 4px; padding: 8px; border: 1px solid #9472af35; border-radius: 6px; overflow-wrap: anywhere; min-width: 0; }
+.pokedex-page .pdx-item-link { display: inline-flex; gap: 5px; flex-wrap: wrap; align-items: center; font-weight: 700; color: #efb7f9; }
+.pokedex-page .pdx-item-evo-line { display: flex; align-items: center; flex-wrap: wrap; gap: 5px; }
+.pokedex-page .pdx-item-section > button { margin-top: 8px; }
+@media (max-width: 600px) {
+  .pokedex-page .pdx-item-filters .pdx-field { flex-basis: 100%; }
+  .pokedex-page .pdx-item-filters .pdx-reset { flex: 1 1 100%; }
+  .pokedex-page .pdx-item-header { flex-wrap: wrap; }
+  .pokedex-page .pdx-item-header > button { min-width: 100%; }
+  .pokedex-page .pdx-item-relations { grid-template-columns: minmax(0,1fr); }
+}
+
+/* V11.2: exclusivamente la pestaña Apariciones. Cada regla ocupa una fila completa. */
+.pokedex-page .pdx-spawn-grid { grid-template-columns: minmax(0,1fr); align-items: start; gap: 9px; }
+.pokedex-page .pdx-spawn-card { padding: 0; background: #231d29; overflow: hidden; }
+.pokedex-page .pdx-spawn-summary { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; padding: 13px 15px; cursor: pointer; list-style: none; }
+.pokedex-page .pdx-spawn-summary::-webkit-details-marker { display: none; }
+.pokedex-page .pdx-spawn-summary:hover { background: #392b45; }
+.pokedex-page .pdx-spawn-summary:focus-visible { outline: 2px solid #e8a9e3; outline-offset: -3px; border-radius: 10px; }
+.pokedex-page .pdx-spawn-title { display: grid; min-width: 0; gap: 3px; }
+.pokedex-page .pdx-spawn-title strong { color: #efc3f4; font-size: 1.03rem; }
+.pokedex-page .pdx-spawn-title small { font-size: .79rem; color: var(--pdx-muted); }
+.pokedex-page .pdx-spawn-summary-meta { display: flex; gap: 7px; align-items: center; flex-wrap: wrap; font-size: .82rem; }
+.pokedex-page .pdx-spawn-summary-meta > span:not(.pdx-spawn-chevron) { border: 1px solid #7d459f70; padding: 5px 8px; border-radius: 7px; color: #e8c9f3; font-variant-numeric: tabular-nums; background: #372642; }
+.pokedex-page .pdx-spawn-chevron { display: inline-block; color: #efc3f4; font-size: 1.24rem; transform-origin: center; }
+.pokedex-page .pdx-spawn-card[open] > summary .pdx-spawn-chevron { transform: rotate(180deg); }
+.pokedex-page .pdx-spawn-body { border-top: 1px solid #78519670; padding: 12px 15px 15px; min-width: 0; }
+.pokedex-page .pdx-spawn-card .pdx-biomes { grid-template-columns: minmax(0,1fr); gap: 7px; }
+.pokedex-page .pdx-spawn-card .pdx-biomes:empty { display: none; }
+.pokedex-page .pdx-spawn-biome-group { border: 1px solid #8261a04d; background: #211b27; padding: 9px; }
+.pokedex-page .pdx-spawn-biome-group > summary { cursor: pointer; color: #edccf1; }
+.pokedex-page .pdx-spawn-biome-group > summary span { color: var(--pdx-muted); margin-left: 9px; font-size: .78rem; font-weight: normal; }
+.pokedex-page .pdx-spawn-biome-group ul.pdx-spawn-biome-items { list-style: none; display: grid; grid-template-columns: repeat(auto-fit,minmax(min(240px,100%),1fr)); gap: 5px; padding: 5px 0 0; margin: 0; max-height: none; overflow: visible; }
+.pokedex-page .pdx-spawn-biome-entry { display: flex; align-items: center; justify-content: space-between; gap: 7px; background: #302637; border: 1px solid #80608d35; padding: 6px 8px; border-radius: 6px; min-width: 0; }
+.pokedex-page .pdx-spawn-biome-entry span { overflow-wrap: anywhere; min-width: 0; }
+.pokedex-page .pdx-biome-source { flex: 0 0 auto; border-radius: 5px; padding: 3px 5px; font-weight: 600; background: #3a2f47; color: #e1c8f2; font-size: .68rem; white-space: nowrap; }
+.pokedex-page .pdx-source-minecraft { color: #b6e3c9; background: #254537; }
+.pokedex-page .pdx-source-biomesoplenty { color: #b3d5ff; background: #293d5d; }
+.pokedex-page .pdx-source-pixelmon { color: #f5d493; background: #4a3a29; }
+.pokedex-page .pdx-source-chronicles { color: #f5bbea; background: #4c2b54; }
+@media (max-width: 640px) {
+  .pokedex-page .pdx-spawn-summary, .pokedex-page .pdx-spawn-body { padding: 10px; }
+  .pokedex-page .pdx-spawn-summary-meta { gap: 4px; font-size: .75rem; }
+  .pokedex-page .pdx-spawn-summary-meta > span:not(.pdx-spawn-chevron) { padding: 4px 6px; }
+}

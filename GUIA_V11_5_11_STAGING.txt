@@ -1,0 +1,310 @@
+PIXELMON CHRONICLES II — V11.5.11 STAGING
+========================================
+No modifica producción, saldos, cuentas ni el calendario. No repite tiradas.
+Recompensa diaria: se crea la fila padre de progreso en modo demo (0 visitas
+reales), dentro de la misma transacción de reclamación.
+Variocolor: entrega real al PC usando el puente ya instalado. El catálogo
+incluye las especies nacionales compatibles con el catálogo de Pixelmon y
+sprite válido, sin restricciones por tipos/semana. Nivel máximo de la semana
+en el momento de tirar; si se retrocede la semana demo, espera al desbloqueo.
+El catálogo técnico contiene 1021 especies nacionales; cuatro (666, 669,
+671, 869) no aparecen en los metadatos de formas verificados, por lo que no
+se añaden a ciegas. Se incluye a legendarios y singulares compatibles.
+Los shiny pendientes antiguos sin nivel se fijan al máximo de la semana
+en su primera reserva; no se vuelve a gastar ticket ni se repite tirada.
+Se conserva el Garbodor ya reclamado si sigue pendiente sin intento.
+Chat: especie, forma si no base, nivel, indicador variocolor. Se mantiene
+la lógica de entregas y los recibos del plugin existente.
+Backend: 211 tests correctos en la copia de trabajo. Java: falta compilar
+en un JDK 21; el script lo comprueba antes de sustituir el JAR.
+
+Copia solamente las líneas entre los marcadores. Mantén misma PowerShell.
+Si falla un paso, no hagas el siguiente.
+
+1. DESCOMPRIMIR Y ARCHIVAR
+PowerShell desde raíz del proyecto. Descarga el ZIP allí o en Descargas.
+
+/* COMANDO */
+& {
+    $ErrorActionPreference = 'Stop'
+    $global:fix11 = $null
+    $global:fix11Remote = $null
+    $global:fix11Checked = $false
+    $global:fix11Applied = $false
+    $name = 'Pixelmon_Chronicles_Entregas_V11_5_11_STAGING.zip'
+    if (!(Test-Path .\backend\package.json)) { throw 'Abre la raiz del proyecto.' }
+    $archive = Join-Path (Split-Path -Parent (Get-Location).Path) 'Pixelmon_Archivo_Versiones\01_Importantes'
+    $downloads = (Get-ItemProperty -LiteralPath 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Explorer\User Shell Folders' -Name '{374DE290-123F-4565-9164-39C4925E467B}').'{374DE290-123F-4565-9164-39C4925E467B}'
+    $downloads = [Environment]::ExpandEnvironmentVariables($downloads)
+    $source = @((Join-Path (Get-Location).Path $name), (Join-Path $downloads $name), (Join-Path $archive $name)) | Where-Object { Test-Path -LiteralPath $_ -PathType Leaf } | Select-Object -First 1
+    if (!$source) { throw 'ZIP no encontrado.' }
+    $temp = Join-Path $env:TEMP ('Chronicles_Fix11_' + (Get-Date -Format 'yyyyMMdd-HHmmss') + '_' + [guid]::NewGuid().ToString('N').Substring(0,8))
+    Expand-Archive -LiteralPath $source -DestinationPath $temp -ErrorAction Stop
+    if (!(Test-Path -LiteralPath "$temp\Actualizar_STAGING_V11_5_11.sh")) { throw 'ZIP incorrecto.' }
+    New-Item -ItemType Directory -Path $archive -Force | Out-Null
+    if ((Split-Path -Parent $source) -ne $archive) {
+        $dest = Join-Path $archive $name
+        if (Test-Path -LiteralPath $dest) { $dest = Join-Path $archive ('Pixelmon_Chronicles_Entregas_V11_5_11_' + [guid]::NewGuid().ToString('N').Substring(0,8) + '.zip') }
+        Move-Item -LiteralPath $source -Destination $dest -ErrorAction Stop
+    }
+    $global:fix11 = $temp
+    $global:fix11Remote = Split-Path -Leaf $temp
+    Write-Host "ZIP preparado: $fix11" -ForegroundColor Green
+}
+/* FIN COMANDO */
+
+2. TRANSFERIR, APAGAR EL SERVIDOR DE JUEGO Y SIMULAR
+Desde Pterodactyl apaga SOLO Minecraft de pruebas UUID
+59dce2c6-ff7a-490b-a73c-0d99ca24e7c2. No apagues Docker web ni MariaDB.
+Después PowerShell:
+
+/* COMANDO */
+& {
+    $global:fix11Checked = $false
+    if (!$fix11) { throw 'Falta paso 1.' }
+    scp -r "$fix11" "multiserver@192.168.1.29:"
+    if ($LASTEXITCODE -ne 0) { throw 'Transferencia fallida.' }
+    ssh -t multiserver@192.168.1.29 "sudo bash /home/multiserver/$fix11Remote/Actualizar_STAGING_V11_5_11.sh"
+    if ($LASTEXITCODE -ne 0) { throw 'Precheck fallido; no aplicar.' }
+    $global:fix11Checked = $true
+}
+/* FIN COMANDO */
+
+Esperado: STAGING aislado, conexión real configurada, no hay entregas en
+curso, PRECHECK CORRECTO. Si hay entregas en curso no fuerces.
+
+3. APLICAR BACKEND STAGING
+/* COMANDO */
+& {
+    if (!$fix11Checked) { throw 'Falta paso 2.' }
+    ssh -t multiserver@192.168.1.29 "sudo bash /home/multiserver/$fix11Remote/Actualizar_STAGING_V11_5_11.sh --apply"
+    if ($LASTEXITCODE -ne 0) { throw 'Actualizacion fallida; revisar rollback.' }
+    $global:fix11Applied = $true
+}
+/* FIN COMANDO */
+
+Esperado: STAGING V11.5.11 instalado. Frontend conserva 11.5.10.
+Minecraft sigue apagado. No se toca la BD directamente.
+
+4. CHAT DE MINECRAFT (OPCIONAL, AUN APAGADO)
+Comprueba que la imagen Java de Minecraft tiene javac. Compila contra la
+API Bukkit 1.21.1 y Gson ya utilizados en el plugin anterior. Los JAR de
+compilación no se instalan en Minecraft. La compilación no usa red.
+Si este paso falla, no apliques el plugin; el backend sigue funcionando
+con el JAR anterior, puedes probar diario y shiny igualmente.
+
+/* COMANDO */
+& {
+    $global:fix11ChatChecked = $false
+    if (!$fix11Applied) { throw 'Falta paso 3.' }
+    ssh -t multiserver@192.168.1.29 "sudo bash /home/multiserver/$fix11Remote/Actualizar_Chat_Minecraft.sh"
+    if ($LASTEXITCODE -ne 0) { throw 'Precheck chat fallido; no aplicar.' }
+    $global:fix11ChatChecked = $true
+}
+/* FIN COMANDO */
+
+Esperado: javac 21 y PRECHECK CHAT CORRECTO.
+
+/* COMANDO */
+& {
+    if (!$fix11ChatChecked) { throw 'Falta comprobacion de chat.' }
+    ssh -t multiserver@192.168.1.29 "sudo bash /home/multiserver/$fix11Remote/Actualizar_Chat_Minecraft.sh --apply"
+    if ($LASTEXITCODE -ne 0) { throw 'Compilacion o instalacion fallida. Revisar.' }
+}
+/* FIN COMANDO */
+
+Esperado: PLUGIN 0.1.5 instalado. Recibos y configuración intactos.
+Se conserva copia privada del JAR original.
+
+5. ARRANCAR Y RECONECTAR
+Arranca solo el Minecraft de pruebas desde Pterodactyl. Cuando esté listo:
+
+/* COMANDO */
+ssh -t multiserver@192.168.1.29 "sudo bash /home/multiserver/Chronicles_PC_20261226-183442_62ccc26f/Reconectar_Minecraft_STAGING.sh"
+/* FIN COMANDO */
+
+Esperado: conexión privada preparada; revisar consola Minecraft.
+
+6. COMPROBAR
+- Entra como Sradrian2. Espera la entrega del Garbodor ya reclamado.
+  No vuelvas a gastar un ticket para recuperar este premio.
+- Reclama el día 1: debe acreditar 300 PD y encolar la Poké Ball.
+  Repetir la solicitud no debe duplicar saldo ni objeto.
+- En la semana 3 prueba un nuevo shiny: nivel máximo 40 según configuración.
+  Si retrocedes la semana demo, el nivel se mantiene y no se entrega hasta
+  que vuelva a ser compatible. No se modifica la Órbita.
+- Verifica que el chat muestre nombre, nivel y estrella del variocolor.
+- Si algo queda en revisión, no fuerces entrega ni borres recibos.
+
+Este paquete solo aplica a STAGING V11.5.9 backend con Minecraft conectado.
+Incluye código y precheck Aplicar_V11_5_11.mjs para sincronizar DEV cuando
+DEV tenga también el backend V11.5.9 (no forzar si los hashes no coinciden).
+No se ha probado el resultado en el Debian real ni compilado Java aquí.
+
+
+
+DAR DE ALTA USUARIOS EN STAGING
+
+& {
+    $script = @'
+import {pool} from './config/db.js';
+import {assertStage,syntheticIdentity,uuidPattern} from './services/stageSimulationGuard.js';
+
+let c;
+
+try {
+    const {web,mc,uuid,apply} = params;
+
+    c = await pool.getConnection();
+    await assertStage(c);
+
+    const [[db]] = await c.query('SELECT DATABASE() AS db');
+
+    if (db.db !== 's1_stag' || process.env.CHRONICLES_STAGE_GAME_TEST !== '1') {
+        throw Error('Entorno STAGING no autorizado');
+    }
+
+    if (!uuidPattern.test(uuid) || !/^[a-zA-Z0-9_]{3,16}$/.test(mc)) {
+        throw Error('Identidad Minecraft invalida');
+    }
+
+    await c.beginTransaction();
+
+    const [[admin]] = await c.execute(
+        "SELECT id FROM users WHERE username='stage_admin' AND rol='administrador' FOR UPDATE"
+    );
+
+    const [users] = await c.execute(
+        "SELECT id,username,discordid,minecraftuser,minecraftuuid FROM users WHERE username=? AND rol='entrenador' FOR UPDATE",
+        [web]
+    );
+
+    if (!admin || users.length !== 1) {
+        throw Error('Cuenta no valida');
+    }
+
+    const u = users[0];
+    const discord = String(u.discordid || '');
+
+    if (!/^\d{15,22}$/.test(discord) || discord === syntheticIdentity(u.id).discordid) {
+        throw Error('Falta asociar el ID real de Discord');
+    }
+
+    if (u.minecraftuuid && u.minecraftuuid !== uuid ||
+        u.minecraftuser && u.minecraftuser.toLowerCase() !== mc.toLowerCase()) {
+        throw Error('Ya tiene otra cuenta Minecraft vinculada');
+    }
+
+    const [duplicates] = await c.execute(
+        "SELECT id FROM users WHERE id<>? AND (discordid=? OR minecraftuuid=? OR LOWER(minecraftuser)=LOWER(?)) FOR UPDATE",
+        [u.id,discord,uuid,mc]
+    );
+
+    const [wallet] = await c.execute(
+        "SELECT id FROM coins WHERE id=? FOR UPDATE",
+        [discord]
+    );
+
+    const [proofs] = await c.execute(
+        "SELECT * FROM chronicles_verified_links WHERE discord_id=? OR minecraft_uuid=? FOR UPDATE",
+        [discord,uuid]
+    );
+
+    if (duplicates.length || wallet.length !== 1) {
+        throw Error('Identidad duplicada o monedero no valido');
+    }
+
+    if (proofs.length && (proofs.length !== 1 ||
+        String(proofs[0].discord_id) !== discord ||
+        proofs[0].minecraft_uuid !== uuid ||
+        proofs[0].minecraft_name.toLowerCase() !== mc.toLowerCase() ||
+        proofs[0].verified_by !== 'STAGING_GAME')) {
+        throw Error('Existe otra vinculacion; revisar');
+    }
+
+    const [pending] = await c.execute(
+        "SELECT l.id FROM chronicles_shop_order_lines l JOIN chronicles_shop_orders o ON o.id=l.order_id WHERE o.user_id=? AND (l.attempt IS NOT NULL OR l.state IN ('processing','review')) LIMIT 1 FOR UPDATE",
+        [String(u.id)]
+    );
+
+    if (pending.length) {
+        throw Error('Hay entregas que requieren revision');
+    }
+
+    console.table([{
+        Usuario:web,
+        Minecraft:mc,
+        UUID:uuid,
+        Discord:discord
+    }]);
+
+    if (apply) {
+        if (!proofs.length) {
+            await c.execute(
+                "INSERT INTO chronicles_verified_links(discord_id,minecraft_uuid,minecraft_name,verified_by) VALUES(?,?,?,'STAGING_GAME')",
+                [discord,uuid,mc]
+            );
+        }
+
+        await c.execute(
+            "UPDATE users SET minecraftuser=?,minecraftuuid=? WHERE id=?",
+            [mc,uuid,u.id]
+        );
+
+        await c.execute(
+            "INSERT INTO chronicles_account_admin_events(actor_id,target_id,action,detail) VALUES(?,?,?,?)",
+            [String(admin.id),String(u.id),'minecraft_relink',JSON.stringify({environment:'STAGING',minecraft_name:mc,minecraft_uuid:uuid})]
+        );
+
+        await c.commit();
+        console.log('VINCULADO CORRECTAMENTE');
+    } else {
+        await c.rollback();
+        console.log('COMPROBACION CORRECTA. Sin cambios.');
+    }
+
+} catch(e) {
+    if(c) await c.rollback();
+    console.error(e.message);
+    process.exitCode = 1;
+} finally {
+    c?.release();
+    await pool.end();
+}
+'@
+
+    function Vincular-Staging($apply) {
+        $json = @{
+            web=$web; mc=$mc; uuid=$uuid; apply=$apply
+        } | ConvertTo-Json -Compress
+
+        $code = "const params = $json;`n$script"
+        $b64 = [Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes($code))
+
+        ssh -t multiserver@192.168.1.29 "sudo bash -c 'set -o pipefail; printf %s $b64 | base64 -d | docker compose -p chronicles-staging -f /srv/chronicles-staging-v11.5.2/compose.yaml --env-file /srv/chronicles-staging-v11.5.2/.env exec -T backend node --input-type=module -'"
+
+        if ($LASTEXITCODE -ne 0) {
+            throw 'Operacion detenida.'
+        }
+    }
+
+    $cantidad = 1
+
+    for ($i = 1; $i -le $cantidad; $i++) {
+        Write-Host "`n=== ENTRENADOR $i DE $cantidad ===" -ForegroundColor Cyan
+
+        $web = (Read-Host 'Usuario de la web STAGING').Trim()
+        $mc = (Read-Host 'Nombre del jugador Minecraft').Trim()
+        $uuid = (Read-Host 'UUID del jugador Minecraft').Trim().ToLowerInvariant()
+
+        Vincular-Staging $false
+
+        if ((Read-Host 'Comprueba los datos y escribe SI para vincular') -ceq 'SI') {
+            Vincular-Staging $true
+        } else {
+            Write-Host 'Vinculacion omitida.' -ForegroundColor Yellow
+        }
+    }
+
+    Write-Host "`nPROCESO FINALIZADO" -ForegroundColor Green
+}

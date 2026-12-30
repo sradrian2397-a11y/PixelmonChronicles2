@@ -1,0 +1,92 @@
+/* Only the administration product catalogue. Other shop tabs keep their natural height. */
+.shop-page.admin-shop-catalog {
+  box-sizing: border-box;
+  min-width: 0;
+}
+.shop-page.admin-shop-catalog > .shop-shell.shop-admin {
+  box-sizing: border-box;
+  min-width: 0;
+}
+.shop-page.admin-shop-catalog .admin-shop-layout,
+.shop-page.admin-shop-catalog .admin-shop-results,
+.shop-page.admin-shop-catalog .admin-shop-table {
+  min-width: 0;
+  box-sizing: border-box;
+}
+.shop-page.admin-shop-catalog .admin-shop-table {
+  overflow: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #b647b8 #17131b;
+}
+.shop-page.admin-shop-catalog .admin-shop-table th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: #38283e;
+}
+
+/* The four nested boxes must all have a bounded height. In particular, the
+   table must not determine either the height of the right-hand grid track
+   or the height of the whole card. Use scoped selectors so global shop
+   styles cannot restore the original intrinsic grid sizing. */
+@media (min-width: 1024px) and (min-height: 650px) {
+  .shop-page.admin-shop-catalog {
+    height: calc(100vh - var(--navbar-height, 116px) - 66px);
+    height: calc(100dvh - var(--navbar-height, 116px) - 66px);
+    min-height: 0;
+  }
+  .shop-page.admin-shop-catalog > .shop-shell.shop-admin {
+    height: 100%;
+    max-height: 100%;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+  }
+  .shop-page.admin-shop-catalog > .shop-shell.shop-admin > .shop-header,
+  .shop-page.admin-shop-catalog > .shop-shell.shop-admin > .shop-tabs,
+  .shop-page.admin-shop-catalog > .shop-shell.shop-admin > .shop-notice,
+  .shop-page.admin-shop-catalog > .shop-shell.shop-admin > .shop-error {
+    flex: 0 0 auto;
+  }
+  .shop-page.admin-shop-catalog .shop-layout.admin-shop-layout {
+    flex: 1 1 0px;
+    min-height: 0;
+    display: grid;
+    grid-template-columns: minmax(205px, 245px) minmax(0, 1fr);
+    grid-template-rows: minmax(0, 1fr);
+    align-items: stretch;
+  }
+  .shop-page.admin-shop-catalog .admin-shop-layout > .shop-filters {
+    position: static;
+    align-self: start;
+    min-height: 0;
+    max-height: 100%;
+    overflow: auto;
+    overscroll-behavior-y: contain;
+    scrollbar-width: thin;
+    scrollbar-color: #b647b8 #17131b;
+  }
+  .shop-page.admin-shop-catalog .shop-results.admin-shop-results {
+    display: grid;
+    grid-template-rows: auto minmax(0, 1fr) auto;
+    min-height: 0;
+    height: 100%;
+    overflow: hidden;
+  }
+  .shop-page.admin-shop-catalog .shop-table-wrap.admin-shop-table {
+    height: 100%;
+    min-height: 0;
+    max-height: 100%;
+    overflow: auto;
+    overscroll-behavior-y: contain;
+    scrollbar-gutter: stable;
+  }
+}
+/* At small heights/widths, keep natural document flow, but never let
+   an oversized product table extend beyond its card or the footer. */
+@media (max-width: 1023px), (max-height: 649px) {
+  .shop-page.admin-shop-catalog .shop-table-wrap.admin-shop-table {
+    max-height: min(65vh, 680px);
+    overflow: auto;
+  }
+}

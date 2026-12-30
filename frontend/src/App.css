@@ -1,10 +1,27 @@
-
 /* ============================================
    VARIABLES DEL LAYOUT
    ============================================ */
 
 :root {
-    --navbar-height: 120px;
+    --navbar-height: 116px;
+}
+
+@media (max-width: 1199.98px) {
+    :root {
+        --navbar-height: 90px;
+    }
+}
+
+@media (max-width: 767.98px) {
+    :root {
+        --navbar-height: 75px;
+    }
+}
+
+@media (max-width: 1199.98px) and (max-height: 480px) and (orientation: landscape) {
+    :root {
+        --navbar-height: 60px;
+    }
 }
 
 /* ============================================
@@ -54,4 +71,20 @@
     color: #e0aaff;
     font-weight: 800;
     text-shadow: 0 0 10px rgba(151, 22, 180, 0.5);
+}
+
+/* ============================================
+   FOOTER
+   ============================================ */
+
+.site-footer {
+    width: 100%;
+    min-width: 0;
+    flex-shrink: 0;
+    margin-top: 20px;
+    padding: 10px clamp(12px, 3vw, 24px);
+    background: #282c34;
+    color: white;
+    text-align: center;
+    overflow-wrap: anywhere;
 }

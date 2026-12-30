@@ -1,0 +1,32 @@
+.admin-season-page {
+  width: 100%;
+  .admin-season { max-width: 1500px; }
+  .season-header {
+    display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:1rem;
+    border-bottom:1px solid rgba(216,139,227,.2); padding-bottom:1rem; margin-bottom:1rem;
+    h2 { color:#e7adf7; font-weight:800; font-size:clamp(1.35rem, 3vw, 2rem); margin:0 0 .35rem; }
+    p { margin:0; color:#c0aabe; }
+  }
+  .season-status { border:1px solid #aa65ce; background:#392341; color:#edc0fb; padding:.45rem .8rem; border-radius:999px; font-size:.9rem; }
+  .season-stats,.season-fields,.season-levels { display:grid; gap:.75rem; grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr)); }
+  .season-stats > div,.season-form {
+    min-width:0; background:#29252c; border:1px solid #775091; border-radius:12px; padding:1rem;
+  }
+  .season-stats > div { display:flex; flex-direction:column; gap:.35rem; }
+  .season-stats span,.season-muted { color:#c0aabe; font-size:.9rem; }
+  .season-stats strong { color:#f0caf9; font-size:1.15rem; overflow-wrap:anywhere; }
+  .season-form { margin-top:1rem; color:#f4e9f5;
+    h3 { font-size:1.12rem; font-weight:750; color:#e7adf7; margin:.35rem 0 1rem; }
+    fieldset { border:0; padding:0; margin:0; min-width:0; }
+    label { display:flex; flex-direction:column; gap:.4rem; font-weight:650; min-width:0; }
+    input { width:100%; min-width:0; background:#18141e; color:#f6ebf7; border:1px solid #79539b; padding:.65rem; border-radius:8px; color-scheme:dark; }
+    input:focus-visible, button:focus-visible { outline:2px solid #f299d7; outline-offset:2px; }
+    input:disabled { opacity:.65; }
+    .season-fields { margin-bottom:1.25rem; }
+    .season-muted { margin:.85rem 0; }
+  }
+  .season-save { background:linear-gradient(110deg,#6624cf,#a3298b); border:1px solid #b777e5; color:white; padding:.75rem 1rem; font-weight:750; border-radius:8px; }
+  .season-save:disabled { opacity:.55; cursor:not-allowed; }
+  .season-feedback { padding:.65rem; border:1px solid #a477bf; border-radius:8px; color:#e7c7f5; }
+  .season-feedback.error { border-color:#f080a6; color:#ffb6cb; }
+}

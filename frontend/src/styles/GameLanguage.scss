@@ -1,0 +1,26 @@
+.game-language {
+ display:inline-flex; align-items:center; gap:4px; max-width:100%; flex-wrap:wrap;
+ padding:4px 5px 4px 8px; border:1px solid #795c91; border-radius:8px;
+ background:#211a2d; color:#e4ccec; font-size:.8rem; line-height:1.2;
+}
+.game-language-label{margin-right:4px;color:#d4c2df;font-size:.78rem;}
+.game-language button{
+ appearance:none; padding:6px 9px; border:1px solid transparent; border-radius:5px;
+ background:transparent;color:#e3d3ee;font:inherit;font-weight:650;cursor:pointer;min-height:30px;
+}
+.game-language button.is-active{background:#634283;border-color:#a884c8;color:white;}
+.game-language button:hover{background:#513860;color:white;}
+.game-language button:focus-visible{outline:2px solid #e6acf6;outline-offset:2px;}
+.pdx-heading .game-language{margin-left:auto;}
+.pdx-spawn-language-row{display:flex;justify-content:flex-end;align-items:center;margin-bottom:8px;}
+.pdx-spawn-summary-meta .pdx-rarity{font-weight:650;border:1px solid transparent;color:#fff;}
+.pdx-spawn-summary-meta .pdx-rarity-common{background:#545966;}
+.pdx-spawn-summary-meta .pdx-rarity-uncommon{background:#205f42;}
+.pdx-spawn-summary-meta .pdx-rarity-rare{background:#235a93;}
+.pdx-spawn-summary-meta .pdx-rarity-very{background:#72365d;}
+.pdx-spawn-summary-meta .pdx-rarity-ultra{background:#7226a6;}
+.pdx-spawn-summary-meta .pdx-rarity-unknown{background:#51465c;}
+@media(max-width:600px){.pdx-heading{flex-wrap:wrap;}.pdx-heading .game-language{margin-left:0;}.game-language-label{font-size:.72rem;}}
+.game-language-reward-control{display:flex;justify-content:flex-end;margin-bottom:8px;}
+
+.shop-header-actions:has(.game-language),.gh-header-actions:has(.game-language){flex-wrap:wrap;}

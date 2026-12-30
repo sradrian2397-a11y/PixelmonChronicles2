@@ -1,0 +1,181 @@
+AUDITORÍA DEL CATÁLOGO — PIXELMON CHRONICLES 2
+Fuente: JAR Pixelmon 9.4.3 facilitado por Adrián y migración 01_catalogo.sql.
+Es una comprobación del catálogo inicial, no de las modificaciones realizadas posteriormente en MariaDB local.
+
+Presets de NPC analizados: 158
+Variantes de venta con buyPrice positivo: 365
+Variantes incluidas: 365
+Variantes ausentes: 0
+Precios NPC registrados discrepantes: 0
+
+ESTADO INICIAL POR TIENDA
+pixelmon: 385 entradas / 287 publicadas / 98 borradores
+minecraft: 11 entradas / 0 publicadas / 11 borradores
+backpacks: 2 entradas / 0 publicadas / 2 borradores
+waystones: 1 entradas / 0 publicadas / 1 borradores
+framedblocks: 1 entradas / 0 publicadas / 1 borradores
+elevator: 1 entradas / 0 publicadas / 1 borradores
+server: 12 entradas / 0 publicadas / 12 borradores
+
+BORRADORES PIXELMON CON REGLA SEMANAL
+No publicar hasta confirmar precios y restricciones de temporada.
+Semana 2 | Piedra alba | Evolución | Precio 2100 PD
+Semana 4 | Crítico X | Combate | Precio 650 PD
+Semana 2 | Piedra noche | Evolución | Precio 2100 PD
+Semana 2 | Piedra fuego | Evolución | Precio 2100 PD
+Semana 4 | Protección X | Combate | Precio 1000 PD
+Semana 2 | Piedra hielo | Evolución | Precio 2100 PD
+Semana 2 | Piedra hoja | Evolución | Precio 2100 PD
+Semana 2 | Piedra lunar | Evolución | Precio 2100 PD
+Semana 4 | Rapid Ball | Captura | Precio 1000 PD
+Semana 4 | Sana Ball | Captura | Precio 300 PD
+Semana 4 | Cebo Ball | Captura | Precio 1000 PD
+Semana 4 | Malla Ball | Captura | Precio 1000 PD
+Semana 4 | Acopio Ball | Captura | Precio 1000 PD
+Semana 4 | Competi Ball | Captura | Precio 1000 PD
+Semana 6 | PP Máximos | Vitaminas | Precio 19800 PD
+Semana 6 | Más PP | Vitaminas | Precio 9800 PD
+Semana 2 | Piedra día | Evolución | Precio 2100 PD
+Semana 2 | Piedra solar | Evolución | Precio 2100 PD
+Semana 2 | Piedra trueno | Evolución | Precio 2100 PD
+Semana 2 | Piedra agua | Evolución | Precio 2100 PD
+Semana 4 | Precisión X | Combate | Precio 950 PD
+Semana 4 | Ataque X | Combate | Precio 500 PD
+Semana 4 | Defensa X | Combate | Precio 550 PD
+Semana 4 | Ataque especial X | Combate | Precio 350 PD
+Semana 4 | Defensa especial X | Combate | Precio 350 PD
+Semana 4 | Velocidad X | Combate | Precio 350 PD
+Semana 1 | Honor Ball | Captura | Precio NULL PD
+Semana 1 | Safari Ball | Captura | Precio NULL PD
+Semana 1 | Ente Ball | Captura | Precio NULL PD
+Semana 2 | Ensueño Ball | Captura | Precio NULL PD
+Semana 5 | Master Ball | Captura | Precio NULL PD
+Semana 2 | Éter | Curación | Precio NULL PD
+Semana 2 | Elixir | Curación | Precio NULL PD
+Semana 3 | Revivir máximo | Curación | Precio NULL PD
+Semana 3 | Éter máximo | Curación | Precio NULL PD
+Semana 3 | Elixir máximo | Curación | Precio NULL PD
+Semana 6 | Proteína | Vitaminas | Precio NULL PD
+Semana 6 | Hierro | Vitaminas | Precio NULL PD
+Semana 6 | Zinc | Vitaminas | Precio NULL PD
+Semana 6 | Carburante | Vitaminas | Precio NULL PD
+Semana 6 | Calcio | Vitaminas | Precio NULL PD
+Semana 6 | Más PS | Vitaminas | Precio NULL PD
+Semana 6 | Menta firme | Mentas | Precio NULL PD
+Semana 6 | Menta modesta | Mentas | Precio NULL PD
+Semana 6 | Menta alegre | Mentas | Precio NULL PD
+Semana 6 | Menta miedosa | Mentas | Precio NULL PD
+
+MENTAS AUSENTES (comparación con objetos registrados en el JAR)
+Menta tímida | pixelmon:mint_bashful
+Menta osada | pixelmon:mint_bold
+Menta audaz | pixelmon:mint_brave
+Menta serena | pixelmon:mint_calm
+Menta cauta | pixelmon:mint_careful
+Menta dócil | pixelmon:mint_docile
+Menta amable | pixelmon:mint_gentle
+Menta fuerte | pixelmon:mint_hardy
+Menta activa | pixelmon:mint_hasty
+Menta agitada | pixelmon:mint_impish
+Menta floja | pixelmon:mint_lax
+Menta huraña | pixelmon:mint_lonely
+Menta afable | pixelmon:mint_mild
+Menta ingenua | pixelmon:mint_naive
+Menta pícara | pixelmon:mint_naughty
+Menta mansa | pixelmon:mint_quiet
+Menta rara | pixelmon:mint_quirky
+Menta alocada | pixelmon:mint_rash
+Menta plácida | pixelmon:mint_relaxed
+Menta grosera | pixelmon:mint_sassy
+Menta seria | pixelmon:mint_serious
+
+BAYAS: 80 objetos en el JAR, 0 en catálogo. Recomendación: no vender todas; selección básica y resto exploración.
+Baya Guaya | pixelmon:aguav_berry
+Baya Aricoc | pixelmon:apicot_berry
+Baya Perasi | pixelmon:aspear_berry
+Baya Baribá | pixelmon:babiri_berry
+Baya Andano | pixelmon:belue_berry
+Baya Oram | pixelmon:bluk_berry
+Baya Alcho | pixelmon:charti_berry
+Baya Zreza | pixelmon:cheri_berry
+Baya Atania | pixelmon:chesto_berry
+Baya Chilan | pixelmon:chilan_berry
+Baya Pomaro | pixelmon:chople_berry
+Baya Kouba | pixelmon:coba_berry
+Baya Dillo | pixelmon:colbur_berry
+Baya Mais | pixelmon:cornn_berry
+Baya Chiri | pixelmon:custap_berry
+Baya Drash | pixelmon:drash_berry
+Baya Rudion | pixelmon:durin_berry
+Baya Eggant | pixelmon:eggant_berry
+Baya Enigma | pixelmon:enigma_berry
+Baya Higog | pixelmon:figy_berry
+Baya Gonlan | pixelmon:ganlon_berry
+Baya Ginema | pixelmon:ginema_berry
+Baya Uvav | pixelmon:grepa_berry
+Baya Anjiro | pixelmon:haban_berry
+Baya Meluce | pixelmon:hondew_berry
+Baya Pabaya | pixelmon:iapapa_berry
+Baya Jaboca | pixelmon:jaboca_berry
+Baya Drasi | pixelmon:kasib_berry
+Baya Kebia | pixelmon:kebia_berry
+Baya Biglia | pixelmon:kee_berry
+Baya Algama | pixelmon:kelpsy_berry
+Baya Kuo | pixelmon:kuo_berry
+Baya Zonlan | pixelmon:lansat_berry
+Baya Zanama | pixelmon:leppa_berry
+Baya Lichi | pixelmon:liechi_berry
+Baya Ziuela | pixelmon:lum_berry
+Baya Ango | pixelmon:mago_berry
+Baya Aostan | pixelmon:magost_berry
+Baya Maranga | pixelmon:maranga_berry
+Baya Lagro | pixelmon:mickle_berry
+Baya Lagro | pixelmon:micle_berry
+Baya Latano | pixelmon:nanab_berry
+Baya Niniku | pixelmon:niniku_berry
+Baya Monli | pixelmon:nomel_berry
+Baya Nutpea | pixelmon:nutpea_berry
+Baya Caoca | pixelmon:occa_berry
+Baya Aranja | pixelmon:oran_berry
+Baya Plama | pixelmon:pamtre_berry
+Baya Pasio | pixelmon:passho_berry
+Baya Payapa | pixelmon:payapa_berry
+Baya Meloc | pixelmon:pecha_berry
+Baya Caquic | pixelmon:persim_berry
+Baya Yapati | pixelmon:petaya_berry
+Baya Pinia | pixelmon:pinap_berry
+Baya Grana | pixelmon:pomeg_berry
+Baya Pumkin | pixelmon:pumkin_berry
+Baya Ispero | pixelmon:qualot_berry
+Baya Rautan | pixelmon:rabuta_berry
+Baya Safre | pixelmon:rawst_berry
+Baya Frambu | pixelmon:razz_berry
+Baya Tamar | pixelmon:rindo_berry
+Baya Hibis | pixelmon:roseli_berry
+Baya Magua | pixelmon:rowap_berry
+Baya Aslac | pixelmon:salac_berry
+Baya Acardo | pixelmon:shuca_berry
+Baya Zidra | pixelmon:sitrus_berry
+Baya Wikano | pixelmon:spelon_berry
+Baya Arabol | pixelmon:starf_berry
+Baya Strib | pixelmon:strib_berry
+Confite fruto | pixelmon:sweet_berry
+Baya Tamate | pixelmon:tamato_berry
+Baya Yecana | pixelmon:tanga_berry
+Baya Topo | pixelmon:topo_berry
+Baya Touga | pixelmon:touga_berry
+Baya Gualot | pixelmon:wacan_berry
+Baya Sambia | pixelmon:watmel_berry
+Baya Peragu | pixelmon:wepear_berry
+Baya Wiki | pixelmon:wiki_berry
+Baya Rimoya | pixelmon:yache_berry
+Baya Yago | pixelmon:yago_berry
+
+OTRAS RECOMENDACIONES — aún sin añadir
+Gloria Ball: pixelmon:cherish_ball (respetar exclusividad de eventos; no vender sin autorización).
+Objetos equipables: Restos, Cascabel Concha, Cinta Focus, Vidasfera, objetos de elección. Semana y precios por confirmar.
+Objetos de crianza: Lazo Destino, Piedra Eterna (si procede en las mecánicas de esta versión), según desbloqueo acordado.
+Entrenamiento: Caramelo raro, cápsula/parche habilidad, chapas y mochis; vigilar límites semanales y evitar duplicar ventajas de la tienda del servidor.
+Mega piedras y cristales Z: desbloqueo semanas 4 y 3 respectivamente; valorar solo obtención jugando, no venta general.
+No publicar decoraciones y correo solo para aumentar cantidad.
+La tienda Minecraft y las tiendas de mods todavía contienen solo ejemplos en borrador.

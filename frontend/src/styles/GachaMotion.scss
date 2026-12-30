@@ -1,0 +1,4 @@
+.chronicles-motion-control{display:inline-flex!important;align-items:center;justify-content:center;gap:7px;min-height:32px!important;width:auto!important;margin:10px 0!important;padding:6px 12px!important;font-size:.74rem!important;color:#d4badf!important;border:1px solid #735782!important;border-radius:20px!important;background:#241d2c!important;cursor:pointer;}
+.chronicles-motion-control::before{content:'';width:8px;height:8px;border-radius:50%;background:#867c92;}
+.chronicles-motion-control[aria-pressed=true]::before{background:#bd92e5;box-shadow:0 0 7px #b081dc80;}
+.chronicles-motion-control:focus-visible{outline:2px solid #e6bef7;}

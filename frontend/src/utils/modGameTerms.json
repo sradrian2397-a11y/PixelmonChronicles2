@@ -1,0 +1,4114 @@
+{
+  "item.sophisticatedbackpacks.backpack": [
+    "Mochila",
+    "Backpack"
+  ],
+  "item.sophisticatedbackpacks.copper_backpack": [
+    "Mochila de cobre",
+    "Copper Backpack"
+  ],
+  "item.sophisticatedbackpacks.iron_backpack": [
+    "Mochila de hierro",
+    "Iron Backpack"
+  ],
+  "item.sophisticatedbackpacks.gold_backpack": [
+    "Mochila de oro",
+    "Gold Backpack"
+  ],
+  "item.sophisticatedbackpacks.upgrade_base": [
+    "Base de mejora",
+    "Upgrade Base"
+  ],
+  "item.sophisticatedbackpacks.pickup_upgrade": [
+    "Mejora de recolección",
+    "Pickup Upgrade"
+  ],
+  "item.sophisticatedbackpacks.filter_upgrade": [
+    "Mejora de filtrado",
+    "Filter Upgrade"
+  ],
+  "item.sophisticatedbackpacks.crafting_upgrade": [
+    "Mejora de fabricación",
+    "Crafting Upgrade"
+  ],
+  "item.sophisticatedbackpacks.stonecutter_upgrade": [
+    "Mejora de cortapiedras",
+    "Stonecutter Upgrade"
+  ],
+  "block.waystones.waystone": [
+    "Waystone",
+    "Waystone"
+  ],
+  "block.waystones.mossy_waystone": [
+    "Waystone con musgo",
+    "Mossy Waystone"
+  ],
+  "block.waystones.sandy_waystone": [
+    "Waystone de arenisca",
+    "Sandy Waystone"
+  ],
+  "block.waystones.blackstone_waystone": [
+    "Waystone de piedra negra",
+    "Black Waystone"
+  ],
+  "block.waystones.deepslate_waystone": [
+    "Waystone de pizarra profunda",
+    "Deepslate Waystone"
+  ],
+  "block.waystones.end_stone_waystone": [
+    "Waystone de piedra del End",
+    "Ender Waystone"
+  ],
+  "block.waystones.red_nether_bricks_waystone": [
+    "Waystone de ladrillos rojos del Nether",
+    "Nether Waystone"
+  ],
+  "block.waystones.purpur_waystone": [
+    "Waystone de purpur",
+    "Purpur Waystone"
+  ],
+  "block.waystones.prismarine_waystone": [
+    "Waystone de prismarina",
+    "Prismarine Waystone"
+  ],
+  "block.waystones.mud_bricks_waystone": [
+    "Waystone de ladrillos de barro",
+    "Muddy Waystone"
+  ],
+  "item.waystones.warp_scroll": [
+    "Warp en Pergamino",
+    "Warp Scroll"
+  ],
+  "item.waystones.return_scroll": [
+    "Pergamino para volver",
+    "Return Scroll"
+  ],
+  "block.framedblocks.framed_cube": [
+    "Cubo enmarcado",
+    "Framed Cube"
+  ],
+  "block.framedblocks.framed_slab": [
+    "Losa enmarcada",
+    "Framed Slab"
+  ],
+  "block.framedblocks.framed_stairs": [
+    "Escaleras enmarcados",
+    "Framed Stairs"
+  ],
+  "block.framedblocks.framed_slope": [
+    "Rampa enmarcada",
+    "Framed Slope"
+  ],
+  "block.framedblocks.framed_slope_slab": [
+    "Rampa baja enmarcada",
+    "Framed Slope Slab"
+  ],
+  "block.framedblocks.framed_slope_panel": [
+    "Panel inclinado enmarcado",
+    "Framed Slope Panel"
+  ],
+  "block.framedblocks.framed_corner_slope": [
+    "Rampa de esquina enmarcada",
+    "Framed Corner Slope"
+  ],
+  "block.framedblocks.framed_inner_corner_slope": [
+    "Rampa de esquina interior enmarcada",
+    "Framed Inner Corner Slope"
+  ],
+  "block.framedblocks.framed_panel": [
+    "Panel enmarcado",
+    "Framed Panel"
+  ],
+  "block.framedblocks.framed_wall": [
+    "Muro enmarcado",
+    "Framed Wall"
+  ],
+  "block.framedblocks.framed_fence": [
+    "Valla enmarcada",
+    "Framed Fence"
+  ],
+  "block.framedblocks.framed_fence_gate": [
+    "Puerta de valla enmarcada",
+    "Framed Fence Gate"
+  ],
+  "block.framedblocks.framed_door": [
+    "Puerta enmarcada",
+    "Framed Door"
+  ],
+  "block.framedblocks.framed_trapdoor": [
+    "Trampilla enmarcada",
+    "Framed Trapdoor"
+  ],
+  "block.framedblocks.framed_pillar": [
+    "Pilar enmarcado",
+    "Framed Pillar"
+  ],
+  "block.framedblocks.framed_half_pillar": [
+    "Medio pilar enmarcado",
+    "Framed Half Pillar"
+  ],
+  "block.framedblocks.framed_pane": [
+    "Panel de cristal enmarcado",
+    "Framed Pane"
+  ],
+  "block.framedblocks.framed_bars": [
+    "Barrotes enmarcados",
+    "Framed Bars"
+  ],
+  "block.framedblocks.framed_lattice_block": [
+    "Celosía enmarcada",
+    "Framed Lattice"
+  ],
+  "block.framedblocks.framed_path": [
+    "Camino enmarcado",
+    "Framed Path"
+  ],
+  "block.framedblocks.framed_floor_board": [
+    "Tabla de suelo enmarcada",
+    "Framed Floor Board"
+  ],
+  "block.framedblocks.framed_wall_board": [
+    "Tabla de pared enmarcada",
+    "Framed Wall Board"
+  ],
+  "block.framedblocks.framed_prism": [
+    "Prisma enmarcado",
+    "Framed Prism"
+  ],
+  "block.framedblocks.framed_pyramid": [
+    "Pirámide enmarcada",
+    "Framed Pyramid"
+  ],
+  "block.framedblocks.framed_ladder": [
+    "Escalera de mano enmarcada",
+    "Framed Ladder"
+  ],
+  "block.framedblocks.framed_sign": [
+    "Cartel enmarcado",
+    "Framed Sign"
+  ],
+  "block.framedblocks.framed_lantern": [
+    "Farol enmarcado",
+    "Framed Lantern"
+  ],
+  "block.framedblocks.framed_torch": [
+    "Antorcha enmarcada",
+    "Framed Torch"
+  ],
+  "block.framedblocks.framed_flower_pot": [
+    "Maceta enmarcada",
+    "Framed Flower Pot"
+  ],
+  "block.framedblocks.framed_bookshelf": [
+    "Estantería enmarcado",
+    "Framed Bookshelf"
+  ],
+  "block.framedblocks.framed_chain": [
+    "Cadena enmarcada",
+    "Framed Chain"
+  ],
+  "block.framedblocks.framed_item_frame": [
+    "Marco enmarcado",
+    "Framed Item Frame"
+  ],
+  "item.framedblocks.framed_hammer": [
+    "Martillo de marcos",
+    "Framed Hammer"
+  ],
+  "item.framedblocks.framed_wrench": [
+    "Llave de marcos",
+    "Framed Wrench"
+  ],
+  "item.framedblocks.framed_screwdriver": [
+    "Destornillador de marcos",
+    "Framed Screwdriver"
+  ],
+  "item.framedblocks.framed_axe": [
+    "Hacha de marcos",
+    "Framed Axe"
+  ],
+  "item.framedblocks.framed_blueprint": [
+    "Plano de marcos",
+    "Framed Blueprint"
+  ],
+  "block.elevatorid.elevator_white": [
+    "Ascensor blanco",
+    "White Elevator"
+  ],
+  "block.elevatorid.elevator_orange": [
+    "Ascensor naranja",
+    "Orange Elevator"
+  ],
+  "block.elevatorid.elevator_magenta": [
+    "Ascensor magenta",
+    "Magenta Elevator"
+  ],
+  "block.elevatorid.elevator_light_blue": [
+    "Ascensor azul claro",
+    "Light Blue Elevator"
+  ],
+  "block.elevatorid.elevator_yellow": [
+    "Ascensor amarillo",
+    "Yellow Elevator"
+  ],
+  "block.elevatorid.elevator_lime": [
+    "Ascensor verde lima",
+    "Lime Elevator"
+  ],
+  "block.elevatorid.elevator_pink": [
+    "Ascensor rosa",
+    "Pink Elevator"
+  ],
+  "block.elevatorid.elevator_gray": [
+    "Ascensor gris",
+    "Gray Elevator"
+  ],
+  "block.elevatorid.elevator_light_gray": [
+    "Ascensor gris claro",
+    "Light Gray Elevator"
+  ],
+  "block.elevatorid.elevator_cyan": [
+    "Ascensor cian",
+    "Cyan Elevator"
+  ],
+  "block.elevatorid.elevator_purple": [
+    "Ascensor morado",
+    "Purple Elevator"
+  ],
+  "block.elevatorid.elevator_blue": [
+    "Ascensor azul",
+    "Blue Elevator"
+  ],
+  "block.elevatorid.elevator_brown": [
+    "Ascensor marrón",
+    "Brown Elevator"
+  ],
+  "block.elevatorid.elevator_green": [
+    "Ascensor verde",
+    "Green Elevator"
+  ],
+  "block.elevatorid.elevator_red": [
+    "Ascensor rojo",
+    "Red Elevator"
+  ],
+  "block.elevatorid.elevator_black": [
+    "Ascensor negro",
+    "Black Elevator"
+  ],
+  "item.naturescompass.naturescompass": [
+    "Brújula de la naturaleza",
+    "Nature's Compass"
+  ],
+  "item.artifacts.snowshoes": [
+    "Botas de Nieve",
+    "Snowshoes"
+  ],
+  "item.artifacts.flippers": [
+    "Aletas",
+    "Flippers"
+  ],
+  "item.artifacts.cowboy_hat": [
+    "Sombrero del Vaquero",
+    "Cowboy Hat"
+  ],
+  "item.artifacts.anglers_hat": [
+    "Sombrero de Pescador",
+    "Angler's Hat"
+  ],
+  "item.artifacts.whoopee_cushion": [
+    "Cojín de Pedos",
+    "Whoopee Cushion"
+  ],
+  "block.minecraft.oak_log": [
+    "Tronco de roble",
+    "Oak Log"
+  ],
+  "block.minecraft.oak_wood": [
+    "Leño de roble",
+    "Oak Wood"
+  ],
+  "block.minecraft.stripped_oak_log": [
+    "Tronco de roble sin corteza",
+    "Stripped Oak Log"
+  ],
+  "block.minecraft.stripped_oak_wood": [
+    "Leño de roble sin corteza",
+    "Stripped Oak Wood"
+  ],
+  "block.minecraft.oak_planks": [
+    "Tablones de roble",
+    "Oak Planks"
+  ],
+  "block.minecraft.oak_slab": [
+    "Losa de roble",
+    "Oak Slab"
+  ],
+  "block.minecraft.oak_stairs": [
+    "Escaleras de roble",
+    "Oak Stairs"
+  ],
+  "block.minecraft.oak_fence": [
+    "Valla de roble",
+    "Oak Fence"
+  ],
+  "block.minecraft.oak_fence_gate": [
+    "Puerta de valla de roble",
+    "Oak Fence Gate"
+  ],
+  "block.minecraft.oak_button": [
+    "Botón de roble",
+    "Oak Button"
+  ],
+  "block.minecraft.oak_pressure_plate": [
+    "Placa de presión de roble",
+    "Oak Pressure Plate"
+  ],
+  "block.minecraft.oak_door": [
+    "Puerta de roble",
+    "Oak Door"
+  ],
+  "block.minecraft.oak_trapdoor": [
+    "Trampilla de roble",
+    "Oak Trapdoor"
+  ],
+  "block.minecraft.oak_sign": [
+    "Cartel de roble",
+    "Oak Sign"
+  ],
+  "block.minecraft.oak_hanging_sign": [
+    "Cartel colgante de roble",
+    "Oak Hanging Sign"
+  ],
+  "item.minecraft.oak_boat": [
+    "Barca de roble",
+    "Oak Boat"
+  ],
+  "item.minecraft.oak_chest_boat": [
+    "Barca de roble con cofre",
+    "Oak Boat with Chest"
+  ],
+  "block.minecraft.spruce_log": [
+    "Tronco de abeto",
+    "Spruce Log"
+  ],
+  "block.minecraft.spruce_wood": [
+    "Leño de abeto",
+    "Spruce Wood"
+  ],
+  "block.minecraft.stripped_spruce_log": [
+    "Tronco de abeto sin corteza",
+    "Stripped Spruce Log"
+  ],
+  "block.minecraft.stripped_spruce_wood": [
+    "Leño de abeto sin corteza",
+    "Stripped Spruce Wood"
+  ],
+  "block.minecraft.spruce_planks": [
+    "Tablones de abeto",
+    "Spruce Planks"
+  ],
+  "block.minecraft.spruce_slab": [
+    "Losa de abeto",
+    "Spruce Slab"
+  ],
+  "block.minecraft.spruce_stairs": [
+    "Escaleras de abeto",
+    "Spruce Stairs"
+  ],
+  "block.minecraft.spruce_fence": [
+    "Valla de abeto",
+    "Spruce Fence"
+  ],
+  "block.minecraft.spruce_fence_gate": [
+    "Puerta de valla de abeto",
+    "Spruce Fence Gate"
+  ],
+  "block.minecraft.spruce_button": [
+    "Botón de abeto",
+    "Spruce Button"
+  ],
+  "block.minecraft.spruce_pressure_plate": [
+    "Placa de presión de abeto",
+    "Spruce Pressure Plate"
+  ],
+  "block.minecraft.spruce_door": [
+    "Puerta de abeto",
+    "Spruce Door"
+  ],
+  "block.minecraft.spruce_trapdoor": [
+    "Trampilla de abeto",
+    "Spruce Trapdoor"
+  ],
+  "block.minecraft.spruce_sign": [
+    "Cartel de abeto",
+    "Spruce Sign"
+  ],
+  "block.minecraft.spruce_hanging_sign": [
+    "Cartel colgante de abeto",
+    "Spruce Hanging Sign"
+  ],
+  "item.minecraft.spruce_boat": [
+    "Barca de abeto",
+    "Spruce Boat"
+  ],
+  "item.minecraft.spruce_chest_boat": [
+    "Barca de abeto con cofre",
+    "Spruce Boat with Chest"
+  ],
+  "block.minecraft.birch_log": [
+    "Tronco de abedul",
+    "Birch Log"
+  ],
+  "block.minecraft.birch_wood": [
+    "Leño de abedul",
+    "Birch Wood"
+  ],
+  "block.minecraft.stripped_birch_log": [
+    "Tronco de abedul sin corteza",
+    "Stripped Birch Log"
+  ],
+  "block.minecraft.stripped_birch_wood": [
+    "Leño de abedul sin corteza",
+    "Stripped Birch Wood"
+  ],
+  "block.minecraft.birch_planks": [
+    "Tablones de abedul",
+    "Birch Planks"
+  ],
+  "block.minecraft.birch_slab": [
+    "Losa de abedul",
+    "Birch Slab"
+  ],
+  "block.minecraft.birch_stairs": [
+    "Escaleras de abedul",
+    "Birch Stairs"
+  ],
+  "block.minecraft.birch_fence": [
+    "Valla de abedul",
+    "Birch Fence"
+  ],
+  "block.minecraft.birch_fence_gate": [
+    "Puerta de valla de abedul",
+    "Birch Fence Gate"
+  ],
+  "block.minecraft.birch_button": [
+    "Botón de abedul",
+    "Birch Button"
+  ],
+  "block.minecraft.birch_pressure_plate": [
+    "Placa de presión de abedul",
+    "Birch Pressure Plate"
+  ],
+  "block.minecraft.birch_door": [
+    "Puerta de abedul",
+    "Birch Door"
+  ],
+  "block.minecraft.birch_trapdoor": [
+    "Trampilla de abedul",
+    "Birch Trapdoor"
+  ],
+  "block.minecraft.birch_sign": [
+    "Cartel de abedul",
+    "Birch Sign"
+  ],
+  "block.minecraft.birch_hanging_sign": [
+    "Cartel colgante de abedul",
+    "Birch Hanging Sign"
+  ],
+  "item.minecraft.birch_boat": [
+    "Barca de abedul",
+    "Birch Boat"
+  ],
+  "item.minecraft.birch_chest_boat": [
+    "Barca de abedul con cofre",
+    "Birch Boat with Chest"
+  ],
+  "block.minecraft.jungle_log": [
+    "Tronco de jungla",
+    "Jungle Log"
+  ],
+  "block.minecraft.jungle_wood": [
+    "Leño de jungla",
+    "Jungle Wood"
+  ],
+  "block.minecraft.stripped_jungle_log": [
+    "Tronco de jungla sin corteza",
+    "Stripped Jungle Log"
+  ],
+  "block.minecraft.stripped_jungle_wood": [
+    "Leño de jungla sin corteza",
+    "Stripped Jungle Wood"
+  ],
+  "block.minecraft.jungle_planks": [
+    "Tablones de jungla",
+    "Jungle Planks"
+  ],
+  "block.minecraft.jungle_slab": [
+    "Losa de jungla",
+    "Jungle Slab"
+  ],
+  "block.minecraft.jungle_stairs": [
+    "Escaleras de jungla",
+    "Jungle Stairs"
+  ],
+  "block.minecraft.jungle_fence": [
+    "Valla de jungla",
+    "Jungle Fence"
+  ],
+  "block.minecraft.jungle_fence_gate": [
+    "Puerta de valla de jungla",
+    "Jungle Fence Gate"
+  ],
+  "block.minecraft.jungle_button": [
+    "Botón de jungla",
+    "Jungle Button"
+  ],
+  "block.minecraft.jungle_pressure_plate": [
+    "Placa de presión de jungla",
+    "Jungle Pressure Plate"
+  ],
+  "block.minecraft.jungle_door": [
+    "Puerta de jungla",
+    "Jungle Door"
+  ],
+  "block.minecraft.jungle_trapdoor": [
+    "Trampilla de jungla",
+    "Jungle Trapdoor"
+  ],
+  "block.minecraft.jungle_sign": [
+    "Cartel de jungla",
+    "Jungle Sign"
+  ],
+  "block.minecraft.jungle_hanging_sign": [
+    "Cartel colgante de jungla",
+    "Jungle Hanging Sign"
+  ],
+  "item.minecraft.jungle_boat": [
+    "Barca de jungla",
+    "Jungle Boat"
+  ],
+  "item.minecraft.jungle_chest_boat": [
+    "Barca de jungla con cofre",
+    "Jungle Boat with Chest"
+  ],
+  "block.minecraft.acacia_log": [
+    "Tronco de acacia",
+    "Acacia Log"
+  ],
+  "block.minecraft.acacia_wood": [
+    "Leño de acacia",
+    "Acacia Wood"
+  ],
+  "block.minecraft.stripped_acacia_log": [
+    "Tronco de acacia sin corteza",
+    "Stripped Acacia Log"
+  ],
+  "block.minecraft.stripped_acacia_wood": [
+    "Leño de acacia sin corteza",
+    "Stripped Acacia Wood"
+  ],
+  "block.minecraft.acacia_planks": [
+    "Tablones de acacia",
+    "Acacia Planks"
+  ],
+  "block.minecraft.acacia_slab": [
+    "Losa de acacia",
+    "Acacia Slab"
+  ],
+  "block.minecraft.acacia_stairs": [
+    "Escaleras de acacia",
+    "Acacia Stairs"
+  ],
+  "block.minecraft.acacia_fence": [
+    "Valla de acacia",
+    "Acacia Fence"
+  ],
+  "block.minecraft.acacia_fence_gate": [
+    "Puerta de valla de acacia",
+    "Acacia Fence Gate"
+  ],
+  "block.minecraft.acacia_button": [
+    "Botón de acacia",
+    "Acacia Button"
+  ],
+  "block.minecraft.acacia_pressure_plate": [
+    "Placa de presión de acacia",
+    "Acacia Pressure Plate"
+  ],
+  "block.minecraft.acacia_door": [
+    "Puerta de acacia",
+    "Acacia Door"
+  ],
+  "block.minecraft.acacia_trapdoor": [
+    "Trampilla de acacia",
+    "Acacia Trapdoor"
+  ],
+  "block.minecraft.acacia_sign": [
+    "Cartel de acacia",
+    "Acacia Sign"
+  ],
+  "block.minecraft.acacia_hanging_sign": [
+    "Cartel colgante de acacia",
+    "Acacia Hanging Sign"
+  ],
+  "item.minecraft.acacia_boat": [
+    "Barca de acacia",
+    "Acacia Boat"
+  ],
+  "item.minecraft.acacia_chest_boat": [
+    "Barca de acacia con cofre",
+    "Acacia Boat with Chest"
+  ],
+  "block.minecraft.dark_oak_log": [
+    "Tronco de roble oscuro",
+    "Dark Oak Log"
+  ],
+  "block.minecraft.dark_oak_wood": [
+    "Leño de roble oscuro",
+    "Dark Oak Wood"
+  ],
+  "block.minecraft.stripped_dark_oak_log": [
+    "Tronco de roble oscuro sin corteza",
+    "Stripped Dark Oak Log"
+  ],
+  "block.minecraft.stripped_dark_oak_wood": [
+    "Leño de roble oscuro sin corteza",
+    "Stripped Dark Oak Wood"
+  ],
+  "block.minecraft.dark_oak_planks": [
+    "Tablones de roble oscuro",
+    "Dark Oak Planks"
+  ],
+  "block.minecraft.dark_oak_slab": [
+    "Losa de roble oscuro",
+    "Dark Oak Slab"
+  ],
+  "block.minecraft.dark_oak_stairs": [
+    "Escaleras de roble oscuro",
+    "Dark Oak Stairs"
+  ],
+  "block.minecraft.dark_oak_fence": [
+    "Valla de roble oscuro",
+    "Dark Oak Fence"
+  ],
+  "block.minecraft.dark_oak_fence_gate": [
+    "Puerta de valla de roble oscuro",
+    "Dark Oak Fence Gate"
+  ],
+  "block.minecraft.dark_oak_button": [
+    "Botón de roble oscuro",
+    "Dark Oak Button"
+  ],
+  "block.minecraft.dark_oak_pressure_plate": [
+    "Placa de presión de roble oscuro",
+    "Dark Oak Pressure Plate"
+  ],
+  "block.minecraft.dark_oak_door": [
+    "Puerta de roble oscuro",
+    "Dark Oak Door"
+  ],
+  "block.minecraft.dark_oak_trapdoor": [
+    "Trampilla de roble oscuro",
+    "Dark Oak Trapdoor"
+  ],
+  "block.minecraft.dark_oak_sign": [
+    "Cartel de roble oscuro",
+    "Dark Oak Sign"
+  ],
+  "block.minecraft.dark_oak_hanging_sign": [
+    "Cartel colgante de roble oscuro",
+    "Dark Oak Hanging Sign"
+  ],
+  "item.minecraft.dark_oak_boat": [
+    "Barca de roble oscuro",
+    "Dark Oak Boat"
+  ],
+  "item.minecraft.dark_oak_chest_boat": [
+    "Barca de roble oscuro con cofre",
+    "Dark Oak Boat with Chest"
+  ],
+  "block.minecraft.mangrove_log": [
+    "Tronco de mangle",
+    "Mangrove Log"
+  ],
+  "block.minecraft.mangrove_wood": [
+    "Leño de mangle",
+    "Mangrove Wood"
+  ],
+  "block.minecraft.stripped_mangrove_log": [
+    "Tronco de mangle sin corteza",
+    "Stripped Mangrove Log"
+  ],
+  "block.minecraft.stripped_mangrove_wood": [
+    "Leño de mangle sin corteza",
+    "Stripped Mangrove Wood"
+  ],
+  "block.minecraft.mangrove_planks": [
+    "Tablones de mangle",
+    "Mangrove Planks"
+  ],
+  "block.minecraft.mangrove_slab": [
+    "Losa de mangle",
+    "Mangrove Slab"
+  ],
+  "block.minecraft.mangrove_stairs": [
+    "Escaleras de mangle",
+    "Mangrove Stairs"
+  ],
+  "block.minecraft.mangrove_fence": [
+    "Valla de mangle",
+    "Mangrove Fence"
+  ],
+  "block.minecraft.mangrove_fence_gate": [
+    "Puerta de valla de mangle",
+    "Mangrove Fence Gate"
+  ],
+  "block.minecraft.mangrove_button": [
+    "Botón de mangle",
+    "Mangrove Button"
+  ],
+  "block.minecraft.mangrove_pressure_plate": [
+    "Placa de presión de mangle",
+    "Mangrove Pressure Plate"
+  ],
+  "block.minecraft.mangrove_door": [
+    "Puerta de mangle",
+    "Mangrove Door"
+  ],
+  "block.minecraft.mangrove_trapdoor": [
+    "Trampilla de mangle",
+    "Mangrove Trapdoor"
+  ],
+  "block.minecraft.mangrove_sign": [
+    "Cartel de mangle",
+    "Mangrove Sign"
+  ],
+  "block.minecraft.mangrove_hanging_sign": [
+    "Cartel colgante de mangle",
+    "Mangrove Hanging Sign"
+  ],
+  "item.minecraft.mangrove_boat": [
+    "Barca de mangle",
+    "Mangrove Boat"
+  ],
+  "item.minecraft.mangrove_chest_boat": [
+    "Barca de mangle con cofre",
+    "Mangrove Boat with Chest"
+  ],
+  "block.minecraft.cherry_log": [
+    "Tronco de cerezo",
+    "Cherry Log"
+  ],
+  "block.minecraft.cherry_wood": [
+    "Leño de cerezo",
+    "Cherry Wood"
+  ],
+  "block.minecraft.stripped_cherry_log": [
+    "Tronco de cerezo sin corteza",
+    "Stripped Cherry Log"
+  ],
+  "block.minecraft.stripped_cherry_wood": [
+    "Leño de cerezo sin corteza",
+    "Stripped Cherry Wood"
+  ],
+  "block.minecraft.cherry_planks": [
+    "Tablones de cerezo",
+    "Cherry Planks"
+  ],
+  "block.minecraft.cherry_slab": [
+    "Losa de cerezo",
+    "Cherry Slab"
+  ],
+  "block.minecraft.cherry_stairs": [
+    "Escaleras de cerezo",
+    "Cherry Stairs"
+  ],
+  "block.minecraft.cherry_fence": [
+    "Valla de cerezo",
+    "Cherry Fence"
+  ],
+  "block.minecraft.cherry_fence_gate": [
+    "Puerta de valla de cerezo",
+    "Cherry Fence Gate"
+  ],
+  "block.minecraft.cherry_button": [
+    "Botón de cerezo",
+    "Cherry Button"
+  ],
+  "block.minecraft.cherry_pressure_plate": [
+    "Placa de presión de cerezo",
+    "Cherry Pressure Plate"
+  ],
+  "block.minecraft.cherry_door": [
+    "Puerta de cerezo",
+    "Cherry Door"
+  ],
+  "block.minecraft.cherry_trapdoor": [
+    "Trampilla de cerezo",
+    "Cherry Trapdoor"
+  ],
+  "block.minecraft.cherry_sign": [
+    "Cartel de cerezo",
+    "Cherry Sign"
+  ],
+  "block.minecraft.cherry_hanging_sign": [
+    "Cartel colgante de cerezo",
+    "Cherry Hanging Sign"
+  ],
+  "item.minecraft.cherry_boat": [
+    "Barca de cerezo",
+    "Cherry Boat"
+  ],
+  "item.minecraft.cherry_chest_boat": [
+    "Barca de cerezo con cofre",
+    "Cherry Boat with Chest"
+  ],
+  "block.minecraft.bamboo_block": [
+    "Bloque de bambú",
+    "Block of Bamboo"
+  ],
+  "block.minecraft.stripped_bamboo_block": [
+    "Bloque de bambú pelado",
+    "Block of Stripped Bamboo"
+  ],
+  "block.minecraft.bamboo_planks": [
+    "Tablones de bambú",
+    "Bamboo Planks"
+  ],
+  "block.minecraft.bamboo_slab": [
+    "Losa de bambú",
+    "Bamboo Slab"
+  ],
+  "block.minecraft.bamboo_stairs": [
+    "Escaleras de bambú",
+    "Bamboo Stairs"
+  ],
+  "block.minecraft.bamboo_fence": [
+    "Valla de bambú",
+    "Bamboo Fence"
+  ],
+  "block.minecraft.bamboo_fence_gate": [
+    "Puerta de valla de bambú",
+    "Bamboo Fence Gate"
+  ],
+  "block.minecraft.bamboo_button": [
+    "Botón de bambú",
+    "Bamboo Button"
+  ],
+  "block.minecraft.bamboo_pressure_plate": [
+    "Placa de presión de bambú",
+    "Bamboo Pressure Plate"
+  ],
+  "block.minecraft.bamboo_door": [
+    "Puerta de bambú",
+    "Bamboo Door"
+  ],
+  "block.minecraft.bamboo_trapdoor": [
+    "Trampilla de bambú",
+    "Bamboo Trapdoor"
+  ],
+  "block.minecraft.bamboo_sign": [
+    "Cartel de bambú",
+    "Bamboo Sign"
+  ],
+  "block.minecraft.bamboo_hanging_sign": [
+    "Cartel colgante de bambú",
+    "Bamboo Hanging Sign"
+  ],
+  "block.minecraft.crimson_stem": [
+    "Tallo carmesí",
+    "Crimson Stem"
+  ],
+  "block.minecraft.crimson_hyphae": [
+    "Hifas carmesí",
+    "Crimson Hyphae"
+  ],
+  "block.minecraft.stripped_crimson_stem": [
+    "Tallo carmesí pelado",
+    "Stripped Crimson Stem"
+  ],
+  "block.minecraft.stripped_crimson_hyphae": [
+    "Hifas carmesí peladas",
+    "Stripped Crimson Hyphae"
+  ],
+  "block.minecraft.crimson_planks": [
+    "Tablones carmesí",
+    "Crimson Planks"
+  ],
+  "block.minecraft.crimson_slab": [
+    "Losa carmesí",
+    "Crimson Slab"
+  ],
+  "block.minecraft.crimson_stairs": [
+    "Escaleras carmesí",
+    "Crimson Stairs"
+  ],
+  "block.minecraft.crimson_fence": [
+    "Valla carmesí",
+    "Crimson Fence"
+  ],
+  "block.minecraft.crimson_fence_gate": [
+    "Puerta de valla carmesí",
+    "Crimson Fence Gate"
+  ],
+  "block.minecraft.crimson_button": [
+    "Botón carmesí",
+    "Crimson Button"
+  ],
+  "block.minecraft.crimson_pressure_plate": [
+    "Placa de presión carmesí",
+    "Crimson Pressure Plate"
+  ],
+  "block.minecraft.crimson_door": [
+    "Puerta carmesí",
+    "Crimson Door"
+  ],
+  "block.minecraft.crimson_trapdoor": [
+    "Trampilla carmesí",
+    "Crimson Trapdoor"
+  ],
+  "block.minecraft.crimson_sign": [
+    "Cartel carmesí",
+    "Crimson Sign"
+  ],
+  "block.minecraft.crimson_hanging_sign": [
+    "Cartel colgante carmesí",
+    "Crimson Hanging Sign"
+  ],
+  "block.minecraft.warped_stem": [
+    "Tallo distorsionado",
+    "Warped Stem"
+  ],
+  "block.minecraft.warped_hyphae": [
+    "Hifas distorsionadas",
+    "Warped Hyphae"
+  ],
+  "block.minecraft.stripped_warped_stem": [
+    "Tallo distorsionado pelado",
+    "Stripped Warped Stem"
+  ],
+  "block.minecraft.stripped_warped_hyphae": [
+    "Hifas distorsionadas peladas",
+    "Stripped Warped Hyphae"
+  ],
+  "block.minecraft.warped_planks": [
+    "Tablones distorsionados",
+    "Warped Planks"
+  ],
+  "block.minecraft.warped_slab": [
+    "Losa distorsionada",
+    "Warped Slab"
+  ],
+  "block.minecraft.warped_stairs": [
+    "Escaleras distorsionadas",
+    "Warped Stairs"
+  ],
+  "block.minecraft.warped_fence": [
+    "Valla distorsionada",
+    "Warped Fence"
+  ],
+  "block.minecraft.warped_fence_gate": [
+    "Puerta de valla distorsionada",
+    "Warped Fence Gate"
+  ],
+  "block.minecraft.warped_button": [
+    "Botón distorsionado",
+    "Warped Button"
+  ],
+  "block.minecraft.warped_pressure_plate": [
+    "Placa de presión distorsionada",
+    "Warped Pressure Plate"
+  ],
+  "block.minecraft.warped_door": [
+    "Puerta distorsionada",
+    "Warped Door"
+  ],
+  "block.minecraft.warped_trapdoor": [
+    "Trampilla distorsionada",
+    "Warped Trapdoor"
+  ],
+  "block.minecraft.warped_sign": [
+    "Cartel distorsionado",
+    "Warped Sign"
+  ],
+  "block.minecraft.warped_hanging_sign": [
+    "Cartel colgante distorsionado",
+    "Warped Hanging Sign"
+  ],
+  "block.minecraft.bamboo_mosaic": [
+    "Mosaico de bambú",
+    "Bamboo Mosaic"
+  ],
+  "block.minecraft.bamboo_mosaic_slab": [
+    "Losa de mosaico de bambú",
+    "Bamboo Mosaic Slab"
+  ],
+  "block.minecraft.bamboo_mosaic_stairs": [
+    "Escaleras de mosaico de bambú",
+    "Bamboo Mosaic Stairs"
+  ],
+  "item.minecraft.bamboo_raft": [
+    "Balsa de bambú",
+    "Bamboo Raft"
+  ],
+  "item.minecraft.bamboo_chest_raft": [
+    "Balsa de bambú con cofre",
+    "Bamboo Raft with Chest"
+  ],
+  "block.minecraft.dirt": [
+    "Tierra",
+    "Dirt"
+  ],
+  "block.minecraft.coarse_dirt": [
+    "Tierra estéril",
+    "Coarse Dirt"
+  ],
+  "block.minecraft.rooted_dirt": [
+    "Tierra enraizada",
+    "Rooted Dirt"
+  ],
+  "block.minecraft.grass_block": [
+    "Césped",
+    "Grass Block"
+  ],
+  "block.minecraft.podzol": [
+    "Podsol",
+    "Podzol"
+  ],
+  "block.minecraft.mycelium": [
+    "Micelio",
+    "Mycelium"
+  ],
+  "block.minecraft.mud": [
+    "Barro",
+    "Mud"
+  ],
+  "block.minecraft.packed_mud": [
+    "Adobe",
+    "Packed Mud"
+  ],
+  "block.minecraft.clay": [
+    "Bloque de arcilla",
+    "Clay"
+  ],
+  "block.minecraft.gravel": [
+    "Grava",
+    "Gravel"
+  ],
+  "block.minecraft.sand": [
+    "Arena",
+    "Sand"
+  ],
+  "block.minecraft.red_sand": [
+    "Arena roja",
+    "Red Sand"
+  ],
+  "block.minecraft.snow_block": [
+    "Bloque de nieve",
+    "Snow Block"
+  ],
+  "block.minecraft.snow": [
+    "Capa de nieve",
+    "Snow"
+  ],
+  "block.minecraft.stone": [
+    "Piedra",
+    "Stone"
+  ],
+  "block.minecraft.stone_slab": [
+    "Losa de piedra",
+    "Stone Slab"
+  ],
+  "block.minecraft.stone_stairs": [
+    "Escaleras de piedra",
+    "Stone Stairs"
+  ],
+  "block.minecraft.cobblestone": [
+    "Roca",
+    "Cobblestone"
+  ],
+  "block.minecraft.cobblestone_slab": [
+    "Losa de roca",
+    "Cobblestone Slab"
+  ],
+  "block.minecraft.cobblestone_stairs": [
+    "Escaleras de roca",
+    "Cobblestone Stairs"
+  ],
+  "block.minecraft.cobblestone_wall": [
+    "Muro de roca",
+    "Cobblestone Wall"
+  ],
+  "block.minecraft.mossy_cobblestone": [
+    "Roca musgosa",
+    "Mossy Cobblestone"
+  ],
+  "block.minecraft.mossy_cobblestone_slab": [
+    "Losa de roca musgosa",
+    "Mossy Cobblestone Slab"
+  ],
+  "block.minecraft.mossy_cobblestone_stairs": [
+    "Escaleras de roca musgosa",
+    "Mossy Cobblestone Stairs"
+  ],
+  "block.minecraft.mossy_cobblestone_wall": [
+    "Muro de roca musgosa",
+    "Mossy Cobblestone Wall"
+  ],
+  "block.minecraft.smooth_stone": [
+    "Piedra lisa",
+    "Smooth Stone"
+  ],
+  "block.minecraft.smooth_stone_slab": [
+    "Losa de piedra lisa",
+    "Smooth Stone Slab"
+  ],
+  "block.minecraft.stone_bricks": [
+    "Ladrillos de piedra",
+    "Stone Bricks"
+  ],
+  "block.minecraft.mossy_stone_bricks": [
+    "Ladrillos de piedra musgosos",
+    "Mossy Stone Bricks"
+  ],
+  "block.minecraft.cracked_stone_bricks": [
+    "Ladrillos de piedra agrietados",
+    "Cracked Stone Bricks"
+  ],
+  "block.minecraft.chiseled_stone_bricks": [
+    "Ladrillos de piedra cincelados",
+    "Chiseled Stone Bricks"
+  ],
+  "block.minecraft.granite": [
+    "Granito",
+    "Granite"
+  ],
+  "block.minecraft.granite_slab": [
+    "Losa de granito",
+    "Granite Slab"
+  ],
+  "block.minecraft.granite_stairs": [
+    "Escaleras de granito",
+    "Granite Stairs"
+  ],
+  "block.minecraft.granite_wall": [
+    "Muro de granito",
+    "Granite Wall"
+  ],
+  "block.minecraft.polished_granite": [
+    "Granito pulido",
+    "Polished Granite"
+  ],
+  "block.minecraft.polished_granite_slab": [
+    "Losa de granito pulido",
+    "Polished Granite Slab"
+  ],
+  "block.minecraft.polished_granite_stairs": [
+    "Escaleras de granito pulido",
+    "Polished Granite Stairs"
+  ],
+  "block.minecraft.diorite": [
+    "Diorita",
+    "Diorite"
+  ],
+  "block.minecraft.diorite_slab": [
+    "Losa de diorita",
+    "Diorite Slab"
+  ],
+  "block.minecraft.diorite_stairs": [
+    "Escaleras de diorita",
+    "Diorite Stairs"
+  ],
+  "block.minecraft.diorite_wall": [
+    "Muro de diorita",
+    "Diorite Wall"
+  ],
+  "block.minecraft.polished_diorite": [
+    "Diorita pulida",
+    "Polished Diorite"
+  ],
+  "block.minecraft.polished_diorite_slab": [
+    "Losa de diorita pulida",
+    "Polished Diorite Slab"
+  ],
+  "block.minecraft.polished_diorite_stairs": [
+    "Escaleras de diorita pulida",
+    "Polished Diorite Stairs"
+  ],
+  "block.minecraft.andesite": [
+    "Andesita",
+    "Andesite"
+  ],
+  "block.minecraft.andesite_slab": [
+    "Losa de andesita",
+    "Andesite Slab"
+  ],
+  "block.minecraft.andesite_stairs": [
+    "Escaleras de andesita",
+    "Andesite Stairs"
+  ],
+  "block.minecraft.andesite_wall": [
+    "Muro de andesita",
+    "Andesite Wall"
+  ],
+  "block.minecraft.polished_andesite": [
+    "Andesita pulida",
+    "Polished Andesite"
+  ],
+  "block.minecraft.polished_andesite_slab": [
+    "Losa de andesita pulida",
+    "Polished Andesite Slab"
+  ],
+  "block.minecraft.polished_andesite_stairs": [
+    "Escaleras de andesita pulida",
+    "Polished Andesite Stairs"
+  ],
+  "block.minecraft.deepslate": [
+    "Pizarra profunda",
+    "Deepslate"
+  ],
+  "block.minecraft.cobbled_deepslate": [
+    "Pizarra profunda rocosa",
+    "Cobbled Deepslate"
+  ],
+  "block.minecraft.cobbled_deepslate_slab": [
+    "Losa de pizarra profunda rocosa",
+    "Cobbled Deepslate Slab"
+  ],
+  "block.minecraft.cobbled_deepslate_stairs": [
+    "Escaleras de pizarra profunda rocosa",
+    "Cobbled Deepslate Stairs"
+  ],
+  "block.minecraft.cobbled_deepslate_wall": [
+    "Muro de pizarra profunda rocosa",
+    "Cobbled Deepslate Wall"
+  ],
+  "block.minecraft.polished_deepslate": [
+    "Pizarra profunda pulida",
+    "Polished Deepslate"
+  ],
+  "block.minecraft.polished_deepslate_slab": [
+    "Losa de pizarra profunda pulida",
+    "Polished Deepslate Slab"
+  ],
+  "block.minecraft.polished_deepslate_stairs": [
+    "Escaleras de pizarra profunda pulida",
+    "Polished Deepslate Stairs"
+  ],
+  "block.minecraft.polished_deepslate_wall": [
+    "Muro de pizarra profunda pulida",
+    "Polished Deepslate Wall"
+  ],
+  "block.minecraft.deepslate_bricks": [
+    "Ladrillos de pizarra profunda",
+    "Deepslate Bricks"
+  ],
+  "block.minecraft.cracked_deepslate_bricks": [
+    "Ladrillos de pizarra profunda agrietados",
+    "Cracked Deepslate Bricks"
+  ],
+  "block.minecraft.deepslate_tiles": [
+    "Baldosas de pizarra profunda",
+    "Deepslate Tiles"
+  ],
+  "block.minecraft.cracked_deepslate_tiles": [
+    "Baldosas de pizarra profunda agrietadas",
+    "Cracked Deepslate Tiles"
+  ],
+  "block.minecraft.chiseled_deepslate": [
+    "Pizarra profunda cincelada",
+    "Chiseled Deepslate"
+  ],
+  "block.minecraft.tuff": [
+    "Toba",
+    "Tuff"
+  ],
+  "block.minecraft.tuff_slab": [
+    "Losa de toba",
+    "Tuff Slab"
+  ],
+  "block.minecraft.tuff_stairs": [
+    "Escaleras de toba",
+    "Tuff Stairs"
+  ],
+  "block.minecraft.tuff_wall": [
+    "Muro de toba",
+    "Tuff Wall"
+  ],
+  "block.minecraft.polished_tuff": [
+    "Toba pulida",
+    "Polished Tuff"
+  ],
+  "block.minecraft.polished_tuff_slab": [
+    "Losa de toba pulida",
+    "Polished Tuff Slab"
+  ],
+  "block.minecraft.polished_tuff_stairs": [
+    "Escaleras de toba pulida",
+    "Polished Tuff Stairs"
+  ],
+  "block.minecraft.polished_tuff_wall": [
+    "Muro de toba pulida",
+    "Polished Tuff Wall"
+  ],
+  "block.minecraft.tuff_bricks": [
+    "Ladrillos de toba",
+    "Tuff Bricks"
+  ],
+  "block.minecraft.chiseled_tuff": [
+    "Toba cincelada",
+    "Chiseled Tuff"
+  ],
+  "block.minecraft.chiseled_tuff_bricks": [
+    "Ladrillos de toba cincelados",
+    "Chiseled Tuff Bricks"
+  ],
+  "block.minecraft.calcite": [
+    "Calcita",
+    "Calcite"
+  ],
+  "block.minecraft.dripstone_block": [
+    "Bloque de caliza",
+    "Dripstone Block"
+  ],
+  "block.minecraft.sandstone": [
+    "Arenisca",
+    "Sandstone"
+  ],
+  "block.minecraft.sandstone_slab": [
+    "Losa de arenisca",
+    "Sandstone Slab"
+  ],
+  "block.minecraft.sandstone_stairs": [
+    "Escaleras de arenisca",
+    "Sandstone Stairs"
+  ],
+  "block.minecraft.sandstone_wall": [
+    "Muro de arenisca",
+    "Sandstone Wall"
+  ],
+  "block.minecraft.cut_sandstone": [
+    "Arenisca cortada",
+    "Cut Sandstone"
+  ],
+  "block.minecraft.cut_sandstone_slab": [
+    "Losa de arenisca cortada",
+    "Cut Sandstone Slab"
+  ],
+  "block.minecraft.chiseled_sandstone": [
+    "Arenisca cincelada",
+    "Chiseled Sandstone"
+  ],
+  "block.minecraft.smooth_sandstone": [
+    "Arenisca lisa",
+    "Smooth Sandstone"
+  ],
+  "block.minecraft.smooth_sandstone_slab": [
+    "Losa de arenisca lisa",
+    "Smooth Sandstone Slab"
+  ],
+  "block.minecraft.smooth_sandstone_stairs": [
+    "Escaleras de arenisca lisa",
+    "Smooth Sandstone Stairs"
+  ],
+  "block.minecraft.red_sandstone": [
+    "Arenisca roja",
+    "Red Sandstone"
+  ],
+  "block.minecraft.red_sandstone_slab": [
+    "Losa de arenisca roja",
+    "Red Sandstone Slab"
+  ],
+  "block.minecraft.red_sandstone_stairs": [
+    "Escaleras de arenisca roja",
+    "Red Sandstone Stairs"
+  ],
+  "block.minecraft.red_sandstone_wall": [
+    "Muro de arenisca roja",
+    "Red Sandstone Wall"
+  ],
+  "block.minecraft.cut_red_sandstone": [
+    "Arenisca roja cortada",
+    "Cut Red Sandstone"
+  ],
+  "block.minecraft.cut_red_sandstone_slab": [
+    "Losa de arenisca roja cortada",
+    "Cut Red Sandstone Slab"
+  ],
+  "block.minecraft.chiseled_red_sandstone": [
+    "Arenisca roja cincelada",
+    "Chiseled Red Sandstone"
+  ],
+  "block.minecraft.smooth_red_sandstone": [
+    "Arenisca roja lisa",
+    "Smooth Red Sandstone"
+  ],
+  "block.minecraft.smooth_red_sandstone_slab": [
+    "Losa de arenisca roja lisa",
+    "Smooth Red Sandstone Slab"
+  ],
+  "block.minecraft.smooth_red_sandstone_stairs": [
+    "Escaleras de arenisca roja lisa",
+    "Smooth Red Sandstone Stairs"
+  ],
+  "block.minecraft.bricks": [
+    "Ladrillos",
+    "Bricks"
+  ],
+  "block.minecraft.mud_bricks": [
+    "Ladrillos de adobe",
+    "Mud Bricks"
+  ],
+  "block.minecraft.stone_brick_slab": [
+    "Losa de ladrillos de piedra",
+    "Stone Brick Slab"
+  ],
+  "block.minecraft.stone_brick_stairs": [
+    "Escaleras de ladrillos de piedra",
+    "Stone Brick Stairs"
+  ],
+  "block.minecraft.stone_brick_wall": [
+    "Muro de ladrillos de piedra",
+    "Stone Brick Wall"
+  ],
+  "block.minecraft.mossy_stone_brick_slab": [
+    "Losa de ladrillos de piedra musgosos",
+    "Mossy Stone Brick Slab"
+  ],
+  "block.minecraft.mossy_stone_brick_stairs": [
+    "Escaleras de ladrillos de piedra musgosos",
+    "Mossy Stone Brick Stairs"
+  ],
+  "block.minecraft.mossy_stone_brick_wall": [
+    "Muro de ladrillos de piedra musgosos",
+    "Mossy Stone Brick Wall"
+  ],
+  "block.minecraft.deepslate_brick_slab": [
+    "Losa de ladrillos de pizarra profunda",
+    "Deepslate Brick Slab"
+  ],
+  "block.minecraft.deepslate_brick_stairs": [
+    "Escaleras de ladrillos de pizarra profunda",
+    "Deepslate Brick Stairs"
+  ],
+  "block.minecraft.deepslate_brick_wall": [
+    "Muro de ladrillos de pizarra profunda",
+    "Deepslate Brick Wall"
+  ],
+  "block.minecraft.deepslate_tile_slab": [
+    "Losa de baldosas de pizarra profunda",
+    "Deepslate Tile Slab"
+  ],
+  "block.minecraft.deepslate_tile_stairs": [
+    "Escaleras de baldosas de pizarra profunda",
+    "Deepslate Tile Stairs"
+  ],
+  "block.minecraft.deepslate_tile_wall": [
+    "Muro de baldosas de pizarra profunda",
+    "Deepslate Tile Wall"
+  ],
+  "block.minecraft.tuff_brick_slab": [
+    "Losa de ladrillos de toba",
+    "Tuff Brick Slab"
+  ],
+  "block.minecraft.tuff_brick_stairs": [
+    "Escaleras de ladrillos de toba",
+    "Tuff Brick Stairs"
+  ],
+  "block.minecraft.tuff_brick_wall": [
+    "Muro de ladrillos de toba",
+    "Tuff Brick Wall"
+  ],
+  "block.minecraft.brick_slab": [
+    "Losa de ladrillos",
+    "Brick Slab"
+  ],
+  "block.minecraft.brick_stairs": [
+    "Escaleras de ladrillos",
+    "Brick Stairs"
+  ],
+  "block.minecraft.brick_wall": [
+    "Muro de ladrillos",
+    "Brick Wall"
+  ],
+  "block.minecraft.mud_brick_slab": [
+    "Losa de ladrillos de adobe",
+    "Mud Brick Slab"
+  ],
+  "block.minecraft.mud_brick_stairs": [
+    "Escaleras de ladrillos de adobe",
+    "Mud Brick Stairs"
+  ],
+  "block.minecraft.mud_brick_wall": [
+    "Muro de ladrillos de adobe",
+    "Mud Brick Wall"
+  ],
+  "block.minecraft.glass": [
+    "Cristal",
+    "Glass"
+  ],
+  "block.minecraft.glass_pane": [
+    "Panel de cristal",
+    "Glass Pane"
+  ],
+  "block.minecraft.tinted_glass": [
+    "Cristal opaco",
+    "Tinted Glass"
+  ],
+  "block.minecraft.terracotta": [
+    "Terracota",
+    "Terracotta"
+  ],
+  "block.minecraft.white_wool": [
+    "Lana blanca",
+    "White Wool"
+  ],
+  "block.minecraft.white_carpet": [
+    "Alfombra blanca",
+    "White Carpet"
+  ],
+  "block.minecraft.white_terracotta": [
+    "Terracota blanca",
+    "White Terracotta"
+  ],
+  "block.minecraft.white_glazed_terracotta": [
+    "Azulejo blanco",
+    "White Glazed Terracotta"
+  ],
+  "block.minecraft.white_concrete": [
+    "Hormigón blanco",
+    "White Concrete"
+  ],
+  "block.minecraft.white_concrete_powder": [
+    "Cemento blanco",
+    "White Concrete Powder"
+  ],
+  "block.minecraft.white_stained_glass": [
+    "Cristal tintado de blanco",
+    "White Stained Glass"
+  ],
+  "block.minecraft.white_stained_glass_pane": [
+    "Panel de cristal tintado de blanco",
+    "White Stained Glass Pane"
+  ],
+  "block.minecraft.white_bed": [
+    "Cama blanca",
+    "White Bed"
+  ],
+  "block.minecraft.white_banner": [
+    "Estandarte blanco",
+    "White Banner"
+  ],
+  "block.minecraft.white_candle": [
+    "Vela blanca",
+    "White Candle"
+  ],
+  "item.minecraft.white_dye": [
+    "Tinte blanco",
+    "White Dye"
+  ],
+  "block.minecraft.orange_wool": [
+    "Lana naranja",
+    "Orange Wool"
+  ],
+  "block.minecraft.orange_carpet": [
+    "Alfombra naranja",
+    "Orange Carpet"
+  ],
+  "block.minecraft.orange_terracotta": [
+    "Terracota naranja",
+    "Orange Terracotta"
+  ],
+  "block.minecraft.orange_glazed_terracotta": [
+    "Azulejo naranja",
+    "Orange Glazed Terracotta"
+  ],
+  "block.minecraft.orange_concrete": [
+    "Hormigón naranja",
+    "Orange Concrete"
+  ],
+  "block.minecraft.orange_concrete_powder": [
+    "Cemento naranja",
+    "Orange Concrete Powder"
+  ],
+  "block.minecraft.orange_stained_glass": [
+    "Cristal tintado de naranja",
+    "Orange Stained Glass"
+  ],
+  "block.minecraft.orange_stained_glass_pane": [
+    "Panel de cristal tintado de naranja",
+    "Orange Stained Glass Pane"
+  ],
+  "block.minecraft.orange_bed": [
+    "Cama naranja",
+    "Orange Bed"
+  ],
+  "block.minecraft.orange_banner": [
+    "Estandarte naranja",
+    "Orange Banner"
+  ],
+  "block.minecraft.orange_candle": [
+    "Vela naranja",
+    "Orange Candle"
+  ],
+  "item.minecraft.orange_dye": [
+    "Tinte naranja",
+    "Orange Dye"
+  ],
+  "block.minecraft.magenta_wool": [
+    "Lana magenta",
+    "Magenta Wool"
+  ],
+  "block.minecraft.magenta_carpet": [
+    "Alfombra magenta",
+    "Magenta Carpet"
+  ],
+  "block.minecraft.magenta_terracotta": [
+    "Terracota magenta",
+    "Magenta Terracotta"
+  ],
+  "block.minecraft.magenta_glazed_terracotta": [
+    "Azulejo magenta",
+    "Magenta Glazed Terracotta"
+  ],
+  "block.minecraft.magenta_concrete": [
+    "Hormigón magenta",
+    "Magenta Concrete"
+  ],
+  "block.minecraft.magenta_concrete_powder": [
+    "Cemento magenta",
+    "Magenta Concrete Powder"
+  ],
+  "block.minecraft.magenta_stained_glass": [
+    "Cristal tintado de magenta",
+    "Magenta Stained Glass"
+  ],
+  "block.minecraft.magenta_stained_glass_pane": [
+    "Panel de cristal tintado de magenta",
+    "Magenta Stained Glass Pane"
+  ],
+  "block.minecraft.magenta_bed": [
+    "Cama magenta",
+    "Magenta Bed"
+  ],
+  "block.minecraft.magenta_banner": [
+    "Estandarte magenta",
+    "Magenta Banner"
+  ],
+  "block.minecraft.magenta_candle": [
+    "Vela magenta",
+    "Magenta Candle"
+  ],
+  "item.minecraft.magenta_dye": [
+    "Tinte magenta",
+    "Magenta Dye"
+  ],
+  "block.minecraft.light_blue_wool": [
+    "Lana azul claro",
+    "Light Blue Wool"
+  ],
+  "block.minecraft.light_blue_carpet": [
+    "Alfombra azul claro",
+    "Light Blue Carpet"
+  ],
+  "block.minecraft.light_blue_terracotta": [
+    "Terracota azul claro",
+    "Light Blue Terracotta"
+  ],
+  "block.minecraft.light_blue_glazed_terracotta": [
+    "Azulejo azul claro",
+    "Light Blue Glazed Terracotta"
+  ],
+  "block.minecraft.light_blue_concrete": [
+    "Hormigón azul claro",
+    "Light Blue Concrete"
+  ],
+  "block.minecraft.light_blue_concrete_powder": [
+    "Cemento azul claro",
+    "Light Blue Concrete Powder"
+  ],
+  "block.minecraft.light_blue_stained_glass": [
+    "Cristal tintado de azul claro",
+    "Light Blue Stained Glass"
+  ],
+  "block.minecraft.light_blue_stained_glass_pane": [
+    "Panel de cristal tintado de azul claro",
+    "Light Blue Stained Glass Pane"
+  ],
+  "block.minecraft.light_blue_bed": [
+    "Cama azul claro",
+    "Light Blue Bed"
+  ],
+  "block.minecraft.light_blue_banner": [
+    "Estandarte azul claro",
+    "Light Blue Banner"
+  ],
+  "block.minecraft.light_blue_candle": [
+    "Vela azul claro",
+    "Light Blue Candle"
+  ],
+  "item.minecraft.light_blue_dye": [
+    "Tinte azul claro",
+    "Light Blue Dye"
+  ],
+  "block.minecraft.yellow_wool": [
+    "Lana amarilla",
+    "Yellow Wool"
+  ],
+  "block.minecraft.yellow_carpet": [
+    "Alfombra amarilla",
+    "Yellow Carpet"
+  ],
+  "block.minecraft.yellow_terracotta": [
+    "Terracota amarilla",
+    "Yellow Terracotta"
+  ],
+  "block.minecraft.yellow_glazed_terracotta": [
+    "Azulejo amarillo",
+    "Yellow Glazed Terracotta"
+  ],
+  "block.minecraft.yellow_concrete": [
+    "Hormigón amarillo",
+    "Yellow Concrete"
+  ],
+  "block.minecraft.yellow_concrete_powder": [
+    "Cemento amarillo",
+    "Yellow Concrete Powder"
+  ],
+  "block.minecraft.yellow_stained_glass": [
+    "Cristal tintado de amarillo",
+    "Yellow Stained Glass"
+  ],
+  "block.minecraft.yellow_stained_glass_pane": [
+    "Panel de cristal tintado de amarillo",
+    "Yellow Stained Glass Pane"
+  ],
+  "block.minecraft.yellow_bed": [
+    "Cama amarilla",
+    "Yellow Bed"
+  ],
+  "block.minecraft.yellow_banner": [
+    "Estandarte amarillo",
+    "Yellow Banner"
+  ],
+  "block.minecraft.yellow_candle": [
+    "Vela amarilla",
+    "Yellow Candle"
+  ],
+  "item.minecraft.yellow_dye": [
+    "Tinte amarillo",
+    "Yellow Dye"
+  ],
+  "block.minecraft.lime_wool": [
+    "Lana verde lima",
+    "Lime Wool"
+  ],
+  "block.minecraft.lime_carpet": [
+    "Alfombra verde lima",
+    "Lime Carpet"
+  ],
+  "block.minecraft.lime_terracotta": [
+    "Terracota verde lima",
+    "Lime Terracotta"
+  ],
+  "block.minecraft.lime_glazed_terracotta": [
+    "Azulejo verde lima",
+    "Lime Glazed Terracotta"
+  ],
+  "block.minecraft.lime_concrete": [
+    "Hormigón verde lima",
+    "Lime Concrete"
+  ],
+  "block.minecraft.lime_concrete_powder": [
+    "Cemento verde lima",
+    "Lime Concrete Powder"
+  ],
+  "block.minecraft.lime_stained_glass": [
+    "Cristal tintado de verde lima",
+    "Lime Stained Glass"
+  ],
+  "block.minecraft.lime_stained_glass_pane": [
+    "Panel de cristal tintado de verde lima",
+    "Lime Stained Glass Pane"
+  ],
+  "block.minecraft.lime_bed": [
+    "Cama verde lima",
+    "Lime Bed"
+  ],
+  "block.minecraft.lime_banner": [
+    "Estandarte verde lima",
+    "Lime Banner"
+  ],
+  "block.minecraft.lime_candle": [
+    "Vela verde lima",
+    "Lime Candle"
+  ],
+  "item.minecraft.lime_dye": [
+    "Tinte verde lima",
+    "Lime Dye"
+  ],
+  "block.minecraft.pink_wool": [
+    "Lana rosa",
+    "Pink Wool"
+  ],
+  "block.minecraft.pink_carpet": [
+    "Alfombra rosa",
+    "Pink Carpet"
+  ],
+  "block.minecraft.pink_terracotta": [
+    "Terracota rosa",
+    "Pink Terracotta"
+  ],
+  "block.minecraft.pink_glazed_terracotta": [
+    "Azulejo rosa",
+    "Pink Glazed Terracotta"
+  ],
+  "block.minecraft.pink_concrete": [
+    "Hormigón rosa",
+    "Pink Concrete"
+  ],
+  "block.minecraft.pink_concrete_powder": [
+    "Cemento rosa",
+    "Pink Concrete Powder"
+  ],
+  "block.minecraft.pink_stained_glass": [
+    "Cristal tintado de rosa",
+    "Pink Stained Glass"
+  ],
+  "block.minecraft.pink_stained_glass_pane": [
+    "Panel de cristal tintado de rosa",
+    "Pink Stained Glass Pane"
+  ],
+  "block.minecraft.pink_bed": [
+    "Cama rosa",
+    "Pink Bed"
+  ],
+  "block.minecraft.pink_banner": [
+    "Estandarte rosa",
+    "Pink Banner"
+  ],
+  "block.minecraft.pink_candle": [
+    "Vela rosa",
+    "Pink Candle"
+  ],
+  "item.minecraft.pink_dye": [
+    "Tinte rosa",
+    "Pink Dye"
+  ],
+  "block.minecraft.gray_wool": [
+    "Lana gris",
+    "Gray Wool"
+  ],
+  "block.minecraft.gray_carpet": [
+    "Alfombra gris",
+    "Gray Carpet"
+  ],
+  "block.minecraft.gray_terracotta": [
+    "Terracota gris",
+    "Gray Terracotta"
+  ],
+  "block.minecraft.gray_glazed_terracotta": [
+    "Azulejo gris",
+    "Gray Glazed Terracotta"
+  ],
+  "block.minecraft.gray_concrete": [
+    "Hormigón gris",
+    "Gray Concrete"
+  ],
+  "block.minecraft.gray_concrete_powder": [
+    "Cemento gris",
+    "Gray Concrete Powder"
+  ],
+  "block.minecraft.gray_stained_glass": [
+    "Cristal tintado de gris",
+    "Gray Stained Glass"
+  ],
+  "block.minecraft.gray_stained_glass_pane": [
+    "Panel de cristal tintado de gris",
+    "Gray Stained Glass Pane"
+  ],
+  "block.minecraft.gray_bed": [
+    "Cama gris",
+    "Gray Bed"
+  ],
+  "block.minecraft.gray_banner": [
+    "Estandarte gris",
+    "Gray Banner"
+  ],
+  "block.minecraft.gray_candle": [
+    "Vela gris",
+    "Gray Candle"
+  ],
+  "item.minecraft.gray_dye": [
+    "Tinte gris",
+    "Gray Dye"
+  ],
+  "block.minecraft.light_gray_wool": [
+    "Lana gris claro",
+    "Light Gray Wool"
+  ],
+  "block.minecraft.light_gray_carpet": [
+    "Alfombra gris claro",
+    "Light Gray Carpet"
+  ],
+  "block.minecraft.light_gray_terracotta": [
+    "Terracota gris claro",
+    "Light Gray Terracotta"
+  ],
+  "block.minecraft.light_gray_glazed_terracotta": [
+    "Azulejo gris claro",
+    "Light Gray Glazed Terracotta"
+  ],
+  "block.minecraft.light_gray_concrete": [
+    "Hormigón gris claro",
+    "Light Gray Concrete"
+  ],
+  "block.minecraft.light_gray_concrete_powder": [
+    "Cemento gris claro",
+    "Light Gray Concrete Powder"
+  ],
+  "block.minecraft.light_gray_stained_glass": [
+    "Cristal tintado de gris claro",
+    "Light Gray Stained Glass"
+  ],
+  "block.minecraft.light_gray_stained_glass_pane": [
+    "Panel de cristal tintado de gris claro",
+    "Light Gray Stained Glass Pane"
+  ],
+  "block.minecraft.light_gray_bed": [
+    "Cama gris claro",
+    "Light Gray Bed"
+  ],
+  "block.minecraft.light_gray_banner": [
+    "Estandarte gris claro",
+    "Light Gray Banner"
+  ],
+  "block.minecraft.light_gray_candle": [
+    "Vela gris claro",
+    "Light Gray Candle"
+  ],
+  "item.minecraft.light_gray_dye": [
+    "Tinte gris claro",
+    "Light Gray Dye"
+  ],
+  "block.minecraft.cyan_wool": [
+    "Lana cian",
+    "Cyan Wool"
+  ],
+  "block.minecraft.cyan_carpet": [
+    "Alfombra cian",
+    "Cyan Carpet"
+  ],
+  "block.minecraft.cyan_terracotta": [
+    "Terracota cian",
+    "Cyan Terracotta"
+  ],
+  "block.minecraft.cyan_glazed_terracotta": [
+    "Azulejo cian",
+    "Cyan Glazed Terracotta"
+  ],
+  "block.minecraft.cyan_concrete": [
+    "Hormigón cian",
+    "Cyan Concrete"
+  ],
+  "block.minecraft.cyan_concrete_powder": [
+    "Cemento cian",
+    "Cyan Concrete Powder"
+  ],
+  "block.minecraft.cyan_stained_glass": [
+    "Cristal tintado de cian",
+    "Cyan Stained Glass"
+  ],
+  "block.minecraft.cyan_stained_glass_pane": [
+    "Panel de cristal tintado de cian",
+    "Cyan Stained Glass Pane"
+  ],
+  "block.minecraft.cyan_bed": [
+    "Cama cian",
+    "Cyan Bed"
+  ],
+  "block.minecraft.cyan_banner": [
+    "Estandarte cian",
+    "Cyan Banner"
+  ],
+  "block.minecraft.cyan_candle": [
+    "Vela cian",
+    "Cyan Candle"
+  ],
+  "item.minecraft.cyan_dye": [
+    "Tinte cian",
+    "Cyan Dye"
+  ],
+  "block.minecraft.purple_wool": [
+    "Lana morada",
+    "Purple Wool"
+  ],
+  "block.minecraft.purple_carpet": [
+    "Alfombra morada",
+    "Purple Carpet"
+  ],
+  "block.minecraft.purple_terracotta": [
+    "Terracota morada",
+    "Purple Terracotta"
+  ],
+  "block.minecraft.purple_glazed_terracotta": [
+    "Azulejo morado",
+    "Purple Glazed Terracotta"
+  ],
+  "block.minecraft.purple_concrete": [
+    "Hormigón morado",
+    "Purple Concrete"
+  ],
+  "block.minecraft.purple_concrete_powder": [
+    "Cemento morado",
+    "Purple Concrete Powder"
+  ],
+  "block.minecraft.purple_stained_glass": [
+    "Cristal tintado de morado",
+    "Purple Stained Glass"
+  ],
+  "block.minecraft.purple_stained_glass_pane": [
+    "Panel de cristal tintado de morado",
+    "Purple Stained Glass Pane"
+  ],
+  "block.minecraft.purple_bed": [
+    "Cama morada",
+    "Purple Bed"
+  ],
+  "block.minecraft.purple_banner": [
+    "Estandarte morado",
+    "Purple Banner"
+  ],
+  "block.minecraft.purple_candle": [
+    "Vela morada",
+    "Purple Candle"
+  ],
+  "item.minecraft.purple_dye": [
+    "Tinte morado",
+    "Purple Dye"
+  ],
+  "block.minecraft.blue_wool": [
+    "Lana azul",
+    "Blue Wool"
+  ],
+  "block.minecraft.blue_carpet": [
+    "Alfombra azul",
+    "Blue Carpet"
+  ],
+  "block.minecraft.blue_terracotta": [
+    "Terracota azul",
+    "Blue Terracotta"
+  ],
+  "block.minecraft.blue_glazed_terracotta": [
+    "Azulejo azul",
+    "Blue Glazed Terracotta"
+  ],
+  "block.minecraft.blue_concrete": [
+    "Hormigón azul",
+    "Blue Concrete"
+  ],
+  "block.minecraft.blue_concrete_powder": [
+    "Cemento azul",
+    "Blue Concrete Powder"
+  ],
+  "block.minecraft.blue_stained_glass": [
+    "Cristal tintado de azul",
+    "Blue Stained Glass"
+  ],
+  "block.minecraft.blue_stained_glass_pane": [
+    "Panel de cristal tintado de azul",
+    "Blue Stained Glass Pane"
+  ],
+  "block.minecraft.blue_bed": [
+    "Cama azul",
+    "Blue Bed"
+  ],
+  "block.minecraft.blue_banner": [
+    "Estandarte azul",
+    "Blue Banner"
+  ],
+  "block.minecraft.blue_candle": [
+    "Vela azul",
+    "Blue Candle"
+  ],
+  "item.minecraft.blue_dye": [
+    "Tinte azul",
+    "Blue Dye"
+  ],
+  "block.minecraft.brown_wool": [
+    "Lana marrón",
+    "Brown Wool"
+  ],
+  "block.minecraft.brown_carpet": [
+    "Alfombra marrón",
+    "Brown Carpet"
+  ],
+  "block.minecraft.brown_terracotta": [
+    "Terracota marrón",
+    "Brown Terracotta"
+  ],
+  "block.minecraft.brown_glazed_terracotta": [
+    "Azulejo marrón",
+    "Brown Glazed Terracotta"
+  ],
+  "block.minecraft.brown_concrete": [
+    "Hormigón marrón",
+    "Brown Concrete"
+  ],
+  "block.minecraft.brown_concrete_powder": [
+    "Cemento marrón",
+    "Brown Concrete Powder"
+  ],
+  "block.minecraft.brown_stained_glass": [
+    "Cristal tintado de marrón",
+    "Brown Stained Glass"
+  ],
+  "block.minecraft.brown_stained_glass_pane": [
+    "Panel de cristal tintado de marrón",
+    "Brown Stained Glass Pane"
+  ],
+  "block.minecraft.brown_bed": [
+    "Cama marrón",
+    "Brown Bed"
+  ],
+  "block.minecraft.brown_banner": [
+    "Estandarte marrón",
+    "Brown Banner"
+  ],
+  "block.minecraft.brown_candle": [
+    "Vela marrón",
+    "Brown Candle"
+  ],
+  "item.minecraft.brown_dye": [
+    "Tinte marrón",
+    "Brown Dye"
+  ],
+  "block.minecraft.green_wool": [
+    "Lana verde",
+    "Green Wool"
+  ],
+  "block.minecraft.green_carpet": [
+    "Alfombra verde",
+    "Green Carpet"
+  ],
+  "block.minecraft.green_terracotta": [
+    "Terracota verde",
+    "Green Terracotta"
+  ],
+  "block.minecraft.green_glazed_terracotta": [
+    "Azulejo verde",
+    "Green Glazed Terracotta"
+  ],
+  "block.minecraft.green_concrete": [
+    "Hormigón verde",
+    "Green Concrete"
+  ],
+  "block.minecraft.green_concrete_powder": [
+    "Cemento verde",
+    "Green Concrete Powder"
+  ],
+  "block.minecraft.green_stained_glass": [
+    "Cristal tintado de verde",
+    "Green Stained Glass"
+  ],
+  "block.minecraft.green_stained_glass_pane": [
+    "Panel de cristal tintado de verde",
+    "Green Stained Glass Pane"
+  ],
+  "block.minecraft.green_bed": [
+    "Cama verde",
+    "Green Bed"
+  ],
+  "block.minecraft.green_banner": [
+    "Estandarte verde",
+    "Green Banner"
+  ],
+  "block.minecraft.green_candle": [
+    "Vela verde",
+    "Green Candle"
+  ],
+  "item.minecraft.green_dye": [
+    "Tinte verde",
+    "Green Dye"
+  ],
+  "block.minecraft.red_wool": [
+    "Lana roja",
+    "Red Wool"
+  ],
+  "block.minecraft.red_carpet": [
+    "Alfombra roja",
+    "Red Carpet"
+  ],
+  "block.minecraft.red_terracotta": [
+    "Terracota roja",
+    "Red Terracotta"
+  ],
+  "block.minecraft.red_glazed_terracotta": [
+    "Azulejo rojo",
+    "Red Glazed Terracotta"
+  ],
+  "block.minecraft.red_concrete": [
+    "Hormigón rojo",
+    "Red Concrete"
+  ],
+  "block.minecraft.red_concrete_powder": [
+    "Cemento rojo",
+    "Red Concrete Powder"
+  ],
+  "block.minecraft.red_stained_glass": [
+    "Cristal tintado de rojo",
+    "Red Stained Glass"
+  ],
+  "block.minecraft.red_stained_glass_pane": [
+    "Panel de cristal tintado de rojo",
+    "Red Stained Glass Pane"
+  ],
+  "block.minecraft.red_bed": [
+    "Cama roja",
+    "Red Bed"
+  ],
+  "block.minecraft.red_banner": [
+    "Estandarte rojo",
+    "Red Banner"
+  ],
+  "block.minecraft.red_candle": [
+    "Vela roja",
+    "Red Candle"
+  ],
+  "item.minecraft.red_dye": [
+    "Tinte rojo",
+    "Red Dye"
+  ],
+  "block.minecraft.black_wool": [
+    "Lana negra",
+    "Black Wool"
+  ],
+  "block.minecraft.black_carpet": [
+    "Alfombra negra",
+    "Black Carpet"
+  ],
+  "block.minecraft.black_terracotta": [
+    "Terracota negra",
+    "Black Terracotta"
+  ],
+  "block.minecraft.black_glazed_terracotta": [
+    "Azulejo negro",
+    "Black Glazed Terracotta"
+  ],
+  "block.minecraft.black_concrete": [
+    "Hormigón negro",
+    "Black Concrete"
+  ],
+  "block.minecraft.black_concrete_powder": [
+    "Cemento negro",
+    "Black Concrete Powder"
+  ],
+  "block.minecraft.black_stained_glass": [
+    "Cristal tintado de negro",
+    "Black Stained Glass"
+  ],
+  "block.minecraft.black_stained_glass_pane": [
+    "Panel de cristal tintado de negro",
+    "Black Stained Glass Pane"
+  ],
+  "block.minecraft.black_bed": [
+    "Cama negra",
+    "Black Bed"
+  ],
+  "block.minecraft.black_banner": [
+    "Estandarte negro",
+    "Black Banner"
+  ],
+  "block.minecraft.black_candle": [
+    "Vela negra",
+    "Black Candle"
+  ],
+  "item.minecraft.black_dye": [
+    "Tinte negro",
+    "Black Dye"
+  ],
+  "block.minecraft.candle": [
+    "Vela",
+    "Candle"
+  ],
+  "item.minecraft.flower_pot": [
+    "Maceta",
+    "Flower Pot"
+  ],
+  "item.minecraft.painting": [
+    "Cuadro",
+    "Painting"
+  ],
+  "item.minecraft.item_frame": [
+    "Marco",
+    "Item Frame"
+  ],
+  "block.minecraft.bookshelf": [
+    "Librería",
+    "Bookshelf"
+  ],
+  "block.minecraft.chiseled_bookshelf": [
+    "Estantería",
+    "Chiseled Bookshelf"
+  ],
+  "block.minecraft.ladder": [
+    "Escalera de mano",
+    "Ladder"
+  ],
+  "block.minecraft.scaffolding": [
+    "Andamio",
+    "Scaffolding"
+  ],
+  "block.minecraft.torch": [
+    "Antorcha",
+    "Torch"
+  ],
+  "block.minecraft.lantern": [
+    "Farol",
+    "Lantern"
+  ],
+  "block.minecraft.campfire": [
+    "Hoguera",
+    "Campfire"
+  ],
+  "block.minecraft.chest": [
+    "Cofre",
+    "Chest"
+  ],
+  "block.minecraft.barrel": [
+    "Barril",
+    "Barrel"
+  ],
+  "block.minecraft.crafting_table": [
+    "Mesa de trabajo",
+    "Crafting Table"
+  ],
+  "block.minecraft.furnace": [
+    "Horno",
+    "Furnace"
+  ],
+  "block.minecraft.composter": [
+    "Compostador",
+    "Composter"
+  ],
+  "block.minecraft.loom": [
+    "Telar",
+    "Loom"
+  ],
+  "block.minecraft.cartography_table": [
+    "Mesa de cartografía",
+    "Cartography Table"
+  ],
+  "block.minecraft.stonecutter": [
+    "Cortapiedras",
+    "Stonecutter"
+  ],
+  "block.minecraft.grindstone": [
+    "Afiladora",
+    "Grindstone"
+  ],
+  "block.minecraft.smithing_table": [
+    "Mesa de herrería",
+    "Smithing Table"
+  ],
+  "block.minecraft.fletching_table": [
+    "Mesa de flechas",
+    "Fletching Table"
+  ],
+  "block.minecraft.lectern": [
+    "Atril",
+    "Lectern"
+  ],
+  "block.minecraft.soul_torch": [
+    "Antorcha de almas",
+    "Soul Torch"
+  ],
+  "block.minecraft.soul_lantern": [
+    "Farol de almas",
+    "Soul Lantern"
+  ],
+  "block.minecraft.soul_campfire": [
+    "Hoguera de almas",
+    "Soul Campfire"
+  ],
+  "block.minecraft.glowstone": [
+    "Piedra luminosa",
+    "Glowstone"
+  ],
+  "block.minecraft.sea_lantern": [
+    "Linterna marina",
+    "Sea Lantern"
+  ],
+  "block.minecraft.shroomlight": [
+    "Brillongo",
+    "Shroomlight"
+  ],
+  "block.minecraft.ochre_froglight": [
+    "Ranaluz ocre",
+    "Ochre Froglight"
+  ],
+  "block.minecraft.verdant_froglight": [
+    "Ranaluz verde",
+    "Verdant Froglight"
+  ],
+  "block.minecraft.pearlescent_froglight": [
+    "Ranaluz nacarada",
+    "Pearlescent Froglight"
+  ],
+  "block.minecraft.jack_o_lantern": [
+    "Calabaza de Halloween",
+    "Jack o'Lantern"
+  ],
+  "item.minecraft.glow_item_frame": [
+    "Marco luminoso",
+    "Glow Item Frame"
+  ],
+  "block.minecraft.netherrack": [
+    "Netherrack",
+    "Netherrack"
+  ],
+  "block.minecraft.soul_sand": [
+    "Arena de almas",
+    "Soul Sand"
+  ],
+  "block.minecraft.soul_soil": [
+    "Tierra de almas",
+    "Soul Soil"
+  ],
+  "block.minecraft.basalt": [
+    "Basalto",
+    "Basalt"
+  ],
+  "block.minecraft.smooth_basalt": [
+    "Basalto liso",
+    "Smooth Basalt"
+  ],
+  "block.minecraft.polished_basalt": [
+    "Basalto pulido",
+    "Polished Basalt"
+  ],
+  "block.minecraft.blackstone": [
+    "Piedra negra",
+    "Blackstone"
+  ],
+  "block.minecraft.polished_blackstone": [
+    "Piedra negra pulida",
+    "Polished Blackstone"
+  ],
+  "block.minecraft.chiseled_polished_blackstone": [
+    "Piedra negra pulida cincelada",
+    "Chiseled Polished Blackstone"
+  ],
+  "block.minecraft.polished_blackstone_bricks": [
+    "Ladrillos de piedra negra pulida",
+    "Polished Blackstone Bricks"
+  ],
+  "block.minecraft.cracked_polished_blackstone_bricks": [
+    "Ladrillos de piedra negra pulida agrietados",
+    "Cracked Polished Blackstone Bricks"
+  ],
+  "block.minecraft.nether_bricks": [
+    "Ladrillos del Nether",
+    "Nether Bricks"
+  ],
+  "block.minecraft.red_nether_bricks": [
+    "Ladrillos del Nether rojos",
+    "Red Nether Bricks"
+  ],
+  "block.minecraft.cracked_nether_bricks": [
+    "Ladrillos del Nether agrietados",
+    "Cracked Nether Bricks"
+  ],
+  "block.minecraft.chiseled_nether_bricks": [
+    "Ladrillos del Nether cincelados",
+    "Chiseled Nether Bricks"
+  ],
+  "block.minecraft.magma_block": [
+    "Bloque de magma",
+    "Magma Block"
+  ],
+  "block.minecraft.nether_wart_block": [
+    "Bloque de verrugas del Nether",
+    "Nether Wart Block"
+  ],
+  "block.minecraft.warped_wart_block": [
+    "Bloque de verrugas distorsionadas",
+    "Warped Wart Block"
+  ],
+  "block.minecraft.blackstone_slab": [
+    "Losa de piedra negra",
+    "Blackstone Slab"
+  ],
+  "block.minecraft.blackstone_stairs": [
+    "Escaleras de piedra negra",
+    "Blackstone Stairs"
+  ],
+  "block.minecraft.blackstone_wall": [
+    "Muro de piedra negra",
+    "Blackstone Wall"
+  ],
+  "block.minecraft.polished_blackstone_slab": [
+    "Losa de piedra negra pulida",
+    "Polished Blackstone Slab"
+  ],
+  "block.minecraft.polished_blackstone_stairs": [
+    "Escaleras de piedra negra pulida",
+    "Polished Blackstone Stairs"
+  ],
+  "block.minecraft.polished_blackstone_wall": [
+    "Muro de piedra negra pulida",
+    "Polished Blackstone Wall"
+  ],
+  "block.minecraft.polished_blackstone_button": [
+    "Botón de piedra negra pulida",
+    "Polished Blackstone Button"
+  ],
+  "block.minecraft.polished_blackstone_pressure_plate": [
+    "Placa de presión de piedra negra pulida",
+    "Polished Blackstone Pressure Plate"
+  ],
+  "block.minecraft.polished_blackstone_brick_slab": [
+    "Losa de ladrillos de piedra negra pulida",
+    "Polished Blackstone Brick Slab"
+  ],
+  "block.minecraft.polished_blackstone_brick_stairs": [
+    "Escaleras de ladrillos de piedra negra pulida",
+    "Polished Blackstone Brick Stairs"
+  ],
+  "block.minecraft.polished_blackstone_brick_wall": [
+    "Muro de ladrillos de piedra negra pulida",
+    "Polished Blackstone Brick Wall"
+  ],
+  "block.minecraft.nether_brick_slab": [
+    "Losa de ladrillos del Nether",
+    "Nether Brick Slab"
+  ],
+  "block.minecraft.nether_brick_stairs": [
+    "Escaleras de ladrillos del Nether",
+    "Nether Brick Stairs"
+  ],
+  "block.minecraft.nether_brick_wall": [
+    "Muro de ladrillos del Nether",
+    "Nether Brick Wall"
+  ],
+  "block.minecraft.nether_brick_fence": [
+    "Valla de ladrillos del Nether",
+    "Nether Brick Fence"
+  ],
+  "block.minecraft.red_nether_brick_slab": [
+    "Losa de ladrillos del Nether rojos",
+    "Red Nether Brick Slab"
+  ],
+  "block.minecraft.red_nether_brick_stairs": [
+    "Escaleras de ladrillos del Nether rojos",
+    "Red Nether Brick Stairs"
+  ],
+  "block.minecraft.red_nether_brick_wall": [
+    "Muro de ladrillos del Nether rojos",
+    "Red Nether Brick Wall"
+  ],
+  "block.minecraft.quartz_block": [
+    "Cuarzo",
+    "Block of Quartz"
+  ],
+  "block.minecraft.chiseled_quartz_block": [
+    "Cuarzo cincelado",
+    "Chiseled Quartz Block"
+  ],
+  "block.minecraft.quartz_pillar": [
+    "Pilar de cuarzo",
+    "Quartz Pillar"
+  ],
+  "block.minecraft.quartz_bricks": [
+    "Ladrillos de cuarzo",
+    "Quartz Bricks"
+  ],
+  "block.minecraft.smooth_quartz": [
+    "Bloque de cuarzo liso",
+    "Smooth Quartz Block"
+  ],
+  "block.minecraft.smooth_quartz_slab": [
+    "Losa de cuarzo liso",
+    "Smooth Quartz Slab"
+  ],
+  "block.minecraft.smooth_quartz_stairs": [
+    "Escaleras de cuarzo liso",
+    "Smooth Quartz Stairs"
+  ],
+  "block.minecraft.quartz_slab": [
+    "Losa de cuarzo",
+    "Quartz Slab"
+  ],
+  "block.minecraft.quartz_stairs": [
+    "Escaleras de cuarzo",
+    "Quartz Stairs"
+  ],
+  "block.minecraft.prismarine": [
+    "Prismarina",
+    "Prismarine"
+  ],
+  "block.minecraft.prismarine_slab": [
+    "Losa de prismarina",
+    "Prismarine Slab"
+  ],
+  "block.minecraft.prismarine_stairs": [
+    "Escaleras de prismarina",
+    "Prismarine Stairs"
+  ],
+  "block.minecraft.prismarine_wall": [
+    "Muro de prismarina",
+    "Prismarine Wall"
+  ],
+  "block.minecraft.prismarine_brick_slab": [
+    "Losa de ladrillos de prismarina",
+    "Prismarine Brick Slab"
+  ],
+  "block.minecraft.prismarine_brick_stairs": [
+    "Escaleras de ladrillos de prismarina",
+    "Prismarine Brick Stairs"
+  ],
+  "block.minecraft.prismarine_bricks": [
+    "Ladrillos de prismarina",
+    "Prismarine Bricks"
+  ],
+  "block.minecraft.dark_prismarine": [
+    "Prismarina oscura",
+    "Dark Prismarine"
+  ],
+  "block.minecraft.dark_prismarine_slab": [
+    "Losa de prismarina oscura",
+    "Dark Prismarine Slab"
+  ],
+  "block.minecraft.dark_prismarine_stairs": [
+    "Escaleras de prismarina oscura",
+    "Dark Prismarine Stairs"
+  ],
+  "block.minecraft.end_stone": [
+    "Piedra del End",
+    "End Stone"
+  ],
+  "block.minecraft.end_stone_brick_slab": [
+    "Losa de ladrillos de piedra del End",
+    "End Stone Brick Slab"
+  ],
+  "block.minecraft.end_stone_brick_stairs": [
+    "Escaleras de ladrillos de piedra del End",
+    "End Stone Brick Stairs"
+  ],
+  "block.minecraft.end_stone_brick_wall": [
+    "Muro de ladrillos de piedra del End",
+    "End Stone Brick Wall"
+  ],
+  "block.minecraft.end_stone_bricks": [
+    "Ladrillos de piedra del End",
+    "End Stone Bricks"
+  ],
+  "block.minecraft.purpur_block": [
+    "Bloque de purpur",
+    "Purpur Block"
+  ],
+  "block.minecraft.purpur_pillar": [
+    "Pilar de purpur",
+    "Purpur Pillar"
+  ],
+  "block.minecraft.purpur_slab": [
+    "Losa de purpur",
+    "Purpur Slab"
+  ],
+  "block.minecraft.purpur_stairs": [
+    "Escaleras de purpur",
+    "Purpur Stairs"
+  ],
+  "block.minecraft.copper_block": [
+    "Bloque de cobre",
+    "Block of Copper"
+  ],
+  "block.minecraft.chiseled_copper": [
+    "Cobre cincelado",
+    "Chiseled Copper"
+  ],
+  "block.minecraft.cut_copper": [
+    "Cobre cortado",
+    "Cut Copper"
+  ],
+  "block.minecraft.cut_copper_slab": [
+    "Losa de cobre cortado",
+    "Cut Copper Slab"
+  ],
+  "block.minecraft.cut_copper_stairs": [
+    "Escaleras de cobre cortado",
+    "Cut Copper Stairs"
+  ],
+  "block.minecraft.copper_grate": [
+    "Rejilla de cobre",
+    "Copper Grate"
+  ],
+  "block.minecraft.copper_bulb": [
+    "Lámpara de cobre",
+    "Copper Bulb"
+  ],
+  "block.minecraft.copper_door": [
+    "Puerta de cobre",
+    "Copper Door"
+  ],
+  "block.minecraft.copper_trapdoor": [
+    "Trampilla de cobre",
+    "Copper Trapdoor"
+  ],
+  "block.minecraft.exposed_copper": [
+    "Cobre expuesto",
+    "Exposed Copper"
+  ],
+  "block.minecraft.exposed_chiseled_copper": [
+    "Cobre cincelado expuesto",
+    "Exposed Chiseled Copper"
+  ],
+  "block.minecraft.exposed_cut_copper": [
+    "Cobre cortado expuesto",
+    "Exposed Cut Copper"
+  ],
+  "block.minecraft.exposed_cut_copper_slab": [
+    "Losa de cobre cortado expuesto",
+    "Exposed Cut Copper Slab"
+  ],
+  "block.minecraft.exposed_cut_copper_stairs": [
+    "Escaleras de cobre cortado expuesto",
+    "Exposed Cut Copper Stairs"
+  ],
+  "block.minecraft.exposed_copper_grate": [
+    "Rejilla de cobre expuesto",
+    "Exposed Copper Grate"
+  ],
+  "block.minecraft.exposed_copper_bulb": [
+    "Lámpara de cobre expuesto",
+    "Exposed Copper Bulb"
+  ],
+  "block.minecraft.exposed_copper_door": [
+    "Puerta de cobre expuesto",
+    "Exposed Copper Door"
+  ],
+  "block.minecraft.exposed_copper_trapdoor": [
+    "Trampilla de cobre expuesto",
+    "Exposed Copper Trapdoor"
+  ],
+  "block.minecraft.weathered_copper": [
+    "Cobre degradado",
+    "Weathered Copper"
+  ],
+  "block.minecraft.weathered_chiseled_copper": [
+    "Cobre cincelado degradado",
+    "Weathered Chiseled Copper"
+  ],
+  "block.minecraft.weathered_cut_copper": [
+    "Cobre cortado degradado",
+    "Weathered Cut Copper"
+  ],
+  "block.minecraft.weathered_cut_copper_slab": [
+    "Losa de cobre cortado degradado",
+    "Weathered Cut Copper Slab"
+  ],
+  "block.minecraft.weathered_cut_copper_stairs": [
+    "Escaleras de cobre cortado degradado",
+    "Weathered Cut Copper Stairs"
+  ],
+  "block.minecraft.weathered_copper_grate": [
+    "Rejilla de cobre degradado",
+    "Weathered Copper Grate"
+  ],
+  "block.minecraft.weathered_copper_bulb": [
+    "Lámpara de cobre degradado",
+    "Weathered Copper Bulb"
+  ],
+  "block.minecraft.weathered_copper_door": [
+    "Puerta de cobre degradado",
+    "Weathered Copper Door"
+  ],
+  "block.minecraft.weathered_copper_trapdoor": [
+    "Trampilla de cobre degradado",
+    "Weathered Copper Trapdoor"
+  ],
+  "block.minecraft.oxidized_copper": [
+    "Cobre oxidado",
+    "Oxidized Copper"
+  ],
+  "block.minecraft.oxidized_chiseled_copper": [
+    "Cobre cincelado oxidado",
+    "Oxidized Chiseled Copper"
+  ],
+  "block.minecraft.oxidized_cut_copper": [
+    "Cobre cortado oxidado",
+    "Oxidized Cut Copper"
+  ],
+  "block.minecraft.oxidized_cut_copper_slab": [
+    "Losa de cobre cortado oxidado",
+    "Oxidized Cut Copper Slab"
+  ],
+  "block.minecraft.oxidized_cut_copper_stairs": [
+    "Escaleras de cobre cortado oxidado",
+    "Oxidized Cut Copper Stairs"
+  ],
+  "block.minecraft.oxidized_copper_grate": [
+    "Rejilla de cobre oxidado",
+    "Oxidized Copper Grate"
+  ],
+  "block.minecraft.oxidized_copper_bulb": [
+    "Lámpara de cobre oxidado",
+    "Oxidized Copper Bulb"
+  ],
+  "block.minecraft.oxidized_copper_door": [
+    "Puerta de cobre oxidado",
+    "Oxidized Copper Door"
+  ],
+  "block.minecraft.oxidized_copper_trapdoor": [
+    "Trampilla de cobre oxidado",
+    "Oxidized Copper Trapdoor"
+  ],
+  "block.minecraft.waxed_copper_block": [
+    "Bloque de cobre encerado",
+    "Waxed Block of Copper"
+  ],
+  "block.minecraft.waxed_chiseled_copper": [
+    "Cobre cincelado encerado",
+    "Waxed Chiseled Copper"
+  ],
+  "block.minecraft.waxed_cut_copper": [
+    "Cobre cortado encerado",
+    "Waxed Cut Copper"
+  ],
+  "block.minecraft.waxed_cut_copper_slab": [
+    "Losa de cobre cortado encerado",
+    "Waxed Cut Copper Slab"
+  ],
+  "block.minecraft.waxed_cut_copper_stairs": [
+    "Escaleras de cobre cortado encerado",
+    "Waxed Cut Copper Stairs"
+  ],
+  "block.minecraft.waxed_copper_grate": [
+    "Rejilla de cobre encerado",
+    "Waxed Copper Grate"
+  ],
+  "block.minecraft.waxed_copper_bulb": [
+    "Lámpara de cobre encerado",
+    "Waxed Copper Bulb"
+  ],
+  "block.minecraft.waxed_copper_door": [
+    "Puerta de cobre encerado",
+    "Waxed Copper Door"
+  ],
+  "block.minecraft.waxed_copper_trapdoor": [
+    "Trampilla de cobre encerado",
+    "Waxed Copper Trapdoor"
+  ],
+  "block.minecraft.waxed_exposed_copper": [
+    "Cobre expuesto encerado",
+    "Waxed Exposed Copper"
+  ],
+  "block.minecraft.waxed_exposed_chiseled_copper": [
+    "Cobre cincelado expuesto encerado",
+    "Waxed Exposed Chiseled Copper"
+  ],
+  "block.minecraft.waxed_exposed_cut_copper": [
+    "Cobre cortado expuesto encerado",
+    "Waxed Exposed Cut Copper"
+  ],
+  "block.minecraft.waxed_exposed_cut_copper_slab": [
+    "Losa de cobre cortado expuesto encerado",
+    "Waxed Exposed Cut Copper Slab"
+  ],
+  "block.minecraft.waxed_exposed_cut_copper_stairs": [
+    "Escaleras de cobre cortado expuesto encerado",
+    "Waxed Exposed Cut Copper Stairs"
+  ],
+  "block.minecraft.waxed_exposed_copper_grate": [
+    "Rejilla de cobre expuesto encerado",
+    "Waxed Exposed Copper Grate"
+  ],
+  "block.minecraft.waxed_exposed_copper_bulb": [
+    "Lámpara de cobre expuesto encerado",
+    "Waxed Exposed Copper Bulb"
+  ],
+  "block.minecraft.waxed_exposed_copper_door": [
+    "Puerta de cobre expuesto encerado",
+    "Waxed Exposed Copper Door"
+  ],
+  "block.minecraft.waxed_exposed_copper_trapdoor": [
+    "Trampilla de cobre expuesto encerado",
+    "Waxed Exposed Copper Trapdoor"
+  ],
+  "block.minecraft.waxed_weathered_copper": [
+    "Cobre degradado encerado",
+    "Waxed Weathered Copper"
+  ],
+  "block.minecraft.waxed_weathered_chiseled_copper": [
+    "Cobre cincelado degradado encerado",
+    "Waxed Weathered Chiseled Copper"
+  ],
+  "block.minecraft.waxed_weathered_cut_copper": [
+    "Cobre cortado degradado encerado",
+    "Waxed Weathered Cut Copper"
+  ],
+  "block.minecraft.waxed_weathered_cut_copper_slab": [
+    "Losa de cobre cortado degradado encerado",
+    "Waxed Weathered Cut Copper Slab"
+  ],
+  "block.minecraft.waxed_weathered_cut_copper_stairs": [
+    "Escaleras de cobre cortado degradado encerado",
+    "Waxed Weathered Cut Copper Stairs"
+  ],
+  "block.minecraft.waxed_weathered_copper_grate": [
+    "Rejilla de cobre degradado encerado",
+    "Waxed Weathered Copper Grate"
+  ],
+  "block.minecraft.waxed_weathered_copper_bulb": [
+    "Lámpara de cobre degradado encerado",
+    "Waxed Weathered Copper Bulb"
+  ],
+  "block.minecraft.waxed_weathered_copper_door": [
+    "Puerta de cobre degradado encerado",
+    "Waxed Weathered Copper Door"
+  ],
+  "block.minecraft.waxed_weathered_copper_trapdoor": [
+    "Trampilla de cobre degradado encerado",
+    "Waxed Weathered Copper Trapdoor"
+  ],
+  "block.minecraft.waxed_oxidized_copper": [
+    "Cobre oxidado encerado",
+    "Waxed Oxidized Copper"
+  ],
+  "block.minecraft.waxed_oxidized_chiseled_copper": [
+    "Cobre cincelado oxidado encerado",
+    "Waxed Oxidized Chiseled Copper"
+  ],
+  "block.minecraft.waxed_oxidized_cut_copper": [
+    "Cobre cortado oxidado encerado",
+    "Waxed Oxidized Cut Copper"
+  ],
+  "block.minecraft.waxed_oxidized_cut_copper_slab": [
+    "Losa de cobre cortado oxidado encerado",
+    "Waxed Oxidized Cut Copper Slab"
+  ],
+  "block.minecraft.waxed_oxidized_cut_copper_stairs": [
+    "Escaleras de cobre cortado oxidado encerado",
+    "Waxed Oxidized Cut Copper Stairs"
+  ],
+  "block.minecraft.waxed_oxidized_copper_grate": [
+    "Rejilla de cobre oxidado encerado",
+    "Waxed Oxidized Copper Grate"
+  ],
+  "block.minecraft.waxed_oxidized_copper_bulb": [
+    "Lámpara de cobre oxidado encerado",
+    "Waxed Oxidized Copper Bulb"
+  ],
+  "block.minecraft.waxed_oxidized_copper_door": [
+    "Puerta de cobre oxidado encerado",
+    "Waxed Oxidized Copper Door"
+  ],
+  "block.minecraft.waxed_oxidized_copper_trapdoor": [
+    "Trampilla de cobre oxidado encerado",
+    "Waxed Oxidized Copper Trapdoor"
+  ],
+  "item.minecraft.coal": [
+    "Carbón",
+    "Coal"
+  ],
+  "item.minecraft.charcoal": [
+    "Carbón vegetal",
+    "Charcoal"
+  ],
+  "item.minecraft.copper_ingot": [
+    "Lingote de cobre",
+    "Copper Ingot"
+  ],
+  "item.minecraft.iron_ingot": [
+    "Lingote de hierro",
+    "Iron Ingot"
+  ],
+  "item.minecraft.gold_ingot": [
+    "Lingote de oro",
+    "Gold Ingot"
+  ],
+  "item.minecraft.redstone": [
+    "Polvo de redstone",
+    "Redstone Dust"
+  ],
+  "item.minecraft.lapis_lazuli": [
+    "Lapislázuli",
+    "Lapis Lazuli"
+  ],
+  "item.minecraft.quartz": [
+    "Cuarzo del Nether",
+    "Nether Quartz"
+  ],
+  "item.minecraft.amethyst_shard": [
+    "Fragmento de amatista",
+    "Amethyst Shard"
+  ],
+  "item.minecraft.iron_nugget": [
+    "Pepita de hierro",
+    "Iron Nugget"
+  ],
+  "item.minecraft.gold_nugget": [
+    "Pepita de oro",
+    "Gold Nugget"
+  ],
+  "item.minecraft.raw_copper": [
+    "Cobre en bruto",
+    "Raw Copper"
+  ],
+  "item.minecraft.raw_iron": [
+    "Hierro en bruto",
+    "Raw Iron"
+  ],
+  "item.minecraft.raw_gold": [
+    "Oro en bruto",
+    "Raw Gold"
+  ],
+  "item.minecraft.stick": [
+    "Palo",
+    "Stick"
+  ],
+  "item.minecraft.string": [
+    "Hilo",
+    "String"
+  ],
+  "item.minecraft.leather": [
+    "Cuero",
+    "Leather"
+  ],
+  "item.minecraft.rabbit_hide": [
+    "Piel de conejo",
+    "Rabbit Hide"
+  ],
+  "item.minecraft.feather": [
+    "Pluma",
+    "Feather"
+  ],
+  "item.minecraft.flint": [
+    "Pedernal",
+    "Flint"
+  ],
+  "item.minecraft.clay_ball": [
+    "Bola de arcilla",
+    "Clay Ball"
+  ],
+  "item.minecraft.brick": [
+    "Ladrillo",
+    "Brick"
+  ],
+  "item.minecraft.paper": [
+    "Papel",
+    "Paper"
+  ],
+  "item.minecraft.book": [
+    "Libro",
+    "Book"
+  ],
+  "item.minecraft.bone": [
+    "Hueso",
+    "Bone"
+  ],
+  "item.minecraft.bone_meal": [
+    "Polvo de hueso",
+    "Bone Meal"
+  ],
+  "item.minecraft.ink_sac": [
+    "Saco de tinta",
+    "Ink Sac"
+  ],
+  "item.minecraft.glow_ink_sac": [
+    "Saco de tinta luminosa",
+    "Glow Ink Sac"
+  ],
+  "item.minecraft.honeycomb": [
+    "Panal",
+    "Honeycomb"
+  ],
+  "item.minecraft.slime_ball": [
+    "Bola de slime",
+    "Slimeball"
+  ],
+  "item.minecraft.snowball": [
+    "Bola de nieve",
+    "Snowball"
+  ],
+  "item.minecraft.apple": [
+    "Manzana",
+    "Apple"
+  ],
+  "item.minecraft.bread": [
+    "Pan",
+    "Bread"
+  ],
+  "item.minecraft.carrot": [
+    "Zanahoria",
+    "Carrot"
+  ],
+  "item.minecraft.potato": [
+    "Patata",
+    "Potato"
+  ],
+  "item.minecraft.baked_potato": [
+    "Patata cocida",
+    "Baked Potato"
+  ],
+  "item.minecraft.beetroot": [
+    "Remolacha",
+    "Beetroot"
+  ],
+  "item.minecraft.beetroot_soup": [
+    "Estofado de remolacha",
+    "Beetroot Soup"
+  ],
+  "item.minecraft.mushroom_stew": [
+    "Estofado de champiñones",
+    "Mushroom Stew"
+  ],
+  "item.minecraft.rabbit_stew": [
+    "Estofado de conejo",
+    "Rabbit Stew"
+  ],
+  "item.minecraft.melon_slice": [
+    "Rodaja de sandía",
+    "Melon Slice"
+  ],
+  "item.minecraft.dried_kelp": [
+    "Algas secas",
+    "Dried Kelp"
+  ],
+  "item.minecraft.cookie": [
+    "Galleta",
+    "Cookie"
+  ],
+  "item.minecraft.pumpkin_pie": [
+    "Tarta de calabaza",
+    "Pumpkin Pie"
+  ],
+  "item.minecraft.sweet_berries": [
+    "Bayas dulces",
+    "Sweet Berries"
+  ],
+  "item.minecraft.glow_berries": [
+    "Bayas luminosas",
+    "Glow Berries"
+  ],
+  "item.minecraft.beef": [
+    "Filete crudo",
+    "Raw Beef"
+  ],
+  "item.minecraft.cooked_beef": [
+    "Filete asado",
+    "Steak"
+  ],
+  "item.minecraft.porkchop": [
+    "Chuleta de cerdo cruda",
+    "Raw Porkchop"
+  ],
+  "item.minecraft.cooked_porkchop": [
+    "Chuleta de cerdo cocinada",
+    "Cooked Porkchop"
+  ],
+  "item.minecraft.chicken": [
+    "Pollo crudo",
+    "Raw Chicken"
+  ],
+  "item.minecraft.cooked_chicken": [
+    "Pollo asado",
+    "Cooked Chicken"
+  ],
+  "item.minecraft.mutton": [
+    "Cordero crudo",
+    "Raw Mutton"
+  ],
+  "item.minecraft.cooked_mutton": [
+    "Cordero asado",
+    "Cooked Mutton"
+  ],
+  "item.minecraft.rabbit": [
+    "Conejo crudo",
+    "Raw Rabbit"
+  ],
+  "item.minecraft.cooked_rabbit": [
+    "Conejo asado",
+    "Cooked Rabbit"
+  ],
+  "item.minecraft.cod": [
+    "Bacalao crudo",
+    "Raw Cod"
+  ],
+  "item.minecraft.cooked_cod": [
+    "Bacalao cocinado",
+    "Cooked Cod"
+  ],
+  "item.minecraft.salmon": [
+    "Salmón crudo",
+    "Raw Salmon"
+  ],
+  "item.minecraft.cooked_salmon": [
+    "Salmón ahumado",
+    "Cooked Salmon"
+  ],
+  "item.minecraft.tropical_fish": [
+    "Pez tropical",
+    "Tropical Fish"
+  ],
+  "block.minecraft.cake": [
+    "Tarta",
+    "Cake"
+  ],
+  "item.minecraft.honey_bottle": [
+    "Frasco con miel",
+    "Honey Bottle"
+  ],
+  "item.minecraft.wheat": [
+    "Trigo",
+    "Wheat"
+  ],
+  "item.minecraft.wheat_seeds": [
+    "Semillas de trigo",
+    "Wheat Seeds"
+  ],
+  "item.minecraft.beetroot_seeds": [
+    "Semillas de remolacha",
+    "Beetroot Seeds"
+  ],
+  "item.minecraft.melon_seeds": [
+    "Semillas de sandía",
+    "Melon Seeds"
+  ],
+  "item.minecraft.pumpkin_seeds": [
+    "Semillas de calabaza",
+    "Pumpkin Seeds"
+  ],
+  "block.minecraft.pumpkin": [
+    "Calabaza",
+    "Pumpkin"
+  ],
+  "block.minecraft.melon": [
+    "Sandía",
+    "Melon"
+  ],
+  "block.minecraft.sugar_cane": [
+    "Caña de azúcar",
+    "Sugar Cane"
+  ],
+  "block.minecraft.cactus": [
+    "Cactus",
+    "Cactus"
+  ],
+  "block.minecraft.bamboo": [
+    "Bambú",
+    "Bamboo"
+  ],
+  "item.minecraft.cocoa_beans": [
+    "Semillas de cacao",
+    "Cocoa Beans"
+  ],
+  "block.minecraft.kelp": [
+    "Alga",
+    "Kelp"
+  ],
+  "item.minecraft.nether_wart": [
+    "Verruga del Nether",
+    "Nether Wart"
+  ],
+  "block.minecraft.crimson_fungus": [
+    "Hongo carmesí",
+    "Crimson Fungus"
+  ],
+  "block.minecraft.warped_fungus": [
+    "Hongo distorsionado",
+    "Warped Fungus"
+  ],
+  "block.minecraft.crimson_roots": [
+    "Raíces carmesí",
+    "Crimson Roots"
+  ],
+  "block.minecraft.warped_roots": [
+    "Raíces distorsionadas",
+    "Warped Roots"
+  ],
+  "block.minecraft.nether_sprouts": [
+    "Rastrojo del Nether",
+    "Nether Sprouts"
+  ],
+  "block.minecraft.twisting_vines": [
+    "Enredaderas retorcidas",
+    "Twisting Vines"
+  ],
+  "block.minecraft.weeping_vines": [
+    "Enredaderas lacrimosas",
+    "Weeping Vines"
+  ],
+  "block.minecraft.oak_sapling": [
+    "Brote de roble",
+    "Oak Sapling"
+  ],
+  "block.minecraft.spruce_sapling": [
+    "Brote de abeto",
+    "Spruce Sapling"
+  ],
+  "block.minecraft.birch_sapling": [
+    "Brote de abedul",
+    "Birch Sapling"
+  ],
+  "block.minecraft.jungle_sapling": [
+    "Brote de jungla",
+    "Jungle Sapling"
+  ],
+  "block.minecraft.acacia_sapling": [
+    "Brote de acacia",
+    "Acacia Sapling"
+  ],
+  "block.minecraft.dark_oak_sapling": [
+    "Brote de roble oscuro",
+    "Dark Oak Sapling"
+  ],
+  "block.minecraft.cherry_sapling": [
+    "Brote de cerezo",
+    "Cherry Sapling"
+  ],
+  "block.minecraft.mangrove_propagule": [
+    "Propágulo de mangle",
+    "Mangrove Propagule"
+  ],
+  "block.minecraft.azalea": [
+    "Azalea",
+    "Azalea"
+  ],
+  "block.minecraft.flowering_azalea": [
+    "Azalea florecida",
+    "Flowering Azalea"
+  ],
+  "block.minecraft.oak_leaves": [
+    "Hojas de roble",
+    "Oak Leaves"
+  ],
+  "block.minecraft.spruce_leaves": [
+    "Hojas de abeto",
+    "Spruce Leaves"
+  ],
+  "block.minecraft.birch_leaves": [
+    "Hojas de abedul",
+    "Birch Leaves"
+  ],
+  "block.minecraft.jungle_leaves": [
+    "Hojas de jungla",
+    "Jungle Leaves"
+  ],
+  "block.minecraft.acacia_leaves": [
+    "Hojas de acacia",
+    "Acacia Leaves"
+  ],
+  "block.minecraft.dark_oak_leaves": [
+    "Hojas de roble oscuro",
+    "Dark Oak Leaves"
+  ],
+  "block.minecraft.mangrove_leaves": [
+    "Hojas de mangle",
+    "Mangrove Leaves"
+  ],
+  "block.minecraft.cherry_leaves": [
+    "Hojas de cerezo",
+    "Cherry Leaves"
+  ],
+  "block.minecraft.azalea_leaves": [
+    "Hojas de azalea",
+    "Azalea Leaves"
+  ],
+  "block.minecraft.flowering_azalea_leaves": [
+    "Hojas de azalea florecida",
+    "Flowering Azalea Leaves"
+  ],
+  "block.minecraft.short_grass": [
+    "Hierba corta",
+    "Short Grass"
+  ],
+  "block.minecraft.fern": [
+    "Helecho",
+    "Fern"
+  ],
+  "block.minecraft.large_fern": [
+    "Helecho grande",
+    "Large Fern"
+  ],
+  "block.minecraft.tall_grass": [
+    "Hierba alta",
+    "Tall Grass"
+  ],
+  "block.minecraft.vine": [
+    "Enredaderas",
+    "Vines"
+  ],
+  "block.minecraft.lily_pad": [
+    "Nenúfar",
+    "Lily Pad"
+  ],
+  "block.minecraft.moss_block": [
+    "Bloque de musgo",
+    "Moss Block"
+  ],
+  "block.minecraft.moss_carpet": [
+    "Capa de musgo",
+    "Moss Carpet"
+  ],
+  "block.minecraft.hanging_roots": [
+    "Raíces colgantes",
+    "Hanging Roots"
+  ],
+  "block.minecraft.small_dripleaf": [
+    "Plantaforma pequeña",
+    "Small Dripleaf"
+  ],
+  "block.minecraft.big_dripleaf": [
+    "Plantaforma grande",
+    "Big Dripleaf"
+  ],
+  "block.minecraft.pink_petals": [
+    "Pétalos rosas",
+    "Pink Petals"
+  ],
+  "block.minecraft.spore_blossom": [
+    "Flor de esporas",
+    "Spore Blossom"
+  ],
+  "block.minecraft.dead_bush": [
+    "Arbusto muerto",
+    "Dead Bush"
+  ],
+  "block.minecraft.brown_mushroom": [
+    "Champiñón marrón",
+    "Brown Mushroom"
+  ],
+  "block.minecraft.red_mushroom": [
+    "Champiñón rojo",
+    "Red Mushroom"
+  ],
+  "block.minecraft.brown_mushroom_block": [
+    "Bloque de champiñón marrón",
+    "Brown Mushroom Block"
+  ],
+  "block.minecraft.red_mushroom_block": [
+    "Bloque de champiñón rojo",
+    "Red Mushroom Block"
+  ],
+  "block.minecraft.mushroom_stem": [
+    "Tallo de champiñón",
+    "Mushroom Stem"
+  ],
+  "block.minecraft.seagrass": [
+    "Hierba marina",
+    "Seagrass"
+  ],
+  "block.minecraft.sea_pickle": [
+    "Pepino de mar",
+    "Sea Pickle"
+  ],
+  "block.minecraft.dandelion": [
+    "Diente de león",
+    "Dandelion"
+  ],
+  "block.minecraft.poppy": [
+    "Amapola",
+    "Poppy"
+  ],
+  "block.minecraft.blue_orchid": [
+    "Orquídea azul",
+    "Blue Orchid"
+  ],
+  "block.minecraft.allium": [
+    "Allium",
+    "Allium"
+  ],
+  "block.minecraft.azure_bluet": [
+    "Azure bluet",
+    "Azure Bluet"
+  ],
+  "block.minecraft.red_tulip": [
+    "Tulipán rojo",
+    "Red Tulip"
+  ],
+  "block.minecraft.orange_tulip": [
+    "Tulipán naranja",
+    "Orange Tulip"
+  ],
+  "block.minecraft.white_tulip": [
+    "Tulipán blanco",
+    "White Tulip"
+  ],
+  "block.minecraft.pink_tulip": [
+    "Tulipán rosa",
+    "Pink Tulip"
+  ],
+  "block.minecraft.oxeye_daisy": [
+    "Margarita",
+    "Oxeye Daisy"
+  ],
+  "block.minecraft.cornflower": [
+    "Aciano",
+    "Cornflower"
+  ],
+  "block.minecraft.lily_of_the_valley": [
+    "Convalaria",
+    "Lily of the Valley"
+  ],
+  "block.minecraft.sunflower": [
+    "Girasol",
+    "Sunflower"
+  ],
+  "block.minecraft.lilac": [
+    "Lila",
+    "Lilac"
+  ],
+  "block.minecraft.rose_bush": [
+    "Rosal",
+    "Rose Bush"
+  ],
+  "block.minecraft.peony": [
+    "Peonía",
+    "Peony"
+  ],
+  "block.minecraft.ice": [
+    "Hielo",
+    "Ice"
+  ],
+  "block.minecraft.packed_ice": [
+    "Hielo compacto",
+    "Packed Ice"
+  ],
+  "block.minecraft.blue_ice": [
+    "Hielo azul",
+    "Blue Ice"
+  ],
+  "block.minecraft.pointed_dripstone": [
+    "Caliza puntiaguda",
+    "Pointed Dripstone"
+  ],
+  "block.minecraft.amethyst_block": [
+    "Bloque de amatista",
+    "Block of Amethyst"
+  ],
+  "item.minecraft.wooden_sword": [
+    "Espada de madera",
+    "Wooden Sword"
+  ],
+  "item.minecraft.wooden_axe": [
+    "Hacha de madera",
+    "Wooden Axe"
+  ],
+  "item.minecraft.wooden_pickaxe": [
+    "Pico de madera",
+    "Wooden Pickaxe"
+  ],
+  "item.minecraft.wooden_shovel": [
+    "Pala de madera",
+    "Wooden Shovel"
+  ],
+  "item.minecraft.wooden_hoe": [
+    "Azada de madera",
+    "Wooden Hoe"
+  ],
+  "item.minecraft.stone_sword": [
+    "Espada de piedra",
+    "Stone Sword"
+  ],
+  "item.minecraft.stone_axe": [
+    "Hacha de piedra",
+    "Stone Axe"
+  ],
+  "item.minecraft.stone_pickaxe": [
+    "Pico de piedra",
+    "Stone Pickaxe"
+  ],
+  "item.minecraft.stone_shovel": [
+    "Pala de piedra",
+    "Stone Shovel"
+  ],
+  "item.minecraft.stone_hoe": [
+    "Azada de piedra",
+    "Stone Hoe"
+  ],
+  "item.minecraft.iron_sword": [
+    "Espada de hierro",
+    "Iron Sword"
+  ],
+  "item.minecraft.iron_axe": [
+    "Hacha de hierro",
+    "Iron Axe"
+  ],
+  "item.minecraft.iron_pickaxe": [
+    "Pico de hierro",
+    "Iron Pickaxe"
+  ],
+  "item.minecraft.iron_shovel": [
+    "Pala de hierro",
+    "Iron Shovel"
+  ],
+  "item.minecraft.iron_hoe": [
+    "Azada de hierro",
+    "Iron Hoe"
+  ],
+  "item.minecraft.golden_sword": [
+    "Espada de oro",
+    "Golden Sword"
+  ],
+  "item.minecraft.golden_axe": [
+    "Hacha de oro",
+    "Golden Axe"
+  ],
+  "item.minecraft.golden_pickaxe": [
+    "Pico de oro",
+    "Golden Pickaxe"
+  ],
+  "item.minecraft.golden_shovel": [
+    "Pala de oro",
+    "Golden Shovel"
+  ],
+  "item.minecraft.golden_hoe": [
+    "Azada de oro",
+    "Golden Hoe"
+  ],
+  "item.minecraft.leather_helmet": [
+    "Sombrero de cuero",
+    "Leather Cap"
+  ],
+  "item.minecraft.leather_chestplate": [
+    "Túnica de cuero",
+    "Leather Tunic"
+  ],
+  "item.minecraft.leather_leggings": [
+    "Pantalones de cuero",
+    "Leather Pants"
+  ],
+  "item.minecraft.leather_boots": [
+    "Botas de cuero",
+    "Leather Boots"
+  ],
+  "item.minecraft.chainmail_helmet": [
+    "Casco de cota de mallas",
+    "Chainmail Helmet"
+  ],
+  "item.minecraft.chainmail_chestplate": [
+    "Peto de cota de mallas",
+    "Chainmail Chestplate"
+  ],
+  "item.minecraft.chainmail_leggings": [
+    "Grebas de cota de mallas",
+    "Chainmail Leggings"
+  ],
+  "item.minecraft.chainmail_boots": [
+    "Botas de cota de mallas",
+    "Chainmail Boots"
+  ],
+  "item.minecraft.iron_helmet": [
+    "Casco de hierro",
+    "Iron Helmet"
+  ],
+  "item.minecraft.iron_chestplate": [
+    "Peto de hierro",
+    "Iron Chestplate"
+  ],
+  "item.minecraft.iron_leggings": [
+    "Grebas de hierro",
+    "Iron Leggings"
+  ],
+  "item.minecraft.iron_boots": [
+    "Botas de hierro",
+    "Iron Boots"
+  ],
+  "item.minecraft.golden_helmet": [
+    "Casco de oro",
+    "Golden Helmet"
+  ],
+  "item.minecraft.golden_chestplate": [
+    "Peto de oro",
+    "Golden Chestplate"
+  ],
+  "item.minecraft.golden_leggings": [
+    "Grebas de oro",
+    "Golden Leggings"
+  ],
+  "item.minecraft.golden_boots": [
+    "Botas de oro",
+    "Golden Boots"
+  ],
+  "item.minecraft.bow": [
+    "Arco",
+    "Bow"
+  ],
+  "item.minecraft.crossbow": [
+    "Ballesta",
+    "Crossbow"
+  ],
+  "item.minecraft.shield": [
+    "Escudo",
+    "Shield"
+  ],
+  "item.minecraft.fishing_rod": [
+    "Caña de pescar",
+    "Fishing Rod"
+  ],
+  "item.minecraft.shears": [
+    "Tijeras",
+    "Shears"
+  ],
+  "item.minecraft.brush": [
+    "Pincel",
+    "Brush"
+  ],
+  "item.minecraft.flint_and_steel": [
+    "Mechero",
+    "Flint and Steel"
+  ],
+  "item.minecraft.bucket": [
+    "Cubo",
+    "Bucket"
+  ],
+  "item.minecraft.arrow": [
+    "Flecha",
+    "Arrow"
+  ],
+  "item.minecraft.water_bucket": [
+    "Cubo con agua",
+    "Water Bucket"
+  ],
+  "item.minecraft.milk_bucket": [
+    "Cubo con leche",
+    "Milk Bucket"
+  ],
+  "item.minecraft.glass_bottle": [
+    "Frasco de cristal",
+    "Glass Bottle"
+  ],
+  "item.minecraft.bowl": [
+    "Cuenco",
+    "Bowl"
+  ],
+  "item.minecraft.lead": [
+    "Rienda",
+    "Lead"
+  ],
+  "item.minecraft.name_tag": [
+    "Etiqueta",
+    "Name Tag"
+  ],
+  "item.minecraft.compass": [
+    "Brújula",
+    "Compass"
+  ],
+  "item.minecraft.clock": [
+    "Reloj",
+    "Clock"
+  ],
+  "item.minecraft.spyglass": [
+    "Catalejo",
+    "Spyglass"
+  ],
+  "item.minecraft.map": [
+    "Mapa en blanco",
+    "Empty Map"
+  ],
+  "block.minecraft.rail": [
+    "Raíl",
+    "Rail"
+  ],
+  "block.minecraft.powered_rail": [
+    "Raíl propulsor",
+    "Powered Rail"
+  ],
+  "block.minecraft.detector_rail": [
+    "Raíl detector",
+    "Detector Rail"
+  ],
+  "block.minecraft.activator_rail": [
+    "Raíl activador",
+    "Activator Rail"
+  ],
+  "item.minecraft.minecart": [
+    "Vagoneta",
+    "Minecart"
+  ],
+  "item.minecraft.chest_minecart": [
+    "Vagoneta con cofre",
+    "Minecart with Chest"
+  ],
+  "item.minecraft.furnace_minecart": [
+    "Vagoneta con horno",
+    "Minecart with Furnace"
+  ],
+  "item.minecraft.hopper_minecart": [
+    "Vagoneta con tolva",
+    "Minecart with Hopper"
+  ],
+  "block.minecraft.redstone_torch": [
+    "Antorcha de redstone",
+    "Redstone Torch"
+  ],
+  "block.minecraft.repeater": [
+    "Repetidor de redstone",
+    "Redstone Repeater"
+  ],
+  "block.minecraft.comparator": [
+    "Comparador de redstone",
+    "Redstone Comparator"
+  ],
+  "block.minecraft.lever": [
+    "Palanca",
+    "Lever"
+  ],
+  "block.minecraft.piston": [
+    "Pistón",
+    "Piston"
+  ],
+  "block.minecraft.sticky_piston": [
+    "Pistón pegajoso",
+    "Sticky Piston"
+  ],
+  "block.minecraft.observer": [
+    "Observador",
+    "Observer"
+  ],
+  "block.minecraft.dispenser": [
+    "Dispensador",
+    "Dispenser"
+  ],
+  "block.minecraft.dropper": [
+    "Soltador",
+    "Dropper"
+  ],
+  "block.minecraft.hopper": [
+    "Tolva",
+    "Hopper"
+  ],
+  "block.minecraft.target": [
+    "Diana",
+    "Target"
+  ],
+  "block.minecraft.tripwire_hook": [
+    "Gancho de cuerda",
+    "Tripwire Hook"
+  ],
+  "block.minecraft.daylight_detector": [
+    "Sensor de luz solar",
+    "Daylight Detector"
+  ],
+  "block.minecraft.note_block": [
+    "Bloque musical",
+    "Note Block"
+  ],
+  "block.minecraft.redstone_lamp": [
+    "Lámpara de redstone",
+    "Redstone Lamp"
+  ],
+  "block.minecraft.lightning_rod": [
+    "Pararrayos",
+    "Lightning Rod"
+  ],
+  "block.minecraft.iron_door": [
+    "Puerta de hierro",
+    "Iron Door"
+  ],
+  "block.minecraft.iron_trapdoor": [
+    "Trampilla de hierro",
+    "Iron Trapdoor"
+  ],
+  "block.minecraft.chain": [
+    "Cadena",
+    "Chain"
+  ],
+  "block.minecraft.iron_bars": [
+    "Barrotes de hierro",
+    "Iron Bars"
+  ],
+  "item.minecraft.cauldron": [
+    "Caldero",
+    "Cauldron"
+  ],
+  "block.minecraft.blast_furnace": [
+    "Alto horno",
+    "Blast Furnace"
+  ],
+  "block.minecraft.smoker": [
+    "Ahumador",
+    "Smoker"
+  ],
+  "block.minecraft.anvil": [
+    "Yunque",
+    "Anvil"
+  ],
+  "block.minecraft.stone_button": [
+    "Botón de piedra",
+    "Stone Button"
+  ],
+  "block.minecraft.stone_pressure_plate": [
+    "Placa de presión de piedra",
+    "Stone Pressure Plate"
+  ],
+  "block.minecraft.tube_coral": [
+    "Coral de tubo",
+    "Tube Coral"
+  ],
+  "block.minecraft.tube_coral_fan": [
+    "Gorgonia de tubo",
+    "Tube Coral Fan"
+  ],
+  "block.minecraft.tube_coral_block": [
+    "Bloque de coral de tubo",
+    "Tube Coral Block"
+  ],
+  "block.minecraft.brain_coral": [
+    "Coral de cerebro",
+    "Brain Coral"
+  ],
+  "block.minecraft.brain_coral_fan": [
+    "Gorgonia de cerebro",
+    "Brain Coral Fan"
+  ],
+  "block.minecraft.brain_coral_block": [
+    "Bloque de coral de cerebro",
+    "Brain Coral Block"
+  ],
+  "block.minecraft.bubble_coral": [
+    "Coral de burbuja",
+    "Bubble Coral"
+  ],
+  "block.minecraft.bubble_coral_fan": [
+    "Gorgonia de burbuja",
+    "Bubble Coral Fan"
+  ],
+  "block.minecraft.bubble_coral_block": [
+    "Bloque de coral de burbuja",
+    "Bubble Coral Block"
+  ],
+  "block.minecraft.fire_coral": [
+    "Coral de fuego",
+    "Fire Coral"
+  ],
+  "block.minecraft.fire_coral_fan": [
+    "Gorgonia de fuego",
+    "Fire Coral Fan"
+  ],
+  "block.minecraft.fire_coral_block": [
+    "Bloque de coral de fuego",
+    "Fire Coral Block"
+  ],
+  "block.minecraft.horn_coral": [
+    "Coral de cuerno",
+    "Horn Coral"
+  ],
+  "block.minecraft.horn_coral_fan": [
+    "Gorgonia de cuerno",
+    "Horn Coral Fan"
+  ],
+  "block.minecraft.horn_coral_block": [
+    "Bloque de coral de cuerno",
+    "Horn Coral Block"
+  ],
+  "block.minecraft.dead_tube_coral": [
+    "Coral de tubo muerto",
+    "Dead Tube Coral"
+  ],
+  "block.minecraft.dead_tube_coral_fan": [
+    "Gorgonia de tubo muerta",
+    "Dead Tube Coral Fan"
+  ],
+  "block.minecraft.dead_tube_coral_block": [
+    "Bloque de coral de tubo muerto",
+    "Dead Tube Coral Block"
+  ],
+  "block.minecraft.dead_brain_coral": [
+    "Coral de cerebro muerto",
+    "Dead Brain Coral"
+  ],
+  "block.minecraft.dead_brain_coral_fan": [
+    "Gorgonia de cerebro muerta",
+    "Dead Brain Coral Fan"
+  ],
+  "block.minecraft.dead_brain_coral_block": [
+    "Bloque de coral de cerebro muerto",
+    "Dead Brain Coral Block"
+  ],
+  "block.minecraft.dead_bubble_coral": [
+    "Coral de burbuja muerto",
+    "Dead Bubble Coral"
+  ],
+  "block.minecraft.dead_bubble_coral_fan": [
+    "Gorgonia de burbuja muerta",
+    "Dead Bubble Coral Fan"
+  ],
+  "block.minecraft.dead_bubble_coral_block": [
+    "Bloque de coral de burbuja muerto",
+    "Dead Bubble Coral Block"
+  ],
+  "block.minecraft.dead_fire_coral": [
+    "Coral de fuego muerto",
+    "Dead Fire Coral"
+  ],
+  "block.minecraft.dead_fire_coral_fan": [
+    "Gorgonia de fuego muerta",
+    "Dead Fire Coral Fan"
+  ],
+  "block.minecraft.dead_fire_coral_block": [
+    "Bloque de coral de fuego muerto",
+    "Dead Fire Coral Block"
+  ],
+  "block.minecraft.dead_horn_coral": [
+    "Coral de cuerno muerto",
+    "Dead Horn Coral"
+  ],
+  "block.minecraft.dead_horn_coral_fan": [
+    "Gorgonia de cuerno muerta",
+    "Dead Horn Coral Fan"
+  ],
+  "block.minecraft.dead_horn_coral_block": [
+    "Bloque de coral de cuerno muerto",
+    "Dead Horn Coral Block"
+  ],
+  "block.minecraft.obsidian": [
+    "Obsidiana",
+    "Obsidian"
+  ],
+  "block.minecraft.crying_obsidian": [
+    "Obsidiana llorosa",
+    "Crying Obsidian"
+  ],
+  "block.minecraft.hay_block": [
+    "Bala de heno",
+    "Hay Bale"
+  ],
+  "block.minecraft.dried_kelp_block": [
+    "Bloque de algas secas",
+    "Dried Kelp Block"
+  ],
+  "block.minecraft.honeycomb_block": [
+    "Bloque de panal",
+    "Honeycomb Block"
+  ],
+  "block.minecraft.bone_block": [
+    "Bloque de huesos",
+    "Bone Block"
+  ],
+  "item.minecraft.sugar": [
+    "Azúcar",
+    "Sugar"
+  ],
+  "item.minecraft.egg": [
+    "Huevo",
+    "Egg"
+  ],
+  "item.minecraft.rotten_flesh": [
+    "Carne podrida",
+    "Rotten Flesh"
+  ],
+  "item.minecraft.spider_eye": [
+    "Ojo de araña",
+    "Spider Eye"
+  ],
+  "item.minecraft.rabbit_foot": [
+    "Pata de conejo",
+    "Rabbit's Foot"
+  ],
+  "block.minecraft.trapped_chest": [
+    "Cofre trampa",
+    "Trapped Chest"
+  ]
+}

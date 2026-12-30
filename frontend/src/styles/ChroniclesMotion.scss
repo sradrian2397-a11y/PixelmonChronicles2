@@ -1,0 +1,92 @@
+/* One entrance per section, not per live data refresh. No animation delays
+   on auth or purchase requests, and no movement on table rows. */
+.chronicles-route-entry { min-width:0; width:100%; animation:chronicles-enter 210ms ease-out backwards; }
+.chronicles-panel-entry,.support-catalog { animation:chronicles-enter 210ms ease-out backwards; }
+@keyframes chronicles-enter { from{opacity:.35} to{opacity:1} }
+
+/* Native snapshots let the outgoing and incoming catalogs overlap in time.
+   The navigation/header stays visually stable; fallback is the entry fade. */
+.chronicles-shop-transition { view-transition-name:chronicles-shop-catalog; min-width:0; }
+::view-transition-group(chronicles-shop-catalog) { animation-duration:220ms; animation-timing-function:ease-out; }
+::view-transition-old(chronicles-shop-catalog) { animation:chronicles-fade-out 220ms ease-out both; }
+::view-transition-new(chronicles-shop-catalog) { animation:chronicles-fade-in 220ms ease-out both; }
+::view-transition-old(root),::view-transition-new(root) { animation:none; mix-blend-mode:normal; }
+::view-transition-new(chronicles-shop-catalog) { mix-blend-mode:normal; }
+::view-transition-old(chronicles-shop-catalog) { mix-blend-mode:normal; }
+@keyframes chronicles-fade-out { from{opacity:1} to{opacity:0} }
+@keyframes chronicles-fade-in { from{opacity:0} to{opacity:1} }
+
+#root .navbar :is(a,button)>svg,#root .shop-tabs a,#root .pdx-section-nav button,#root .pdx-tabs button {
+ transition:transform 150ms ease,background-color 150ms ease,border-color 150ms ease,color 150ms ease;
+}
+@media (hover:hover) {
+ #root .navbar :is(a,button):hover>svg {transform:scale(1.13);}
+ #root .shop-tabs a:hover:not(.selected), #root .pdx-section-nav button:hover,#root .pdx-tabs button:hover { transform:translateY(-1px); }
+}
+#root .navbar :is(a,button):focus-visible>svg {transform:scale(1.13);}
+#root .shop-tabs a:focus-visible,#root .pdx-section-nav button:focus-visible,#root .pdx-tabs button:focus-visible { transform:translateY(-1px); }
+#root .pdx-hero-identity h2 { transform-origin:top left; }
+/* Restrict blur to an actual modal. A fixed, translucent navbar can create
+   a large compositor layer in sprite-heavy views on Chromium/Opera. */
+#root .App .navbar,#root .App .navbar.scrolled {background:#211723;backdrop-filter:none;-webkit-backdrop-filter:none;transition:background-color .2s ease;}
+#root .chronicles-route-entry-pokedex {animation:none;}
+dialog.chronicles-modal:not(.weekly-fullscreen):not(.key-vault-fullscreen)::backdrop {background:rgba(15,8,19,.58);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);}
+#root .mobile-overlay {backdrop-filter:none;-webkit-backdrop-filter:none;}
+
+@media(prefers-reduced-motion:reduce) {
+ .chronicles-route-entry,.chronicles-panel-entry,.support-catalog {animation:none!important;}
+ #root .navbar :is(a,button)>svg,#root .shop-tabs a,#root .pdx-section-nav button,#root .pdx-tabs button {transition:none!important;transform:none!important;}
+ ::view-transition-group(*),::view-transition-old(*),::view-transition-new(*) {animation:none!important;}
+}
+
+/* Informational seasonal packs. These cards are intentionally not purchase
+   controls and share no IDs/store actions with the virtual currency catalog. */
+.shop-catalog .support-catalog {padding:clamp(8px,2vw,24px) 0;color:#eadcf4;}
+.support-heading {display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:22px;}
+.shop-catalog .support-heading h2 {font-size:clamp(1.35rem,2.4vw,2rem);margin:0 0 7px;border:0;padding:0;line-height:1.15;}
+.support-heading p {margin:0;color:#c4b8ce;max-width:72ch;line-height:1.5;}
+.support-status {flex-shrink:0;border:1px solid #9560b8;padding:7px 12px;border-radius:20px;font-size:.81rem;color:#e5c4ff;background:#382641;}
+.support-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.8vw,25px);}
+.support-card {--pack:#c79063;--pack-rgb:199,144,99;display:flex;flex-direction:column;min-width:0;gap:20px;background:linear-gradient(150deg,rgba(var(--pack-rgb),.12),#22202b 36%);border:1px solid rgba(var(--pack-rgb),.52);border-top:3px solid var(--pack);border-radius:14px;padding:clamp(17px,2.3vw,30px);box-shadow:0 8px 26px #0003;}
+.support-card.support-blue {--pack:#9cbaf9;--pack-rgb:156,186,249;}
+.support-card.support-gold {--pack:#e9c66e;--pack-rgb:233,198,110;}
+.support-identity {display:flex;align-items:center;gap:12px;min-width:0;}
+.support-emblem {display:grid;place-items:center;flex:0 0 50px;height:50px;border-radius:12px;color:var(--pack);background:rgba(var(--pack-rgb),.12);border:1px solid rgba(var(--pack-rgb),.38);font-size:1.5rem;}
+.shop-catalog .support-card h3 {margin:0 0 3px;color:#fff4ff;font-size:clamp(1.16rem,1.9vw,1.65rem);line-height:1.15;}
+.support-identity span {font-size:.84rem;color:var(--pack);}
+.support-price {display:flex;align-items:baseline;gap:6px;flex-wrap:wrap;border-bottom:1px solid #ffffff17;padding-bottom:18px;}
+.support-price strong {font-size:clamp(2rem,4vw,3rem);line-height:1;color:#fff5fb;font-variant-numeric:tabular-nums;}
+.support-price span {font-size:.88rem;color:#b9aec8;}
+.support-storage {display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:9px;padding:14px 12px;background:rgba(var(--pack-rgb),.09);border:1px solid rgba(var(--pack-rgb),.24);border-radius:9px;}
+.support-storage strong {color:var(--pack);font-variant-numeric:tabular-nums;}
+.support-features {display:grid;list-style:none;padding:0;margin:0 0 12px;gap:13px;font-size:.93rem;}
+.support-features li {display:flex;align-items:flex-start;gap:10px;line-height:1.38;}
+.support-features svg {flex:0 0 auto;margin-top:3px;color:var(--pack);font-size:.78rem;}
+.support-unavailable {margin-top:auto;border-radius:8px;padding:12px;text-align:center;border:1px solid #574961;background:#211c28;color:#baadc8;font-size:.86rem;}
+.support-disclaimer {margin:19px 0 0;color:#bdb2ca;line-height:1.5;font-size:.88rem;}
+@media(max-width:850px) {.support-grid{grid-template-columns:1fr;}.support-heading{flex-wrap:wrap;}.support-card{gap:16px;}.support-status{flex-shrink:1;}}
+/* Hover must not look like a second selected shop. */
+#root .shop-catalog .shop-tabs a:hover:not(.selected) {background:#302342!important;border-color:#a47bd7;color:#f2e8ff;}
+
+/* Repeatable supplies are a separate one-off purchase proposal, not a 4th rank. */
+.supply-section {--pack:#9bd5bb;--pack-rgb:155,213,187;margin-top:24px;padding:clamp(16px,2.4vw,27px);border:1px solid #6399817a;border-left:3px solid var(--pack);border-radius:14px;background:linear-gradient(130deg,#263a33,#22202c 52%);display:flex;flex-direction:column;gap:15px;}
+.supply-top {display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap;}
+.shop-catalog .supply-top h3 {margin:0 0 3px;color:#fff4ff;font-size:clamp(1.15rem,2vw,1.55rem);}
+.supply-price {display:flex;align-items:baseline;gap:6px;flex-shrink:0;}
+.supply-price strong {color:#ebfff5;font-size:2rem;font-variant-numeric:tabular-nums;line-height:1;}
+.supply-price span,.supply-section p,.supply-footer small {color:#c3d0c8;}
+.supply-section p {margin:0;line-height:1.45;}
+.supply-items {display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px;list-style:none;padding:0;margin:0;}
+.supply-items li {display:flex;flex-direction:column;gap:5px;padding:11px 12px;border:1px solid #55786b;border-radius:8px;background:#1f2927;overflow-wrap:anywhere;line-height:1.3;}
+.supply-items li strong {color:#b9edce;font-size:1.1rem;font-variant-numeric:tabular-nums;}
+.supply-footer {display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap;}
+.supply-footer .support-unavailable {margin:0;min-width:180px;}
+@media(max-width:850px) {.supply-items{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:380px) {.supply-items{grid-template-columns:1fr;}.supply-footer .support-unavailable{width:100%;}}
+
+.supply-items li img {width:48px;height:48px;object-fit:contain;image-rendering:pixelated;display:block;margin-bottom:3px;}
+
+/* The editor can add any number of rows without stretching the former 5-column layout. */
+.support-card .supply-items {grid-template-columns:repeat(auto-fit,minmax(min(100%,110px),1fr));}
+.supply-section .supply-items {grid-template-columns:repeat(auto-fill,minmax(min(100%,145px),1fr));}
+.support-item-placeholder {width:42px;height:42px;color:#9e8ab3;}

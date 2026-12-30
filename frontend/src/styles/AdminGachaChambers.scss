@@ -1,0 +1,48 @@
+.chron-panel-chamber-page .chron-panel-chamber-rates {
+  display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px;
+  margin-bottom:10px;flex-shrink:0;
+}
+.chron-panel-chamber-rate {
+  display:flex;flex-direction:column;align-items:flex-start;gap:3px;
+  min-width:0;padding:8px 10px;border:1px solid currentColor;border-radius:8px;
+  background:#26212c;
+}
+.chron-panel-chamber-rate small {font-size:.72rem;color:inherit;}
+.chron-panel-chamber-rate strong {font-variant-numeric:tabular-nums;font-size:1.04rem;}
+.chron-panel-chamber-rate.ac-r-C {color:#bfc3cf;}
+.chron-panel-chamber-rate.ac-r-UC {color:#8ed6ae;}
+.chron-panel-chamber-rate.ac-r-R {color:#8ecaff;}
+.chron-panel-chamber-rate.ac-r-UR {color:#d8b8ff;}
+.chron-panel-chamber-rate.ac-r-M {color:#ffd698;}
+.chron-panel-chamber-cell {display:flex;flex-direction:column;gap:4px;min-width:105px;}
+.chron-panel-chamber-cell small {color:#c6afce;font-size:.73rem;}
+.chron-panel-chamber-chance {font-variant-numeric:tabular-nums;white-space:nowrap;}
+.chron-panel-chamber-status {display:inline-flex;padding:4px 7px;border-radius:6px;white-space:nowrap;font-size:.75rem;background:#3d3549;color:#d4c2de;}
+.chron-panel-chamber-status.status-available {background:#254437;color:#b9e8ca;}
+.chron-panel-chamber-status.status-locked {background:#463449;color:#e1bced;}
+.chron-panel-chamber-status.status-invalid {background:#593245;color:#ffc4ca;}
+.chron-panel-chamber-enabled {display:flex;align-items:center;gap:9px;}
+.chron-panel-chamber-enabled input {width:17px;height:17px;accent-color:#a156cb;}
+.chron-panel-chamber-page .chron-panel-gacha-layout .admin-gacha-table {min-width:1060px;}
+.chron-panel-chamber-page .chron-panel-gacha-layout .gacha-item-command code {max-width:290px;}
+.chron-panel-chamber-page .chron-panel-gacha-layout .chron-panel-panel-scroll {overflow:auto;}
+@media(min-width:1024px) and (min-height:650px) {
+  .chron-panel-chamber-page.chron-panel-scroll-page>.home-menu.chron-panel-wide {
+    box-sizing:border-box;display:flex;flex-direction:column;min-height:0;
+  }
+  .chron-panel-chamber-page .chron-panel-gacha-layout.chron-panel-gallery-layout {
+    display:grid;flex:1 1 0px;min-height:0;grid-template-rows:minmax(0,1fr);align-items:stretch;
+  }
+  .chron-panel-chamber-page .chron-panel-gacha-layout .chron-panel-gallery-main {
+    display:flex;flex-direction:column;min-height:0;min-width:0;height:100%;overflow:hidden;
+  }
+  .chron-panel-chamber-page .chron-panel-gacha-layout .chron-panel-gallery-main .chron-panel-panel-scroll {
+    flex:1 1 0px;min-height:0;overflow:auto;overscroll-behavior-y:contain;
+  }
+}
+@media(max-width:1023px),(max-height:649px) {
+  .chron-panel-chamber-page .chron-panel-gacha-layout .chron-panel-panel-scroll {max-height:65vh;overflow:auto;}
+}
+@media(max-width:650px) {
+  .chron-panel-chamber-page .chron-panel-chamber-rates {grid-template-columns:repeat(2,minmax(0,1fr));}
+}

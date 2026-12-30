@@ -1,0 +1,25 @@
+{
+  "title": "Apoya Pixelmon Chronicles II",
+  "description": "Elige cómo te gustaría colaborar con el proyecto. Cada pack de temporada se plantea como pago único, sin renovación automática.",
+  "notes": "Packs previstos, sujetos a validación de sus ventajas y reglas de la serie.",
+  "seasonal": [
+    {"id":"colaborador","name":"Colaborador","badge":"Distintivo de bronce","tone":"bronze","priceCents":300,"storageLabel":"Cofre de apoyo","slots":9,"features":["Título personalizado","Rol de Discord"],"items":[]},
+    {"id":"explorador","name":"Explorador","badge":"Distintivo azul","tone":"blue","priceCents":500,"storageLabel":"Cofre de apoyo","slots":18,"features":["Título personalizado","Rol de Discord","Cosméticos adicionales","Vuelo de construcción restringido"],"items":[]},
+    {"id":"guardian","name":"Guardián","badge":"Distintivo dorado","tone":"gold","priceCents":800,"storageLabel":"Cofre de apoyo","slots":27,"features":["Título personalizado","Rol de Discord","Cosméticos adicionales y exclusivos","Vuelo de construcción restringido","Personalización del perfil"],"items":[]}
+  ],
+  "supplies": {
+    "name": "Pack de suministros",
+    "badge": "Pack repetible · Contenido propuesto",
+    "description": "Un extra de comida y materiales de construcción básicos. Cada pack incluye sus propias unidades, no un rango ni una mejora permanente.",
+    "priceCents": 200,
+    "weeklyLimit": 2,
+    "notes": "Todos los materiales también se consiguen jugando.",
+    "items": [
+      {"name":"Pan","quantity":32,"image":"/img/shops/minecraft/bread.png"},
+      {"name":"Tablones de roble","quantity":64,"image":"/img/shops/minecraft/oak_planks.png"},
+      {"name":"Roca","quantity":64,"image":"/img/shops/minecraft/cobblestone.png"},
+      {"name":"Cristal","quantity":32,"image":"/img/shops/minecraft/glass.png"},
+      {"name":"Antorchas","quantity":32,"image":"/img/shops/minecraft/torch.png"}
+    ]
+  }
+}

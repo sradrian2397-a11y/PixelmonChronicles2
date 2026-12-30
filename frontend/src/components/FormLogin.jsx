@@ -30,7 +30,7 @@ export default function FormLogin() {
                 }
             );
 
-            localStorage.setItem('user', JSON.stringify(response.data.user));
+            localStorage.setItem('user', JSON.stringify({id:response.data.user.id,username:response.data.user.username,rol:response.data.user.rol}));
             window.location.href = '/';
             return response.data;
 
@@ -41,6 +41,8 @@ export default function FormLogin() {
 
                 if (error.response.status === 400) {
                     setErrorLoginMessage(`❌ Campos incompletos.`);
+                } else if (error.response.status === 429) {
+                    setErrorLoginMessage('Demasiados intentos. Espera 15 minutos.');
                 } else if (error.response.status === 401) {
                     setErrorLoginMessage(`❌ Usuario o contraseña incorrectos.`);
                 } else {

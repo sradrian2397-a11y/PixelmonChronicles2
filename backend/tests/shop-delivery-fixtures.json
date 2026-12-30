@@ -1,0 +1,5040 @@
+[
+  {
+    "name": "Antídoto",
+    "registry_id": "pixelmon:antidote",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Despertar",
+    "registry_id": "pixelmon:awakening",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Malasada maxi",
+    "registry_id": "pixelmon:big_malasada",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Black day care",
+    "registry_id": "pixelmon:black_day_care",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de bloques + modelo de objeto + venta NPC"
+  },
+  {
+    "name": "Blue day care",
+    "registry_id": "pixelmon:blue_day_care",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de bloques + modelo de objeto + venta NPC"
+  },
+  {
+    "name": "Brown day care",
+    "registry_id": "pixelmon:brown_day_care",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de bloques + modelo de objeto + venta NPC"
+  },
+  {
+    "name": "Antiquemar",
+    "registry_id": "pixelmon:burn_heal",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Porcehelado",
+    "registry_id": "pixelmon:casteliacone",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Cyan day care",
+    "registry_id": "pixelmon:cyan_day_care",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de bloques + modelo de objeto + venta NPC"
+  },
+  {
+    "name": "Piedra alba",
+    "registry_id": "pixelmon:dawn_stone",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Crítico X",
+    "registry_id": "pixelmon:dire_hit",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Curri con Legumbres",
+    "registry_id": "pixelmon:dish_curry_beans",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Curri con Huevo Duro",
+    "registry_id": "pixelmon:dish_curry_boiled_egg",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Curri con Huesos",
+    "registry_id": "pixelmon:dish_curry_bone",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Curri con hamburguesas",
+    "registry_id": "pixelmon:dish_curry_burger",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Curri con Queso",
+    "registry_id": "pixelmon:dish_curry_cheese",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Curri al Coco",
+    "registry_id": "pixelmon:dish_curry_coconut",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Curri con Nata",
+    "registry_id": "pixelmon:dish_curry_cream",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Curri Decorado",
+    "registry_id": "pixelmon:dish_curry_decorative",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Curri con Frituras",
+    "registry_id": "pixelmon:dish_curry_fried_food",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Curri Gigamax",
+    "registry_id": "pixelmon:dish_curry_gigantamix",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Curri con fideos instantáneos",
+    "registry_id": "pixelmon:dish_curry_instant_noodle",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Curri Gourmet",
+    "registry_id": "pixelmon:dish_curry_juicy",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Curry de setas variadas",
+    "registry_id": "pixelmon:dish_curry_mushroom",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Curri con Pasta",
+    "registry_id": "pixelmon:dish_curry_pasta",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Curri con Patatas",
+    "registry_id": "pixelmon:dish_curry_potato",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Curri a la Marinera",
+    "registry_id": "pixelmon:dish_curry_rich",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Curri con Verduras",
+    "registry_id": "pixelmon:dish_curry_salad",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Curri con Salchichas",
+    "registry_id": "pixelmon:dish_curry_sausage",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Curri Especiado",
+    "registry_id": "pixelmon:dish_curry_seasoned",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Curri con Cola a la Parrilla",
+    "registry_id": "pixelmon:dish_curry_smoke_poke",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Curri con Pan Tostado",
+    "registry_id": "pixelmon:dish_curry_toast",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Curri Tropical",
+    "registry_id": "pixelmon:dish_curry_tropical",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Piedra noche",
+    "registry_id": "pixelmon:dusk_stone",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Polvo energía",
+    "registry_id": "pixelmon:energy_powder",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Raíz energía",
+    "registry_id": "pixelmon:energy_root",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Piedra fuego",
+    "registry_id": "pixelmon:fire_stone",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Agua fresca",
+    "registry_id": "pixelmon:fresh_water",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Cura total",
+    "registry_id": "pixelmon:full_heal",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Restaura todo",
+    "registry_id": "pixelmon:full_restore",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Gray day care",
+    "registry_id": "pixelmon:gray_day_care",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de bloques + modelo de objeto + venta NPC"
+  },
+  {
+    "name": "Green day care",
+    "registry_id": "pixelmon:green_day_care",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de bloques + modelo de objeto + venta NPC"
+  },
+  {
+    "name": "Protección X",
+    "registry_id": "pixelmon:guard_spec",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Polvo curación",
+    "registry_id": "pixelmon:heal_powder",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Hiperpoción",
+    "registry_id": "pixelmon:hyper_potion",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Antihielo",
+    "registry_id": "pixelmon:ice_heal",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Piedra hielo",
+    "registry_id": "pixelmon:ice_stone",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Galleta lava",
+    "registry_id": "pixelmon:lava_cookie",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Piedra hoja",
+    "registry_id": "pixelmon:leaf_stone",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Limonada",
+    "registry_id": "pixelmon:lemonade",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Light blue day care",
+    "registry_id": "pixelmon:light_blue_day_care",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de bloques + modelo de objeto + venta NPC"
+  },
+  {
+    "name": "Light gray day care",
+    "registry_id": "pixelmon:light_gray_day_care",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de bloques + modelo de objeto + venta NPC"
+  },
+  {
+    "name": "Lime day care",
+    "registry_id": "pixelmon:lime_day_care",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de bloques + modelo de objeto + venta NPC"
+  },
+  {
+    "name": "Crêpe Luminalia",
+    "registry_id": "pixelmon:lumiose_galette",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Magenta day care",
+    "registry_id": "pixelmon:magenta_day_care",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de bloques + modelo de objeto + venta NPC"
+  },
+  {
+    "name": "Poción máxima",
+    "registry_id": "pixelmon:max_potion",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Leche Mu-mu",
+    "registry_id": "pixelmon:moomoo_milk",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Piedra lunar",
+    "registry_id": "pixelmon:moon_stone",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Barrita plus",
+    "registry_id": "pixelmon:old_gateau",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Orange day care",
+    "registry_id": "pixelmon:orange_day_care",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de bloques + modelo de objeto + venta NPC"
+  },
+  {
+    "name": "Antiparalizador",
+    "registry_id": "pixelmon:paralyze_heal",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Pink day care",
+    "registry_id": "pixelmon:pink_day_care",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de bloques + modelo de objeto + venta NPC"
+  },
+  {
+    "name": "Buceo Ball",
+    "registry_id": "pixelmon:poke_ball",
+    "components": {
+      "pixelmon:poke_ball": "dive_ball"
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + definición de Poké Ball; NPC + nombre ES coincide con tipo del componente"
+  },
+  {
+    "name": "Ocaso Ball",
+    "registry_id": "pixelmon:poke_ball",
+    "components": {
+      "pixelmon:poke_ball": "dusk_ball"
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + definición de Poké Ball; NPC + nombre ES coincide con tipo del componente"
+  },
+  {
+    "name": "Rapid Ball",
+    "registry_id": "pixelmon:poke_ball",
+    "components": {
+      "pixelmon:poke_ball": "fast_ball"
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + definición de Poké Ball; NPC + nombre ES coincide con tipo del componente"
+  },
+  {
+    "name": "Amigo Ball",
+    "registry_id": "pixelmon:poke_ball",
+    "components": {
+      "pixelmon:poke_ball": "friend_ball"
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + definición de Poké Ball; NPC + nombre ES coincide con tipo del componente"
+  },
+  {
+    "name": "Super Ball",
+    "registry_id": "pixelmon:poke_ball",
+    "components": {
+      "pixelmon:poke_ball": "great_ball"
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + definición de Poké Ball; NPC + nombre ES coincide con tipo del componente"
+  },
+  {
+    "name": "Sana Ball",
+    "registry_id": "pixelmon:poke_ball",
+    "components": {
+      "pixelmon:poke_ball": "heal_ball"
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + definición de Poké Ball; NPC + nombre ES coincide con tipo del componente"
+  },
+  {
+    "name": "Peso Ball",
+    "registry_id": "pixelmon:poke_ball",
+    "components": {
+      "pixelmon:poke_ball": "heavy_ball"
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + definición de Poké Ball; NPC + nombre ES coincide con tipo del componente"
+  },
+  {
+    "name": "Nivel Ball",
+    "registry_id": "pixelmon:poke_ball",
+    "components": {
+      "pixelmon:poke_ball": "level_ball"
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + definición de Poké Ball; NPC + nombre ES coincide con tipo del componente"
+  },
+  {
+    "name": "Amor Ball",
+    "registry_id": "pixelmon:poke_ball",
+    "components": {
+      "pixelmon:poke_ball": "love_ball"
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + definición de Poké Ball; NPC + nombre ES coincide con tipo del componente"
+  },
+  {
+    "name": "Cebo Ball",
+    "registry_id": "pixelmon:poke_ball",
+    "components": {
+      "pixelmon:poke_ball": "lure_ball"
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + definición de Poké Ball; NPC + nombre ES coincide con tipo del componente"
+  },
+  {
+    "name": "Lujo Ball",
+    "registry_id": "pixelmon:poke_ball",
+    "components": {
+      "pixelmon:poke_ball": "luxury_ball"
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + definición de Poké Ball; NPC + nombre ES coincide con tipo del componente"
+  },
+  {
+    "name": "Luna Ball",
+    "registry_id": "pixelmon:poke_ball",
+    "components": {
+      "pixelmon:poke_ball": "moon_ball"
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + definición de Poké Ball; NPC + nombre ES coincide con tipo del componente"
+  },
+  {
+    "name": "Nido Ball",
+    "registry_id": "pixelmon:poke_ball",
+    "components": {
+      "pixelmon:poke_ball": "nest_ball"
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + definición de Poké Ball; NPC + nombre ES coincide con tipo del componente"
+  },
+  {
+    "name": "Malla Ball",
+    "registry_id": "pixelmon:poke_ball",
+    "components": {
+      "pixelmon:poke_ball": "net_ball"
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + definición de Poké Ball; NPC + nombre ES coincide con tipo del componente"
+  },
+  {
+    "name": "Poké Ball",
+    "registry_id": "pixelmon:poke_ball",
+    "components": {
+      "pixelmon:poke_ball": "poke_ball"
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + definición de Poké Ball; NPC + nombre ES coincide con tipo del componente"
+  },
+  {
+    "name": "Veloz Ball",
+    "registry_id": "pixelmon:poke_ball",
+    "components": {
+      "pixelmon:poke_ball": "quick_ball"
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + definición de Poké Ball; NPC + nombre ES coincide con tipo del componente"
+  },
+  {
+    "name": "Acopio Ball",
+    "registry_id": "pixelmon:poke_ball",
+    "components": {
+      "pixelmon:poke_ball": "repeat_ball"
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + definición de Poké Ball; NPC + nombre ES coincide con tipo del componente"
+  },
+  {
+    "name": "Competi Ball",
+    "registry_id": "pixelmon:poke_ball",
+    "components": {
+      "pixelmon:poke_ball": "sport_ball"
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + definición de Poké Ball; NPC + nombre ES coincide con tipo del componente"
+  },
+  {
+    "name": "Turno Ball",
+    "registry_id": "pixelmon:poke_ball",
+    "components": {
+      "pixelmon:poke_ball": "timer_ball"
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + definición de Poké Ball; NPC + nombre ES coincide con tipo del componente"
+  },
+  {
+    "name": "Ultra Ball",
+    "registry_id": "pixelmon:poke_ball",
+    "components": {
+      "pixelmon:poke_ball": "ultra_ball"
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + definición de Poké Ball; NPC + nombre ES coincide con tipo del componente"
+  },
+  {
+    "name": "Carta aérea",
+    "registry_id": "pixelmon:pokemail_air",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Carta flores",
+    "registry_id": "pixelmon:pokemail_bloom",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Carta pared",
+    "registry_id": "pixelmon:pokemail_brick",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Carta puente F",
+    "registry_id": "pixelmon:pokemail_bridged",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Carta puente P",
+    "registry_id": "pixelmon:pokemail_bridgem",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Carta puente S",
+    "registry_id": "pixelmon:pokemail_bridges",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Carta puente V",
+    "registry_id": "pixelmon:pokemail_bridgev",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Carta pompas",
+    "registry_id": "pixelmon:pokemail_bubble",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Carta sueño",
+    "registry_id": "pixelmon:pokemail_dream",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Carta fabulosa",
+    "registry_id": "pixelmon:pokemail_fab",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Carta favoritos",
+    "registry_id": "pixelmon:pokemail_favored",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Carta fuego",
+    "registry_id": "pixelmon:pokemail_flame",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Carta brillo",
+    "registry_id": "pixelmon:pokemail_glitter",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Carta hierba",
+    "registry_id": "pixelmon:pokemail_grass",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Carta inicial",
+    "registry_id": "pixelmon:pokemail_greet",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Carta corazón",
+    "registry_id": "pixelmon:pokemail_heart",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Carta Pregunta",
+    "registry_id": "pixelmon:pokemail_inquiry",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Carta gustos",
+    "registry_id": "pixelmon:pokemail_like",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Carta imán",
+    "registry_id": "pixelmon:pokemail_mech",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Carta mosaico",
+    "registry_id": "pixelmon:pokemail_mosaic",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Carta naranja",
+    "registry_id": "pixelmon:pokemail_orange",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Carta respuesta",
+    "registry_id": "pixelmon:pokemail_reply",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Carta retro",
+    "registry_id": "pixelmon:pokemail_retro",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Carta invitar",
+    "registry_id": "pixelmon:pokemail_rsvp",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Carta nieve",
+    "registry_id": "pixelmon:pokemail_snow",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Carta sideral",
+    "registry_id": "pixelmon:pokemail_space",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Carta acero",
+    "registry_id": "pixelmon:pokemail_steel",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Carta gracias",
+    "registry_id": "pixelmon:pokemail_thanks",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Carta ola",
+    "registry_id": "pixelmon:pokemail_wave",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Carta madera",
+    "registry_id": "pixelmon:pokemail_wood",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Poción",
+    "registry_id": "pixelmon:potion",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "PP Máximos",
+    "registry_id": "pixelmon:pp_max",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Más PP",
+    "registry_id": "pixelmon:pp_up",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Purple day care",
+    "registry_id": "pixelmon:purple_day_care",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de bloques + modelo de objeto + venta NPC"
+  },
+  {
+    "name": "Caramelo furia",
+    "registry_id": "pixelmon:rage_candy_bar",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Red day care",
+    "registry_id": "pixelmon:red_day_care",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de bloques + modelo de objeto + venta NPC"
+  },
+  {
+    "name": "Hierba revivir",
+    "registry_id": "pixelmon:revival_herb",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Revivir",
+    "registry_id": "pixelmon:revive",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Galleta Yantra",
+    "registry_id": "pixelmon:shalour_sable",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Piedra día",
+    "registry_id": "pixelmon:shiny_stone",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Refresco",
+    "registry_id": "pixelmon:soda_pop",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Piedra solar",
+    "registry_id": "pixelmon:sun_stone",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Superpoción",
+    "registry_id": "pixelmon:super_potion",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Piedra trueno",
+    "registry_id": "pixelmon:thunder_stone",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "MT vacía de Paldea",
+    "registry_id": "pixelmon:tm9_blank",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "MT100 · Danza Dragón",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 100
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT101 · Joya de Luz",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 101
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT102 · Lanzamugre",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 102
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT103 · Sustituto",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 103
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT104 · Def. Férrea",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 104
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT105 · Tijera X",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 105
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT106 · Taladradora",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 106
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT107 · Fuego Fatuo",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 107
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT108 · Triturar",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 108
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT109 · Truco",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 109
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT010 · Colm. Hielo",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 10
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT110 · Hidroariete",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 110
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT111 · Gigadrenado",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 111
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT112 · Esfera Aural",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 112
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT113 · Viento Afín",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 113
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT114 · Bola Sombra",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 114
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT115 · Pulso Dragón",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 115
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT116 · Trampa Rocas",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 116
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT117 · Vozarrón",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 117
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT118 · Onda Ígnea",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 118
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT119 · Energibola",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 119
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT011 · Hidropulso",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 11
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT120 · Psíquico",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 120
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT121 · Cuerpopesado",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 121
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT122 · Otra Vez",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 122
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT123 · Surf",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 123
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT124 · Pirueta Helada",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 124
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT125 · Lanzallamas",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 125
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT126 · Rayo",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 126
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT127 · Carantoña",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 127
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT128 · Amnesia",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 128
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT129 · Paz Mental",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 129
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT012 · Patada Baja",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 12
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT130 · Refuerzo",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 130
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT131 · Bola de Polen",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 131
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT132 · Relevo",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 132
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT133 · Tierra Viva",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 133
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT134 · Inversión",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 134
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT135 · Rayo Hielo",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 135
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT136 · Campo eléctrico",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 136
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT137 · Campo de Hierba",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 137
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT138 · Campo Psíquico",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 138
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT139 · Campo de Niebla",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 139
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT013 · Bomba Ácida",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 13
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT140 · Maquinación",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 140
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT141 · Llamarada",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 141
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT142 · Hidrobomba",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 142
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT143 · Ventisca",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 143
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT144 · Voto Fuego",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 144
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT145 · Voto Agua",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 145
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT146 · Voto Planta",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 146
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT147 · Voltio Cruel",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 147
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT148 · Bomba Lodo",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 148
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT149 · Terremoto",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 149
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT014 · Acróbata",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 14
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT150 · Roca Afilada",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 150
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT151 · Golpe Fantasma",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 151
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT152 · Gigaimpacto",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 152
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT153 · Anillo Ígneo",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 153
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT154 · Hidrocañón",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 154
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT155 · Planta Feroz",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 155
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT156 · Enfado",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 156
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT157 · Sofoco",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 157
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT158 · Onda Certera",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 158
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT159 · Lluevehojas",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 159
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT015 · Estoicismo",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 15
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT160 · Vendaval",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 160
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT161 · Espacio Raro",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 161
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT162 · Zumbido",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 162
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT163 · Hiperrayo",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 163
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT164 · Pájaro Osado",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 164
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT165 · Envite Ígneo",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 165
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT166 · Trueno",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 166
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT167 · A Bocajarro",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 167
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT168 · Rayo Solar",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 168
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT169 · Cometa Draco",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 169
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT016 · Psicorrayo",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 16
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT170 · Metaláser",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 170
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT171 · Teraexplosión",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 171
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT172 · Rugido",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 172
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT173 · Carga",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 173
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT174 · Niebla",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 174
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT175 · Tóxico",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 175
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT176 · Bucle Arena",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 176
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT177 · Rencor",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 177
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT178 · Gravedad",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 178
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT179 · Antiaéreo",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 179
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT017 · Rayo Confuso",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 17
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT180 · Giro Bola",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 180
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT181 · Desarme",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 181
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT182 · Picadura",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 182
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT183 · Superdiente",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 183
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT184 · Onda Vacío",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 184
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT185 · Plancha",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 185
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT186 · Fuerza Equina",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 186
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT187 · Carámbano",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 187
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT188 · Escaldar",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 188
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT189 · Golpe Calor",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 189
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT018 · Ladrón",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 18
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT190 · Cuchilla Solar",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 190
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT191 · Alboroto",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 191
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT192 · Puño Certero",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 192
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT193 · Meteorobola",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 193
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT194 · Fitoimpulso",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 194
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT195 · Envidia ardiente",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 195
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT196 · Viraje",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 196
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT197 · Ala bis",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 197
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT198 · Poltergeist",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 198
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT199 · Desahogo",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 199
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT019 · Voz Cautivadora",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 19
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT001 · Derribo",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 1
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT200 · Ráfaga escamas",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 200
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT201 · Bruma explosiva",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 201
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT202 · Divide Dolor",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 202
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT203 · Más Psique",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 203
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT204 · Doble Filo",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 204
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT205 · Esfuerzo",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 205
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT206 · Tormenta Floral",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 206
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT207 · Arrebato",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 207
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT208 · Torbellino",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 208
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT209 · Agua Lodosa",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 209
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT020 · Abrecaminos",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 20
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT210 · Golpe Supercélula",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 210
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT211 · Electrotela",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 211
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT212 · Triple axel",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 212
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT213 · Motivación",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 213
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT214 · Onda Tóxica",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 214
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT215 · Arenas ardientes",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 215
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT216 · Danza Pluma",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 216
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT217 · Premonición",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 217
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT218 · Vasta fuerza",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 218
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT219 · Golpe rastrero",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 219
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT021 · Brinco",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 21
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT220 · Rayo meteórico",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 220
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT221 · Golpe Mordaza",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 221
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT222 · Golpe Quebrador",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 222
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT223 · Eco Metálico",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 223
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT224 · Maldición",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 224
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT225 · Presión Férrea",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 225
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT226 · Ánimo Dragón",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 226
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT227 · Voz Atractiva",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 227
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT228 · Ruido Psíquico",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 228
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT229 · Ventaja",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 229
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT022 · Agua Fría",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 22
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT023 · Rayo Carga",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 23
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT024 · Giro Fuego",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 24
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT025 · Imagen",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 25
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT026 · Cola Veneno",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 26
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT027 · Golpe Aéreo",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 27
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT028 · Terratemblor",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 28
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT029 · Infortunio",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 29
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT002 · Encanto",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 2
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT030 · Alarido",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 30
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT031 · Garra Metal",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 31
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT032 · Rapidez",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 32
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT033 · Hoja Mágica",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 33
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT034 · Viento Hielo",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 34
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT035 · Disp. Lodo",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 35
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT036 · Tumba Rocas",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 36
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT037 · Beso Drenaje",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 37
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT038 · Nitrocarga",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 38
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT039 · Puntapié",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 39
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT003 · Llanto Falso",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 3
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT040 · Aire Afilado",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 40
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT041 · Poderreserva",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 41
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT042 · Tinieblas",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 42
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT043 · Lanzamiento",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 43
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT044 · Cola Dragón",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 44
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT045 · Cargatóxica",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 45
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT046 · Alud",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 46
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT047 · Aguante",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 47
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT048 · Voltiocambio",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 48
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT049 · Día Soleado",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 49
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT004 · Agilidad",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 4
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT050 · Danza Lluvia",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 50
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT051 · Torm. de Arena",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 51
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT052 · Paisaje Nevado",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 52
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT053 · Cuerno Certero",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 53
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT054 · Psicocarga",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 54
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT055 · Excavar",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 55
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT056 · Semilladora",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 56
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT057 · Falso tortazo",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 57
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT058 · Demolición",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 58
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT059 · Cabezazo Zen",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 59
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT005 · Bofetón Lodo",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 5
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT060 · Ida y Vuelta",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 60
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT061 · Garra Umbría",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 61
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT062 · Juego Sucio",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 62
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT063 · Psicocolmillo",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 63
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT064 · Corpulencia",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 64
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT065 · Tajo Aéreo",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 65
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT066 · Golpe cuerpo",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 66
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT067 · Puño Fuego",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 67
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT068 · Puño Trueno",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 68
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT069 · Puño Hielo",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 69
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT006 · Cara Susto",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 6
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT070 · Sonámbulo",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 70
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT071 · Bomba Germen",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 71
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT072 · Bola Voltio",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 72
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT073 · Puño Drenaje",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 73
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT074 · Reflejo",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 74
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT075 · Pantalla de Luz",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 75
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT076 · Pedrada",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 76
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT077 · Cascada",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 77
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT078 · Garra Dragón",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 78
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT079 · Brillo Mágico",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 79
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT007 · Protección",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 7
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT080 · Metrónomo",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 80
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT081 · Hierba Lazo",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 81
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT082 · Onda Trueno",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 82
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT083 · Puya Nociva",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 83
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT084 · Pataleta",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 84
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT085 · Descanso",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 85
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT086 · Avalancha",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 86
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT087 · Mofa",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 87
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT088 · Danza Espada",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 88
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT089 · Plancha Corporal",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 89
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT008 · Colm. ígneo",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 8
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT090 · Púas",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 90
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT091 · Púas Tóxicas",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 91
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT092 · Sellar",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 92
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT093 · Foco Respl.",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 93
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT094 · Pulso Umbrío",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 94
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT095 · Chupavidas",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 95
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT096 · Onda Anómala",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 96
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT097 · Vuelo",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 97
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT098 · Intercambio",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 98
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT099 · Cabezahierro",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 99
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "MT009 · Colm. Rayo",
+    "registry_id": "pixelmon:tm_gen9",
+    "components": {
+      "minecraft:custom_data": {
+        "Gen9Offset": 1,
+        "tm": 9
+      }
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + pareja exacta de componentes en NPC + nombre ES coincide con enum Gen9TechnicalMachines"
+  },
+  {
+    "name": "Piedra agua",
+    "registry_id": "pixelmon:water_stone",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "White day care",
+    "registry_id": "pixelmon:white_day_care",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de bloques + modelo de objeto + venta NPC"
+  },
+  {
+    "name": "Precisión X",
+    "registry_id": "pixelmon:x_accuracy",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Ataque X",
+    "registry_id": "pixelmon:x_attack",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Defensa X",
+    "registry_id": "pixelmon:x_defense",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Ataque especial X",
+    "registry_id": "pixelmon:x_special_attack",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Defensa especial X",
+    "registry_id": "pixelmon:x_special_defense",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Velocidad X",
+    "registry_id": "pixelmon:x_speed",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Yellow day care",
+    "registry_id": "pixelmon:yellow_day_care",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de bloques + modelo de objeto + venta NPC"
+  },
+  {
+    "name": "Honor Ball",
+    "registry_id": "pixelmon:poke_ball",
+    "components": {
+      "pixelmon:poke_ball": "premier_ball"
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + definición de Poké Ball + nombre ES coincide con tipo del componente"
+  },
+  {
+    "name": "Safari Ball",
+    "registry_id": "pixelmon:poke_ball",
+    "components": {
+      "pixelmon:poke_ball": "safari_ball"
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + definición de Poké Ball + nombre ES coincide con tipo del componente"
+  },
+  {
+    "name": "Ente Ball",
+    "registry_id": "pixelmon:poke_ball",
+    "components": {
+      "pixelmon:poke_ball": "beast_ball"
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + definición de Poké Ball + nombre ES coincide con tipo del componente"
+  },
+  {
+    "name": "Ensueño Ball",
+    "registry_id": "pixelmon:poke_ball",
+    "components": {
+      "pixelmon:poke_ball": "dream_ball"
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + definición de Poké Ball + nombre ES coincide con tipo del componente"
+  },
+  {
+    "name": "Master Ball",
+    "registry_id": "pixelmon:poke_ball",
+    "components": {
+      "pixelmon:poke_ball": "master_ball"
+    },
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + definición de Poké Ball + nombre ES coincide con tipo del componente"
+  },
+  {
+    "name": "Éter",
+    "registry_id": "pixelmon:ether",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Elixir",
+    "registry_id": "pixelmon:elixir",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Revivir máximo",
+    "registry_id": "pixelmon:max_revive",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Éter máximo",
+    "registry_id": "pixelmon:max_ether",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Elixir máximo",
+    "registry_id": "pixelmon:max_elixir",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Proteína",
+    "registry_id": "pixelmon:protein",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Hierro",
+    "registry_id": "pixelmon:iron",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Zinc",
+    "registry_id": "pixelmon:zinc",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Carburante",
+    "registry_id": "pixelmon:carbos",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Calcio",
+    "registry_id": "pixelmon:calcium",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Más PS",
+    "registry_id": "pixelmon:hp_up",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Menta firme",
+    "registry_id": "pixelmon:mint_adamant",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Menta modesta",
+    "registry_id": "pixelmon:mint_modest",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Menta alegre",
+    "registry_id": "pixelmon:mint_jolly",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Menta miedosa",
+    "registry_id": "pixelmon:mint_timid",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Tronco de roble",
+    "registry_id": "minecraft:oak_log",
+    "components": {},
+    "shop": "minecraft",
+    "evidence": "Modelo de objeto Minecraft 1.21.1"
+  },
+  {
+    "name": "Roca",
+    "registry_id": "minecraft:cobblestone",
+    "components": {},
+    "shop": "minecraft",
+    "evidence": "Modelo de objeto Minecraft 1.21.1"
+  },
+  {
+    "name": "Cristal",
+    "registry_id": "minecraft:glass",
+    "components": {},
+    "shop": "minecraft",
+    "evidence": "Modelo de objeto Minecraft 1.21.1"
+  },
+  {
+    "name": "Pan",
+    "registry_id": "minecraft:bread",
+    "components": {},
+    "shop": "minecraft",
+    "evidence": "Modelo de objeto Minecraft 1.21.1"
+  },
+  {
+    "name": "Zanahoria",
+    "registry_id": "minecraft:carrot",
+    "components": {},
+    "shop": "minecraft",
+    "evidence": "Modelo de objeto Minecraft 1.21.1"
+  },
+  {
+    "name": "Carbón",
+    "registry_id": "minecraft:coal",
+    "components": {},
+    "shop": "minecraft",
+    "evidence": "Modelo de objeto Minecraft 1.21.1"
+  },
+  {
+    "name": "Lingote de hierro",
+    "registry_id": "minecraft:iron_ingot",
+    "components": {},
+    "shop": "minecraft",
+    "evidence": "Modelo de objeto Minecraft 1.21.1"
+  },
+  {
+    "name": "Lingote de cobre",
+    "registry_id": "minecraft:copper_ingot",
+    "components": {},
+    "shop": "minecraft",
+    "evidence": "Modelo de objeto Minecraft 1.21.1"
+  },
+  {
+    "name": "Redstone",
+    "registry_id": "minecraft:redstone",
+    "components": {},
+    "shop": "minecraft",
+    "evidence": "Modelo de objeto Minecraft 1.21.1"
+  },
+  {
+    "name": "Pistón",
+    "registry_id": "minecraft:piston",
+    "components": {},
+    "shop": "minecraft",
+    "evidence": "Modelo de objeto Minecraft 1.21.1"
+  },
+  {
+    "name": "Raíl",
+    "registry_id": "minecraft:rail",
+    "components": {},
+    "shop": "minecraft",
+    "evidence": "Modelo de objeto Minecraft 1.21.1"
+  },
+  {
+    "name": "Baya Aranja",
+    "registry_id": "pixelmon:oran_berry",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Baya Atania",
+    "registry_id": "pixelmon:chesto_berry",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Baya Caquic",
+    "registry_id": "pixelmon:persim_berry",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Baya Meloc",
+    "registry_id": "pixelmon:pecha_berry",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Baya Perasi",
+    "registry_id": "pixelmon:aspear_berry",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Baya Safre",
+    "registry_id": "pixelmon:rawst_berry",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Baya Zanama",
+    "registry_id": "pixelmon:leppa_berry",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Baya Zidra",
+    "registry_id": "pixelmon:sitrus_berry",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Baya Ziuela",
+    "registry_id": "pixelmon:lum_berry",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Baya Zreza",
+    "registry_id": "pixelmon:cheri_berry",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Baya Ango",
+    "registry_id": "pixelmon:mago_berry",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Baya Guaya",
+    "registry_id": "pixelmon:aguav_berry",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Baya Higog",
+    "registry_id": "pixelmon:figy_berry",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Baya Pabaya",
+    "registry_id": "pixelmon:iapapa_berry",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Baya Wiki",
+    "registry_id": "pixelmon:wiki_berry",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Baya Algama",
+    "registry_id": "pixelmon:kelpsy_berry",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Baya Grana",
+    "registry_id": "pixelmon:pomeg_berry",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Baya Ispero",
+    "registry_id": "pixelmon:qualot_berry",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Baya Meluce",
+    "registry_id": "pixelmon:hondew_berry",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Baya Tamate",
+    "registry_id": "pixelmon:tamato_berry",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Baya Uvav",
+    "registry_id": "pixelmon:grepa_berry",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Banda recia",
+    "registry_id": "pixelmon:power_band",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Brazal firme",
+    "registry_id": "pixelmon:macho_brace",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Brazal recio",
+    "registry_id": "pixelmon:power_bracer",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Cinto recio",
+    "registry_id": "pixelmon:power_belt",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Franja recia",
+    "registry_id": "pixelmon:power_anklet",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Lente recia",
+    "registry_id": "pixelmon:power_lens",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Pesa recia",
+    "registry_id": "pixelmon:power_weight",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Mochi aguante",
+    "registry_id": "pixelmon:resist_mochi",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Mochi intelecto",
+    "registry_id": "pixelmon:genius_mochi",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Mochi mente",
+    "registry_id": "pixelmon:clever_mochi",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Mochi músculo",
+    "registry_id": "pixelmon:muscle_mochi",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Mochi reinicio",
+    "registry_id": "pixelmon:fresh_start_mochi",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Mochi vigor",
+    "registry_id": "pixelmon:health_mochi",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Mochi ímpetu",
+    "registry_id": "pixelmon:swift_mochi",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Caramelo Exp. S",
+    "registry_id": "pixelmon:s_exp_candy",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Caramelo Exp. XS",
+    "registry_id": "pixelmon:xs_exp_candy",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Caramelo Exp. M",
+    "registry_id": "pixelmon:m_exp_candy",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Caramelo Exp. L",
+    "registry_id": "pixelmon:l_exp_candy",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Caramelo Exp. XL",
+    "registry_id": "pixelmon:xl_exp_candy",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Caramelo raro",
+    "registry_id": "pixelmon:rare_candy",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Compartir experiencia",
+    "registry_id": "pixelmon:exp_all",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Repartir experiencia",
+    "registry_id": "pixelmon:exp_share",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Amuleto puro",
+    "registry_id": "pixelmon:clear_amulet",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Banda atadura",
+    "registry_id": "pixelmon:binding_band",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Banda focus",
+    "registry_id": "pixelmon:focus_sash",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Bola de nieve",
+    "registry_id": "pixelmon:snowball",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Bola férrea",
+    "registry_id": "pixelmon:iron_ball",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Botas gruesas",
+    "registry_id": "pixelmon:heavy_duty_boots",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Botón escape",
+    "registry_id": "pixelmon:eject_button",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Capa Furtiva",
+    "registry_id": "pixelmon:covert_cloak",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Casco dentado",
+    "registry_id": "pixelmon:rocky_helmet",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Chaleco asalto",
+    "registry_id": "pixelmon:assault_vest",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Cinta elección",
+    "registry_id": "pixelmon:choice_band",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Cinta focus",
+    "registry_id": "pixelmon:focus_band",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Cola plúmbea",
+    "registry_id": "pixelmon:lagging_tail",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Cubresuelos",
+    "registry_id": "pixelmon:terrain_extender",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Dado Trucado",
+    "registry_id": "pixelmon:loaded_dice",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Escudo Habilidad",
+    "registry_id": "pixelmon:ability_shield",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Espray bucal",
+    "registry_id": "pixelmon:throat_spray",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Gafa protectora",
+    "registry_id": "pixelmon:safety_goggles",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Gafas elección",
+    "registry_id": "pixelmon:choice_specs",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Garra garfio",
+    "registry_id": "pixelmon:grip_claw",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Globo helio",
+    "registry_id": "pixelmon:air_balloon",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Guante de boxeo",
+    "registry_id": "pixelmon:punching_glove",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Hierba copia",
+    "registry_id": "pixelmon:mirror_herb",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Hierba única",
+    "registry_id": "pixelmon:power_herb",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Llamasfera",
+    "registry_id": "pixelmon:flame_orb",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Metrónomo",
+    "registry_id": "pixelmon:metronome",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Mineral evolutivo",
+    "registry_id": "pixelmon:eviolite",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Mochila escape",
+    "registry_id": "pixelmon:eject_pack",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Musgo brillante",
+    "registry_id": "pixelmon:luminous_moss",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Nerviosfera",
+    "registry_id": "pixelmon:adrenaline_orb",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Paracontacto",
+    "registry_id": "pixelmon:protective_pads",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Pañuelo elección",
+    "registry_id": "pixelmon:choice_scarf",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Pila",
+    "registry_id": "pixelmon:cell_battery",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Polvo brillo",
+    "registry_id": "pixelmon:bright_powder",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Raíz grande",
+    "registry_id": "pixelmon:big_root",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Refleluz",
+    "registry_id": "pixelmon:light_clay",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Roca calor",
+    "registry_id": "pixelmon:heat_rock",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Roca helada",
+    "registry_id": "pixelmon:icy_rock",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Roca lluvia",
+    "registry_id": "pixelmon:damp_rock",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Roca suave",
+    "registry_id": "pixelmon:smooth_rock",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Seguro debilidad",
+    "registry_id": "pixelmon:weakness_policy",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Seguro fallo",
+    "registry_id": "pixelmon:blunder_policy",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Semilla bruma",
+    "registry_id": "pixelmon:misty_seed",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Semilla electro",
+    "registry_id": "pixelmon:electric_seed",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Semilla hierba",
+    "registry_id": "pixelmon:grassy_seed",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Semilla psique",
+    "registry_id": "pixelmon:psychic_seed",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Servicio raro",
+    "registry_id": "pixelmon:room_service",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Tarjeta roja",
+    "registry_id": "pixelmon:red_card",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Telescopio",
+    "registry_id": "pixelmon:zoom_lens",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Toxiestrella",
+    "registry_id": "pixelmon:sticky_barb",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Toxisfera",
+    "registry_id": "pixelmon:toxic_orb",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Tubérculo",
+    "registry_id": "pixelmon:absorb_bulb",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Vidasfera",
+    "registry_id": "pixelmon:life_orb",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Energía potenciadora",
+    "registry_id": "pixelmon:booster_energy",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Lazo destino",
+    "registry_id": "pixelmon:destiny_knot",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Piedra eterna",
+    "registry_id": "pixelmon:ever_stone",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Agua mística",
+    "registry_id": "pixelmon:mystic_water",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Antiderretir",
+    "registry_id": "pixelmon:never_melt_ice",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Arena fina",
+    "registry_id": "pixelmon:soft_sand",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Carbón",
+    "registry_id": "pixelmon:charcoal",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Cinturón negro",
+    "registry_id": "pixelmon:black_belt",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Colmillo dragón",
+    "registry_id": "pixelmon:dragon_fang",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Cuchara torcida",
+    "registry_id": "pixelmon:twisted_spoon",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Flecha venenosa",
+    "registry_id": "pixelmon:poison_barb",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Gafas de sol",
+    "registry_id": "pixelmon:black_glasses",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Hechizo",
+    "registry_id": "pixelmon:spell_tag",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Imán",
+    "registry_id": "pixelmon:magnet",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Pañuelo de seda",
+    "registry_id": "pixelmon:silk_scarf",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Pico afilado",
+    "registry_id": "pixelmon:sharp_beak",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Piedra dura",
+    "registry_id": "pixelmon:hard_stone",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Pluma de hada",
+    "registry_id": "pixelmon:fairy_feather",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Polvo plata",
+    "registry_id": "pixelmon:silver_powder",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Revestimiento metálico",
+    "registry_id": "pixelmon:metal_coat",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Semilla milagro",
+    "registry_id": "pixelmon:miracle_seed",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Cascabel concha",
+    "registry_id": "pixelmon:shell_bell",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Cinta experto",
+    "registry_id": "pixelmon:expert_belt",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Cinta fuerte",
+    "registry_id": "pixelmon:muscle_band",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Gafas especiales",
+    "registry_id": "pixelmon:wise_glasses",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Garra rápida",
+    "registry_id": "pixelmon:quick_claw",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Hierba blanca",
+    "registry_id": "pixelmon:white_herb",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Hierba mental",
+    "registry_id": "pixelmon:mental_herb",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Lodo negro",
+    "registry_id": "pixelmon:black_sludge",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Lupa",
+    "registry_id": "pixelmon:wide_lens",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Periscopio",
+    "registry_id": "pixelmon:scope_lens",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Restos",
+    "registry_id": "pixelmon:leftovers",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Cápsula habilidad",
+    "registry_id": "pixelmon:ability_capsule",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Parche habilidad",
+    "registry_id": "pixelmon:ability_patch",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Chapa dorada",
+    "registry_id": "pixelmon:gold_bottle_cap",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Chapa plateada",
+    "registry_id": "pixelmon:silver_bottle_cap",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Menta activa",
+    "registry_id": "pixelmon:mint_hasty",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Menta afable",
+    "registry_id": "pixelmon:mint_mild",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Menta agitada",
+    "registry_id": "pixelmon:mint_impish",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Menta alocada",
+    "registry_id": "pixelmon:mint_rash",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Menta amable",
+    "registry_id": "pixelmon:mint_gentle",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Menta audaz",
+    "registry_id": "pixelmon:mint_brave",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Menta cauta",
+    "registry_id": "pixelmon:mint_careful",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Menta dócil",
+    "registry_id": "pixelmon:mint_docile",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Menta floja",
+    "registry_id": "pixelmon:mint_lax",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Menta fuerte",
+    "registry_id": "pixelmon:mint_hardy",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Menta grosera",
+    "registry_id": "pixelmon:mint_sassy",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Menta huraña",
+    "registry_id": "pixelmon:mint_lonely",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Menta ingenua",
+    "registry_id": "pixelmon:mint_naive",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Menta mansa",
+    "registry_id": "pixelmon:mint_quiet",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Menta osada",
+    "registry_id": "pixelmon:mint_bold",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Menta plácida",
+    "registry_id": "pixelmon:mint_relaxed",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Menta pícara",
+    "registry_id": "pixelmon:mint_naughty",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Menta rara",
+    "registry_id": "pixelmon:mint_quirky",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Menta serena",
+    "registry_id": "pixelmon:mint_calm",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Menta seria",
+    "registry_id": "pixelmon:mint_serious",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  },
+  {
+    "name": "Menta tímida",
+    "registry_id": "pixelmon:mint_bashful",
+    "components": {},
+    "shop": "pixelmon",
+    "evidence": "Registro de objetos + modelo"
+  }
+]

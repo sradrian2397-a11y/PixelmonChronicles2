@@ -1,0 +1,20 @@
+.support-admin {max-width:1700px;margin:0 auto;text-align:left;padding:clamp(8px,2vw,24px);}
+.support-admin .pack-editor-tabs {display:flex;flex-wrap:wrap;gap:8px;}
+.support-admin .pack-active {background:#6e39ad;border-color:#c3a0ea;}
+.support-admin fieldset {border:0;min-width:0;padding:0;display:grid;gap:20px;}
+.support-admin .pack-field-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px;}
+.support-admin label {display:grid;gap:5px;color:#e5caec;font-size:.87rem;min-width:0;}
+.support-admin :is(.pack-item-editor,.pack-benefits) {border-top:1px solid #634a6d;padding-top:16px;display:grid;gap:10px;}
+.support-admin .pack-section-heading {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;}
+.support-admin .pack-section-heading h3 {margin:0;font-size:1.04rem;}
+.support-admin .pack-item-row {display:grid;grid-template-columns:48px minmax(100px,1fr) 100px minmax(120px,1.25fr) auto;gap:10px;align-items:end;background:#241d2c;border:1px solid #5b4767;border-radius:8px;padding:12px;}
+.support-admin .pack-item-row>img,.support-admin .pack-search-results img {width:44px;height:44px;object-fit:contain;image-rendering:pixelated;}
+.support-admin .pack-benefit-row {display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:10px;}
+.support-admin .pack-row-actions,.support-admin .pack-save-bar>div {display:flex;gap:6px;flex-wrap:wrap;}
+.support-admin .pack-delete {color:#ffd4e5;border-color:#9c4c6b;}
+.support-admin .pack-search-results {display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));max-height:250px;overflow:auto;gap:6px;padding:4px;}
+.support-admin .pack-search-results button {justify-content:flex-start;text-align:left;overflow-wrap:anywhere;}
+.support-admin .pack-search-results button span {flex:1;min-width:0;}
+.support-admin .pack-save-bar {display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;}
+.support-admin .pack-preview {min-width:0;padding:12px;border:1px solid #655073;border-radius:10px;}
+@media(max-width:850px){.support-admin .pack-item-row{grid-template-columns:44px minmax(0,1fr) minmax(75px,100px);}.support-admin .pack-item-row>label:nth-of-type(3){grid-column:1/-1;}.support-admin .pack-item-row .pack-row-actions{grid-column:1/-1;}.support-admin .pack-benefit-row{grid-template-columns:minmax(0,1fr);}}

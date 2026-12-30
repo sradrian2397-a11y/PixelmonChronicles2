@@ -1,0 +1,166 @@
+﻿Identificador;Nombre;Categoría;Subcategoría;Semana;Precio PD;Precio NPC PD;Tipo de precio;Pack 5;Pack 10
+pixelmon:oran_berry;Baya Aranja;Bayas básicas;Curación;1;120;;Propuesto;10%;15%
+pixelmon:chesto_berry;Baya Atania;Bayas básicas;Curación;1;150;;Propuesto;10%;15%
+pixelmon:persim_berry;Baya Caquic;Bayas básicas;Curación;1;180;;Propuesto;10%;15%
+pixelmon:pecha_berry;Baya Meloc;Bayas básicas;Curación;1;100;;Propuesto;10%;15%
+pixelmon:aspear_berry;Baya Perasi;Bayas básicas;Curación;1;150;;Propuesto;10%;15%
+pixelmon:rawst_berry;Baya Safre;Bayas básicas;Curación;1;150;;Propuesto;10%;15%
+pixelmon:leppa_berry;Baya Zanama;Bayas básicas;Curación;1;450;;Propuesto;10%;15%
+pixelmon:sitrus_berry;Baya Zidra;Bayas básicas;Curación;1;300;;Propuesto;10%;15%
+pixelmon:lum_berry;Baya Ziuela;Bayas básicas;Curación;1;500;;Propuesto;10%;15%
+pixelmon:cheri_berry;Baya Zreza;Bayas básicas;Curación;1;150;;Propuesto;10%;15%
+pixelmon:mago_berry;Baya Ango;Bayas básicas;Recuperación de PS;2;350;;Propuesto;10%;15%
+pixelmon:aguav_berry;Baya Guaya;Bayas básicas;Recuperación de PS;2;350;;Propuesto;10%;15%
+pixelmon:figy_berry;Baya Higog;Bayas básicas;Recuperación de PS;2;350;;Propuesto;10%;15%
+pixelmon:iapapa_berry;Baya Pabaya;Bayas básicas;Recuperación de PS;2;350;;Propuesto;10%;15%
+pixelmon:wiki_berry;Baya Wiki;Bayas básicas;Recuperación de PS;2;350;;Propuesto;10%;15%
+pixelmon:kelpsy_berry;Baya Algama;EV;Bayas reductoras;6;1200;;Propuesto;;
+pixelmon:pomeg_berry;Baya Grana;EV;Bayas reductoras;6;1200;;Propuesto;;
+pixelmon:qualot_berry;Baya Ispero;EV;Bayas reductoras;6;1200;;Propuesto;;
+pixelmon:hondew_berry;Baya Meluce;EV;Bayas reductoras;6;1200;;Propuesto;;
+pixelmon:tamato_berry;Baya Tamate;EV;Bayas reductoras;6;1200;;Propuesto;;
+pixelmon:grepa_berry;Baya Uvav;EV;Bayas reductoras;6;1200;;Propuesto;;
+pixelmon:power_band;Banda recia;EV;Equipables de EV;2;7000;;Propuesto;;
+pixelmon:macho_brace;Brazal firme;EV;Equipables de EV;2;4500;;Propuesto;;
+pixelmon:power_bracer;Brazal recio;EV;Equipables de EV;2;7000;;Propuesto;;
+pixelmon:power_belt;Cinto recio;EV;Equipables de EV;2;7000;;Propuesto;;
+pixelmon:power_anklet;Franja recia;EV;Equipables de EV;2;7000;;Propuesto;;
+pixelmon:power_lens;Lente recia;EV;Equipables de EV;2;7000;;Propuesto;;
+pixelmon:power_weight;Pesa recia;EV;Equipables de EV;2;7000;;Propuesto;;
+pixelmon:resist_mochi;Mochi aguante;EV;Mochis;6;8500;;Propuesto;;
+pixelmon:genius_mochi;Mochi intelecto;EV;Mochis;6;8500;;Propuesto;;
+pixelmon:clever_mochi;Mochi mente;EV;Mochis;6;8500;;Propuesto;;
+pixelmon:muscle_mochi;Mochi músculo;EV;Mochis;6;8500;;Propuesto;;
+pixelmon:fresh_start_mochi;Mochi reinicio;EV;Mochis;6;18000;;Propuesto;;
+pixelmon:health_mochi;Mochi vigor;EV;Mochis;6;8500;;Propuesto;;
+pixelmon:swift_mochi;Mochi ímpetu;EV;Mochis;6;8500;;Propuesto;;
+pixelmon:calcium;Calcio;EV;Vitaminas;6;9800;;Propuesto;;
+pixelmon:carbos;Carburante;EV;Vitaminas;6;9800;;Propuesto;;
+pixelmon:iron;Hierro;EV;Vitaminas;6;9800;;Propuesto;;
+pixelmon:hp_up;Más PS;EV;Vitaminas;6;9800;;Propuesto;;
+pixelmon:protein;Proteína;EV;Vitaminas;6;9800;;Propuesto;;
+pixelmon:zinc;Zinc;EV;Vitaminas;6;9800;;Propuesto;;
+pixelmon:s_exp_candy;Caramelo Exp. S;Entrenamiento;Caramelos de experiencia;2;800;;Propuesto;10%;15%
+pixelmon:xs_exp_candy;Caramelo Exp. XS;Entrenamiento;Caramelos de experiencia;2;150;;Propuesto;10%;15%
+pixelmon:m_exp_candy;Caramelo Exp. M;Entrenamiento;Caramelos de experiencia;3;2600;;Propuesto;;
+pixelmon:l_exp_candy;Caramelo Exp. L;Entrenamiento;Caramelos de experiencia;4;7500;;Propuesto;;
+pixelmon:xl_exp_candy;Caramelo Exp. XL;Entrenamiento;Caramelos de experiencia;6;18000;;Propuesto;;
+pixelmon:rare_candy;Caramelo raro;Entrenamiento;Caramelos de nivel;2;4500;;Propuesto;;
+pixelmon:exp_all;Compartir experiencia;Entrenamiento;Experiencia de equipo;1;12000;;Propuesto;;
+pixelmon:exp_share;Repartir experiencia;Entrenamiento;Experiencia de equipo;1;6500;;Propuesto;;
+pixelmon:pp_up;Más PP;Entrenamiento;Puntos de poder;6;9800;9800;NPC;;
+pixelmon:pp_max;PP Máximos;Entrenamiento;Puntos de poder;6;19800;19800;NPC;;
+pixelmon:clear_amulet;Amuleto puro;Equipables;Competitivo;2;8000;;Propuesto;;
+pixelmon:binding_band;Banda atadura;Equipables;Competitivo;2;3000;;Propuesto;;
+pixelmon:focus_sash;Banda focus;Equipables;Competitivo;2;4500;;Propuesto;;
+pixelmon:snowball;Bola de nieve;Equipables;Competitivo;2;2000;;Propuesto;;
+pixelmon:iron_ball;Bola férrea;Equipables;Competitivo;2;3000;;Propuesto;;
+pixelmon:heavy_duty_boots;Botas gruesas;Equipables;Competitivo;2;8000;;Propuesto;;
+pixelmon:eject_button;Botón escape;Equipables;Competitivo;2;3500;;Propuesto;;
+pixelmon:covert_cloak;Capa Furtiva;Equipables;Competitivo;2;8000;;Propuesto;;
+pixelmon:rocky_helmet;Casco dentado;Equipables;Competitivo;2;6500;;Propuesto;;
+pixelmon:assault_vest;Chaleco asalto;Equipables;Competitivo;2;8000;;Propuesto;;
+pixelmon:choice_band;Cinta elección;Equipables;Competitivo;2;9000;;Propuesto;;
+pixelmon:focus_band;Cinta focus;Equipables;Competitivo;2;3200;;Propuesto;;
+pixelmon:lagging_tail;Cola plúmbea;Equipables;Competitivo;2;3000;;Propuesto;;
+pixelmon:terrain_extender;Cubresuelos;Equipables;Competitivo;2;4500;;Propuesto;;
+pixelmon:loaded_dice;Dado Trucado;Equipables;Competitivo;2;6500;;Propuesto;;
+pixelmon:ability_shield;Escudo Habilidad;Equipables;Competitivo;2;6500;;Propuesto;;
+pixelmon:throat_spray;Espray bucal;Equipables;Competitivo;2;4000;;Propuesto;;
+pixelmon:safety_goggles;Gafa protectora;Equipables;Competitivo;2;5000;;Propuesto;;
+pixelmon:choice_specs;Gafas elección;Equipables;Competitivo;2;9000;;Propuesto;;
+pixelmon:grip_claw;Garra garfio;Equipables;Competitivo;2;3000;;Propuesto;;
+pixelmon:air_balloon;Globo helio;Equipables;Competitivo;2;4000;;Propuesto;;
+pixelmon:punching_glove;Guante de boxeo;Equipables;Competitivo;2;5000;;Propuesto;;
+pixelmon:mirror_herb;Hierba copia;Equipables;Competitivo;2;6500;;Propuesto;;
+pixelmon:power_herb;Hierba única;Equipables;Competitivo;2;3500;;Propuesto;;
+pixelmon:flame_orb;Llamasfera;Equipables;Competitivo;2;5500;;Propuesto;;
+pixelmon:metronome;Metrónomo;Equipables;Competitivo;2;4500;;Propuesto;;
+pixelmon:eviolite;Mineral evolutivo;Equipables;Competitivo;2;8000;;Propuesto;;
+pixelmon:eject_pack;Mochila escape;Equipables;Competitivo;2;3500;;Propuesto;;
+pixelmon:luminous_moss;Musgo brillante;Equipables;Competitivo;2;2000;;Propuesto;;
+pixelmon:adrenaline_orb;Nerviosfera;Equipables;Competitivo;2;2500;;Propuesto;;
+pixelmon:protective_pads;Paracontacto;Equipables;Competitivo;2;5000;;Propuesto;;
+pixelmon:choice_scarf;Pañuelo elección;Equipables;Competitivo;2;9000;;Propuesto;;
+pixelmon:cell_battery;Pila;Equipables;Competitivo;2;2000;;Propuesto;;
+pixelmon:bright_powder;Polvo brillo;Equipables;Competitivo;2;3500;;Propuesto;;
+pixelmon:big_root;Raíz grande;Equipables;Competitivo;2;3200;;Propuesto;;
+pixelmon:light_clay;Refleluz;Equipables;Competitivo;2;5500;;Propuesto;;
+pixelmon:heat_rock;Roca calor;Equipables;Competitivo;2;3800;;Propuesto;;
+pixelmon:icy_rock;Roca helada;Equipables;Competitivo;2;3800;;Propuesto;;
+pixelmon:damp_rock;Roca lluvia;Equipables;Competitivo;2;3800;;Propuesto;;
+pixelmon:smooth_rock;Roca suave;Equipables;Competitivo;2;3800;;Propuesto;;
+pixelmon:weakness_policy;Seguro debilidad;Equipables;Competitivo;2;5500;;Propuesto;;
+pixelmon:blunder_policy;Seguro fallo;Equipables;Competitivo;2;3500;;Propuesto;;
+pixelmon:misty_seed;Semilla bruma;Equipables;Competitivo;2;2000;;Propuesto;;
+pixelmon:electric_seed;Semilla electro;Equipables;Competitivo;2;2000;;Propuesto;;
+pixelmon:grassy_seed;Semilla hierba;Equipables;Competitivo;2;2000;;Propuesto;;
+pixelmon:psychic_seed;Semilla psique;Equipables;Competitivo;2;2000;;Propuesto;;
+pixelmon:room_service;Servicio raro;Equipables;Competitivo;2;3500;;Propuesto;;
+pixelmon:red_card;Tarjeta roja;Equipables;Competitivo;2;3500;;Propuesto;;
+pixelmon:zoom_lens;Telescopio;Equipables;Competitivo;2;3200;;Propuesto;;
+pixelmon:sticky_barb;Toxiestrella;Equipables;Competitivo;2;2500;;Propuesto;;
+pixelmon:toxic_orb;Toxisfera;Equipables;Competitivo;2;5500;;Propuesto;;
+pixelmon:absorb_bulb;Tubérculo;Equipables;Competitivo;2;2000;;Propuesto;;
+pixelmon:life_orb;Vidasfera;Equipables;Competitivo;2;8500;;Propuesto;;
+pixelmon:booster_energy;Energía potenciadora;Equipables;Competitivo;4;8500;;Propuesto;;
+pixelmon:destiny_knot;Lazo destino;Equipables;Crianza;1;6500;;Propuesto;;
+pixelmon:ever_stone;Piedra eterna;Equipables;Crianza;1;3000;;Propuesto;;
+pixelmon:mystic_water;Agua mística;Equipables;Potenciadores de tipo;1;2600;;Propuesto;;
+pixelmon:never_melt_ice;Antiderretir;Equipables;Potenciadores de tipo;1;2600;;Propuesto;;
+pixelmon:soft_sand;Arena fina;Equipables;Potenciadores de tipo;1;2600;;Propuesto;;
+pixelmon:charcoal;Carbón;Equipables;Potenciadores de tipo;1;2600;;Propuesto;;
+pixelmon:black_belt;Cinturón negro;Equipables;Potenciadores de tipo;1;2600;;Propuesto;;
+pixelmon:dragon_fang;Colmillo dragón;Equipables;Potenciadores de tipo;1;2600;;Propuesto;;
+pixelmon:twisted_spoon;Cuchara torcida;Equipables;Potenciadores de tipo;1;2600;;Propuesto;;
+pixelmon:poison_barb;Flecha venenosa;Equipables;Potenciadores de tipo;1;2600;;Propuesto;;
+pixelmon:black_glasses;Gafas de sol;Equipables;Potenciadores de tipo;1;2600;;Propuesto;;
+pixelmon:spell_tag;Hechizo;Equipables;Potenciadores de tipo;1;2600;;Propuesto;;
+pixelmon:magnet;Imán;Equipables;Potenciadores de tipo;1;2600;;Propuesto;;
+pixelmon:silk_scarf;Pañuelo de seda;Equipables;Potenciadores de tipo;1;2600;;Propuesto;;
+pixelmon:sharp_beak;Pico afilado;Equipables;Potenciadores de tipo;1;2600;;Propuesto;;
+pixelmon:hard_stone;Piedra dura;Equipables;Potenciadores de tipo;1;2600;;Propuesto;;
+pixelmon:fairy_feather;Pluma de hada;Equipables;Potenciadores de tipo;1;2600;;Propuesto;;
+pixelmon:silver_powder;Polvo plata;Equipables;Potenciadores de tipo;1;2600;;Propuesto;;
+pixelmon:metal_coat;Revestimiento metálico;Equipables;Potenciadores de tipo;1;2600;;Propuesto;;
+pixelmon:miracle_seed;Semilla milagro;Equipables;Potenciadores de tipo;1;2600;;Propuesto;;
+pixelmon:shell_bell;Cascabel concha;Equipables;Recuperación y utilidad;1;3800;;Propuesto;;
+pixelmon:expert_belt;Cinta experto;Equipables;Recuperación y utilidad;1;4200;;Propuesto;;
+pixelmon:muscle_band;Cinta fuerte;Equipables;Recuperación y utilidad;1;3200;;Propuesto;;
+pixelmon:wise_glasses;Gafas especiales;Equipables;Recuperación y utilidad;1;3200;;Propuesto;;
+pixelmon:quick_claw;Garra rápida;Equipables;Recuperación y utilidad;1;2500;;Propuesto;;
+pixelmon:white_herb;Hierba blanca;Equipables;Recuperación y utilidad;1;1200;;Propuesto;;
+pixelmon:mental_herb;Hierba mental;Equipables;Recuperación y utilidad;1;1200;;Propuesto;;
+pixelmon:black_sludge;Lodo negro;Equipables;Recuperación y utilidad;1;3800;;Propuesto;;
+pixelmon:wide_lens;Lupa;Equipables;Recuperación y utilidad;1;3200;;Propuesto;;
+pixelmon:scope_lens;Periscopio;Equipables;Recuperación y utilidad;1;3200;;Propuesto;;
+pixelmon:leftovers;Restos;Equipables;Recuperación y utilidad;1;4500;;Propuesto;;
+pixelmon:ability_capsule;Cápsula habilidad;Habilidades;Cambio de habilidad;5;18000;;Propuesto;;
+pixelmon:ability_patch;Parche habilidad;Habilidades;Habilidad oculta;6;45000;;Propuesto;;
+pixelmon:gold_bottle_cap;Chapa dorada;IV;Entrenamiento extremo;6;95000;;Propuesto;;
+pixelmon:silver_bottle_cap;Chapa plateada;IV;Entrenamiento extremo;6;22000;;Propuesto;;
+pixelmon:mint_hasty;Menta activa;Naturalezas;Mentas;6;20000;;Propuesto;;
+pixelmon:mint_mild;Menta afable;Naturalezas;Mentas;6;20000;;Propuesto;;
+pixelmon:mint_impish;Menta agitada;Naturalezas;Mentas;6;20000;;Propuesto;;
+pixelmon:mint_jolly;Menta alegre;Naturalezas;Mentas;6;20000;;Propuesto;;
+pixelmon:mint_rash;Menta alocada;Naturalezas;Mentas;6;20000;;Propuesto;;
+pixelmon:mint_gentle;Menta amable;Naturalezas;Mentas;6;20000;;Propuesto;;
+pixelmon:mint_brave;Menta audaz;Naturalezas;Mentas;6;20000;;Propuesto;;
+pixelmon:mint_careful;Menta cauta;Naturalezas;Mentas;6;20000;;Propuesto;;
+pixelmon:mint_docile;Menta dócil;Naturalezas;Mentas;6;20000;;Propuesto;;
+pixelmon:mint_adamant;Menta firme;Naturalezas;Mentas;6;20000;;Propuesto;;
+pixelmon:mint_lax;Menta floja;Naturalezas;Mentas;6;20000;;Propuesto;;
+pixelmon:mint_hardy;Menta fuerte;Naturalezas;Mentas;6;20000;;Propuesto;;
+pixelmon:mint_sassy;Menta grosera;Naturalezas;Mentas;6;20000;;Propuesto;;
+pixelmon:mint_lonely;Menta huraña;Naturalezas;Mentas;6;20000;;Propuesto;;
+pixelmon:mint_naive;Menta ingenua;Naturalezas;Mentas;6;20000;;Propuesto;;
+pixelmon:mint_quiet;Menta mansa;Naturalezas;Mentas;6;20000;;Propuesto;;
+pixelmon:mint_timid;Menta miedosa;Naturalezas;Mentas;6;20000;;Propuesto;;
+pixelmon:mint_modest;Menta modesta;Naturalezas;Mentas;6;20000;;Propuesto;;
+pixelmon:mint_bold;Menta osada;Naturalezas;Mentas;6;20000;;Propuesto;;
+pixelmon:mint_relaxed;Menta plácida;Naturalezas;Mentas;6;20000;;Propuesto;;
+pixelmon:mint_naughty;Menta pícara;Naturalezas;Mentas;6;20000;;Propuesto;;
+pixelmon:mint_quirky;Menta rara;Naturalezas;Mentas;6;20000;;Propuesto;;
+pixelmon:mint_calm;Menta serena;Naturalezas;Mentas;6;20000;;Propuesto;;
+pixelmon:mint_serious;Menta seria;Naturalezas;Mentas;6;20000;;Propuesto;;
+pixelmon:mint_bashful;Menta tímida;Naturalezas;Mentas;6;20000;;Propuesto;;

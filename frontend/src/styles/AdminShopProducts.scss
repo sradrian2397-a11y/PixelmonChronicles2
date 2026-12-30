@@ -1,0 +1,24 @@
+.shop-admin-product-cell {
+ display:flex; align-items:center; gap:12px; min-width:190px;
+ > div {min-width:0; overflow-wrap:anywhere;}
+}
+.shop-admin-thumb {
+ width:48px; height:48px; flex:0 0 48px; border-radius:8px;
+ display:grid; place-items:center; background:#17131d; color:#aa84be;
+ border:1px solid rgba(187,133,208,.26);
+ img {width:100%;height:100%;object-fit:contain;padding:4px;}
+ svg {font-size:19px;}
+}
+.shop-admin-product-actions {display:flex;align-items:center;gap:8px;flex-wrap:wrap;}
+.shop-admin .shop-admin-delete, .chronicles-modal .shop-admin-delete {
+ display:inline-flex;align-items:center;justify-content:center;gap:6px;
+ color:#f8ccda;background:#492338;border:1px solid #aa5a7d;border-radius:8px;
+ padding:9px 12px;cursor:pointer;font-weight:700;
+ &:hover:not(:disabled){background:#702e4b;color:#fff;}
+ &:disabled{opacity:.55;cursor:not-allowed;}
+ &:focus-visible{outline:2px solid #ffbad3;outline-offset:2px;}
+}
+@media (max-width:600px){
+ .shop-admin-thumb{width:38px;height:38px;flex-basis:38px;}
+ .shop-admin-product-cell{gap:8px;min-width:155px;}
+}

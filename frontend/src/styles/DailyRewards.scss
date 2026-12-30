@@ -1,0 +1,23 @@
+.daily-rewards {
+  .daily-summary,.daily-nav { display:flex; justify-content:space-between; align-items:center; gap:.65rem; flex-wrap:wrap; margin:.75rem 0; color:#e7c2ef; font-size:.9rem; }
+  .daily-nav button { border:1px solid #79539b; border-radius:8px; background:#18141e; padding:.45rem .75rem; color:#e9c5f8; }
+  button:disabled { opacity:.5; cursor:not-allowed; }
+  .daily-notice,.daily-error { border:1px solid #79539b; border-radius:8px; padding:.6rem; font-size:.88rem; color:#e3c2ee; }
+  .daily-error { border-color:#f080a6; color:#ffb6cb; }
+  .daily-pending-link { border:0;background:none;color:#edbafa;text-decoration:underline; padding:0; margin:.2rem 0 .65rem; font-size:.9rem; }
+  .day-info p { line-height:1.45; color:#c7b7cc !important; }
+  .streak-row.completed .btn-claimed { white-space:normal; }
+}
+
+/* Secret rewards are legible, but never disclose names, images or quantities. */
+.daily-rewards .streak-row.daily-mystery {
+  opacity: 1;
+  background: linear-gradient(110deg,#25212b,#211e25);
+  border-color: #3e3548;
+  .day-number {color:#83728f;}
+  .day-info h4 {color:#c0afcb;}
+  .day-info p {color:#b4a1bf !important;}
+  .daily-mystery-label {display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap;}
+  .daily-mystery-label svg {color:#b99bd5;font-size:.85em;}
+  .day-action .btn-locked {color:#a397ae;border-color:#55485e;cursor:default;}
+}

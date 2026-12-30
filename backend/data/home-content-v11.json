@@ -1,0 +1,136 @@
+{
+  "intro": {
+    "title": "Bienvenidos, entrenadores",
+    "text": "Hola entrenadores, soy Arceus, el creador de todo, algunos ya sabréis quién soy pero los nuevos quizás no, han pasado muchas cosas así que os haré un breve resumen.\n\nTodo empezó cuando creé el multiverso. En el centro de este, en la oscuridad profunda, la maldad de todos los universos engendró un huevo de tonos muy oscuros que no reflejaba ni una pizca de luz. Ciertos hijos míos se rebelaron y me vi obligado a invocar a 12 personas para que pudieran prevenir el nacimiento de ese ser. Pero uno de mis hijos que se rebelaron fue a esa dimensión a entorpecer la misión que les encomendé a los Entrenadores: Darkrai, aquel al que le encargué la dimensión de las Pesadillas, ganó y con ello sumergió a los 12 Entrenadores en numerosas pesadillas. Con mi poder solo pude despertar a unos pocos e invocar a otros. Para ayudaros en esta misión, os pude enviar a mi hija Cresselia.\n\nPor ahora, trabajad en equipo. Despertad y pelead entre vosotros para pulir vuestras estrategias y fortalecer los lazos con vuestros compañeros.",
+    "published": true
+  },
+  "mods": {
+    "items": [
+      {
+        "name": "AddonsLib",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/addonslib",
+        "visible": true
+      },
+      {
+        "name": "Advancement Plaques",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/advancement-plaques",
+        "visible": true
+      },
+      {
+        "name": "AppleSkin",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/apple-skin",
+        "visible": true
+      },
+      {
+        "name": "Architectury API",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/architectury-api",
+        "visible": true
+      },
+      {
+        "name": "Pixelmon Reforged",
+        "url": "https://pixelmonmod.com/wiki/Main_Page",
+        "visible": true
+      },
+      {
+        "name": "Biomes O' Plenty",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty",
+        "visible": true
+      },
+      {
+        "name": "JEI",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/jei",
+        "visible": true
+      },
+      {
+        "name": "OptiFine",
+        "url": "https://optifine.net/downloads",
+        "visible": true
+      },
+      {
+        "name": "Xaero's Minimap",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap",
+        "visible": true
+      },
+      {
+        "name": "Xaero's World Map",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/xaeros-world-map",
+        "visible": true
+      },
+      {
+        "name": "Iron Chests",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/iron-chests",
+        "visible": true
+      },
+      {
+        "name": "Simple Voice Chat",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/simple-voice-chat",
+        "visible": true
+      },
+      {
+        "name": "Decimal Coins",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/decimal-coins",
+        "visible": true
+      },
+      {
+        "name": "Diagonal Fences",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/diagonal-fences",
+        "visible": true
+      },
+      {
+        "name": "Decorative Blocks",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/decorative-blocks",
+        "visible": true
+      },
+      {
+        "name": "Extra Utilities Reborn",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/extra-utilities-reborn",
+        "visible": true
+      }
+    ],
+    "packUrl": "/download/Mods_Pixelmon_Chronicles.zip",
+    "curseforgeCode": ""
+  },
+  "general": {
+    "text": "",
+    "published": false
+  },
+  "weekly": {
+    "weeks": [
+      {
+        "week": 1,
+        "text": "",
+        "published": false
+      },
+      {
+        "week": 2,
+        "text": "",
+        "published": false
+      },
+      {
+        "week": 3,
+        "text": "",
+        "published": false
+      },
+      {
+        "week": 4,
+        "text": "",
+        "published": false
+      },
+      {
+        "week": 5,
+        "text": "",
+        "published": false
+      },
+      {
+        "week": 6,
+        "text": "",
+        "published": false
+      },
+      {
+        "week": 7,
+        "text": "",
+        "published": false
+      }
+    ]
+  }
+}

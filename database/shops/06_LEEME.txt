@@ -1,0 +1,34 @@
+PIXELMON CHRONICLES 2 — Verificación de identidad de objetos y carrito
+
+No requiere migración SQL. No activa cobros ni RCON. El carrito sigue sin finalizar
+hasta que esté integrada la economía del juego. El endpoint de cotización vuelve
+a leer los productos de MariaDB usando sus IDs y el servidor genera una descripción
+de entrega exacta (registro, componentes, unidades y lotes). No acepta identificadores,
+comandos ni precios procedentes del navegador. La futura transacción debe volver a
+cotizar y guardar esa descripción; las órdenes todavía no se crean en este parche.
+
+Auditoría estática (catálogos 01 y 05, Pixelmon 9.4.3, Minecraft 1.21.1):
+549 identidades comerciales distintas: 295 simples, 25 Poké Balls, 229 MT Gen9.
+- Las 25 Poké Balls coinciden con la definición y traducción española del JAR.
+  40 tipos del JAR se permiten al seleccionar componentes, no se crean nuevos productos.
+- 229/229 MT coinciden con el identificador, los componentes de venta NPC, el orden
+  del enum Gen9TechnicalMachines y la traducción española exacta de cada movimiento.
+- Objetos simples Pixelmon: registro de objetos/modelo; guarderías, registro
+  de bloques/modelo/venta NPC. Los 11 simples de Minecraft: modelos del JAR facilitado.
+- El generador produce sintaxis de componentes de Minecraft 1.21.1 y conserva
+  la variante en cada lote de hasta 64 unidades. El servidor no se ha ejecutado aquí.
+
+Admin > Tiendas > Editar: aparece el comando previsto, sin ejecutarlo.
+Las identidades ya verificadas son inmutables: crear otro producto para cambiar
+el objeto. Se pueden editar nombre, precio, disponibilidad, imagen, etc.
+Un producto físico de ID/componentes no verificados solo puede ser borrador.
+Para mods adicionales nuevos se ampliará el manifiesto con sus JAR o registro real.
+Las llaves y servicios manuales no se convierten en comandos /give.
+
+Pruebas:
+  node --test backend/tests/itemDelivery.test.js backend/tests/shopRules.test.js
+Desde backend (para cargar su .env si existe):
+  node scripts/auditar-entregas.mjs
+La auditoría local es de solo lectura y falla si hay algún producto físico
+publicado no verificado. Los borradores incompletos se listan sin dar error.
+Reiniciar backend y frontend tras extraer los archivos.

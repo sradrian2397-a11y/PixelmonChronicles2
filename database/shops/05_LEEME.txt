@@ -1,0 +1,22 @@
+PIXELMON CHRONICLES 2 — Ampliación de catálogo y gestor de imágenes
+
+Requiere los parches previos de tiendas y sus ilustraciones WebP (01 y 03).
+Importar únicamente 05_catalogo_ampliado.sql; no reinstalar 01, 03 ni la limpieza.
+La migración inserta hasta 153 productos nuevos, y publica/reclasifica 12 borradores
+existentes. No toca coins, carrito, logins, compras, configuraciones de temporada
+ni productos de otras tiendas. Si un producto ya tiene el identificador y
+componentes equivalentes se conserva. Los 12 borradores solo se modifican si
+siguen sin publicar y pertenecen a la categoría anterior.
+Los precios originales NPC se conservan; los demás son propuestas ajustables.
+Competitivo y Crianza son subcategorías de Equipables y también filtros directos.
+Los equipables EV se muestran en EV y Equipables.
+Las megapiedras y cristales Z no se venden en esta ampliación.
+Todos los objetos de esta ampliación tienen WebP; Repartir experiencia y Compartir
+experiencia usan la textura original del mod. Las ilustraciones del parche 03
+se conservan. Fuentes detalladas en 05_fuentes_imagenes.txt.
+Admin > Imágenes > Objetos de tiendas: apunta a la carpeta img/shops/artwork.
+No se permite borrar imágenes de productos o recompensas mientras se utilicen.
+Las referencias conocidas se actualizan cuando cambia el nombre.
+Reiniciar backend y frontend de desarrollo después de extraer/importar.
+Producción: verificar almacenamiento persistente de archivos y rutas estáticas
+antes de habilitar edición de imágenes en el servidor desplegado.

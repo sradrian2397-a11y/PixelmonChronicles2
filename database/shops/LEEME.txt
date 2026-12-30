@@ -1,0 +1,34 @@
+Pixelmon Chronicles 2 — Catálogo y administración (entrega 1)
+
+Requisitos: últimos ZIP de temporadas, recompensas diarias, Pokédex y modales unificados instalados.
+Extraer en la raíz del proyecto. Ejecutar 01_catalogo.sql y después 02_verificacion.sql en s1_bot.
+Reiniciar el backend Node. Recargar el frontend.
+
+La migración crea tres tablas independientes: chronicles_shops, chronicles_shop_products,
+chronicles_shop_favorites. No cambia ni borra las tablas antiguas, monedas, carrito, recompensas o temporadas.
+Puede volver a ejecutarse: las claves únicas conservan las ediciones efectuadas desde administración.
+En una instalación inicial: 7 tiendas, 413 productos (287 publicados, 126 borradores), 229 MT de generación 9.
+Desbloqueos publicados: 235, 5, 19, 27, 1, 0 por semana. Los productos de semanas previas se acumulan.
+El número de borradores y publicados variará después de editar productos. Los precios sin confirmar
+se conservan como NULL, no como cero.
+
+Tiendas: http://localhost:3000/tiendas
+Admin: http://localhost:3000/admin/shops
+Carrito: http://localhost:3000/carrito
+
+Comprobar la temporada sin fecha: todos los productos publicados deben estar bloqueados.
+En Admin / Tiendas / Productos usar Vista previa de semana para simular la progresión sin cambiar
+el calendario real. Editar y recargar un producto de prueba; comprobar que conserva los valores.
+Los cambios de precio se reflejan en el catálogo, los favoritos se guardan en la base de datos.
+El carrito es local al navegador y a la cuenta: no ejecuta cobros, no crea compras ni entrega objetos.
+Los productos no disponibles no se pueden añadir. El botón de finalizar compra está deshabilitado.
+La integración transaccional, los límites individuales durante la compra y conversión 3:1 se harán
+en la fase de economía y entregas. No usar como sistema de compras de producción todavía.
+
+Los precios NPC provienen de los presets de Pixelmon 9.4.3 suministrados. No se asignan precios inventados
+a objetos sin precio NPC, Minecraft, mods ni servicios. Los objetos con semana no acordada quedan borradores.
+Las imágenes provienen de la biblioteca local y de los iconos del JAR proporcionado.
+Los filtros de cantidad y precio operan sobre precio unitario; el selector de formato calcula los packs.
+Las llaves conservan el desbloqueo del módulo diario existente (1, 2, 4 y 6).
+No se crea tienda Artifacts ni stock global. Waystones tiene un borrador de semana 2.
+Los identificadores y precios de mods deben confirmarse con sus JAR antes de publicar.

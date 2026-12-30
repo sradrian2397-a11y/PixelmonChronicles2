@@ -1,0 +1,16 @@
+.season-pokedex-private {
+ margin-top:1.5rem;
+ .season-pokedex-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.8rem;}
+ label {display:flex;flex-direction:column;gap:.35rem;}
+ select {width:100%;background:#1b1520;color:inherit;border:1px solid #705183;border-radius:8px;padding:.65rem;}
+ .season-pokedex-summary {display:flex;gap:.75rem;flex-wrap:wrap;font-size:.85rem;margin:1rem 0;}
+}
+.season-pokedex-preview {
+ margin:1rem 0;
+ summary {cursor:pointer;font-weight:600;margin-bottom:.75rem;}
+ .season-pokedex-table {overflow:auto;margin-top:.75rem;}
+ table {width:100%;border-collapse:collapse;font-size:.9rem;}
+ th,td {padding:.5rem;text-align:left;border-bottom:1px solid #70518355;}
+ button {background:#302238;color:inherit;border:1px solid #705183;border-radius:6px;padding:.4rem .8rem;}
+ button:disabled {opacity:.5;}
+}

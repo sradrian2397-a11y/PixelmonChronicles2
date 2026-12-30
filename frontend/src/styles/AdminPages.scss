@@ -75,15 +75,21 @@
             }
 
             .btn-edit {
-                color: #facc15;
-                border-color: #facc15;
-                &:hover { background: rgba(250, 204, 21, 0.1); }
+                color: #f5e5f7;
+                border-color: #a87ac7;
+                background: #392345;
+                border-radius: 8px;
+                &:hover { background: #512e62; color: #fff0ff; }
+                &:focus-visible { outline: 2px solid #e999da; outline-offset: 2px; }
             }
 
             .btn-delete {
-                color: #f56565;
-                border-color: #f56565;
-                &:hover { background: rgba(245, 101, 101, 0.1); }
+                color: #f7cce8;
+                border-color: #b86a9e;
+                background: #41243b;
+                border-radius: 8px;
+                &:hover { background: #60304f; color: #fff0ff; }
+                &:focus-visible { outline: 2px solid #e999da; outline-offset: 2px; }
             }
         }
     }
@@ -282,15 +288,21 @@
                 border-radius: 5px;
 
                 &.edit {
-                    color: #facc15;
-                    border-color: #facc15;
-                    &:hover { background: rgba(250, 204, 21, 0.1); }
+                    color: #f5e5f7;
+                    border-color: #a87ac7;
+                    background: #392345;
+                    border-radius: 8px;
+                    &:hover { background: #512e62; color: #fff0ff; }
+                    &:focus-visible { outline: 2px solid #e999da; outline-offset: 2px; }
                 }
 
                 &.delete {
-                    color: #f56565;
-                    border-color: #f56565;
-                    &:hover { background: rgba(245, 101, 101, 0.1); }
+                    color: #f7cce8;
+                    border-color: #b86a9e;
+                    background: #41243b;
+                    border-radius: 8px;
+                    &:hover { background: #60304f; color: #fff0ff; }
+                    &:focus-visible { outline: 2px solid #e999da; outline-offset: 2px; }
                 }
 
                 /* Estilo del botón Convertir */
@@ -301,6 +313,523 @@
                     &:hover { background: rgba(66, 153, 225, 0.1); }
                 }
             }
+        }
+    }
+}
+
+/* =======================================================
+   PANEL ADMIN RESPONSIVE
+   Se activa únicamente en las páginas con .admin-responsive.
+   ======================================================= */
+
+.admin-responsive {
+    padding-inline: clamp(8px, 2vw, 24px);
+
+    > .home-menu {
+        min-width: 0;
+        max-width: 100%;
+    }
+
+    .admin-title {
+        overflow-wrap: anywhere;
+        font-size: clamp(1.25rem, 3vw, 2rem);
+    }
+
+    .table-container {
+        width: 100%;
+        min-width: 0;
+        overflow-x: auto;
+        overscroll-behavior-x: contain;
+        -webkit-overflow-scrolling: touch;
+
+        &:focus-visible {
+            outline: 2px solid #ec4899;
+            outline-offset: 3px;
+        }
+    }
+
+    .admin-table-hint {
+        display: none;
+        color: #a0aec0;
+        font-size: 0.8rem;
+        margin: 0 0 10px;
+    }
+
+    /* El modal debe caber también con poca altura o teclado abierto. */
+    .modal-overlay {
+        inset: 0;
+        width: auto;
+        height: auto;
+        padding: 12px;
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        z-index: 100000;
+    }
+
+    .modal-content {
+        width: 100%;
+        min-width: 0;
+        max-height: calc(100vh - 24px);
+        max-height: calc(100dvh - 24px);
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        padding: clamp(16px, 3vw, 30px);
+        overflow-wrap: anywhere;
+
+        .form-group {
+            min-width: 0;
+
+            label {
+                display: block;
+                text-align: left;
+            }
+
+            input, select {
+                min-width: 0;
+                max-width: 100%;
+                min-height: 44px;
+                font-size: 1rem;
+            }
+        }
+
+        .modal-actions {
+            flex-wrap: wrap;
+
+            button {
+                min-height: 44px;
+            }
+        }
+
+        .admin-delete-title {
+            color: #f56565 !important;
+        }
+    }
+
+    @media (max-width: 1199.98px) {
+        .admin-table-hint {
+            display: block;
+        }
+    }
+
+    @media (max-width: 767.98px) {
+        > .home-menu {
+            border-width: 3px;
+            border-radius: 20px;
+        }
+
+        .admin-title {
+            margin-bottom: 16px;
+        }
+
+        .modal-content .modal-actions {
+            gap: 8px;
+            padding-top: 12px;
+            margin-top: 12px;
+        }
+    }
+}
+
+/* --- TABLA DE USUARIOS --- */
+.admin-users-page {
+    .admin-users-table {
+        min-width: 1000px;
+
+        th, td {
+            padding: 12px;
+            vertical-align: middle;
+            white-space: nowrap;
+        }
+
+        td:first-child {
+            max-width: 220px;
+            white-space: normal;
+            overflow-wrap: anywhere;
+        }
+
+        .actions {
+            button {
+                min-height: 44px;
+            }
+        }
+    }
+
+    @media (max-width: 767.98px) {
+        .admin-users-table {
+            th, td {
+                padding: 10px;
+            }
+        }
+    }
+}
+
+
+/* --- CATÁLOGO DE GACHAPÓN --- */
+.admin-gacha-page {
+    .admin-gacha-table {
+        min-width: 860px;
+
+        th, td {
+            padding: 12px;
+            vertical-align: middle;
+        }
+
+        th, td:not(.gacha-item-name):not(.gacha-item-image):not(.gacha-item-command) {
+            white-space: nowrap;
+        }
+
+        .gacha-item-name,
+        .gacha-item-image {
+            max-width: 200px;
+            overflow-wrap: anywhere;
+        }
+
+        .gacha-item-command {
+            width: 35%;
+            text-align: left;
+            font-size: 0.8rem;
+            color: #a78bfa;
+
+            code {
+                display: block;
+                max-width: 100%;
+                white-space: normal;
+                overflow-wrap: anywhere;
+                font-size: inherit;
+                color: inherit;
+            }
+        }
+
+        .actions button {
+            min-height: 44px;
+        }
+    }
+
+    .gacha-image-preview {
+        max-width: 100%;
+        height: auto;
+        max-height: 60px;
+        object-fit: contain;
+        border: 1px solid #6d28d9;
+        border-radius: 8px;
+        padding: 5px;
+        background: #111;
+    }
+
+    .btn-add {
+        max-width: 100%;
+        min-height: 44px;
+        white-space: normal;
+    }
+
+    @media (max-width: 767.98px) {
+        .admin-gacha-table {
+            th, td {
+                padding: 10px;
+            }
+        }
+    }
+}
+
+
+/* --- RECOMPENSAS DEL LOGIN DIARIO --- */
+.admin-streak-page {
+    .admin-streak-table {
+        min-width: 580px;
+
+        th, td {
+            padding: 12px;
+            vertical-align: middle;
+        }
+
+        th:first-child, th:last-child, td:first-child {
+            white-space: nowrap;
+        }
+
+        .streak-reward-text {
+            width: 35%;
+            overflow-wrap: anywhere;
+        }
+
+        .streak-reward-data {
+            width: 40%;
+
+            code {
+                display: block;
+                max-width: 100%;
+                white-space: normal;
+                overflow-wrap: anywhere;
+                color: #a78bfa;
+            }
+        }
+
+        .actions button {
+            min-height: 44px;
+        }
+    }
+
+    .btn-add {
+        max-width: 100%;
+        min-height: 44px;
+        white-space: normal;
+    }
+
+    @media (min-width: 768px) {
+        .admin-table-hint {
+            display: none;
+        }
+    }
+
+    @media (max-width: 767.98px) {
+        .admin-streak-table {
+            th, td {
+                padding: 10px;
+            }
+
+            .actions {
+                flex-direction: column;
+                align-items: stretch;
+                gap: 6px;
+            }
+        }
+    }
+
+    .modal-content .form-group {
+        margin-bottom: 12px;
+    }
+}
+
+
+/* --- GESTOR DE IMÁGENES --- */
+.admin-images-page {
+    .admin-images-toolbar {
+        min-width: 0;
+
+        .image-category-filter {
+            min-width: 0;
+            max-width: 100%;
+            flex: 0 1 auto;
+
+            label {
+                flex-shrink: 0;
+            }
+
+            select {
+                width: 200px;
+                max-width: 100%;
+                min-width: 0;
+                min-height: 44px;
+                font-size: 1rem;
+            }
+        }
+
+        .image-add-button {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            max-width: 100%;
+            min-height: 44px;
+            white-space: normal;
+        }
+    }
+
+    .images-grid {
+        grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr));
+        gap: clamp(10px, 2vw, 20px);
+        min-width: 0;
+
+        .image-card {
+            min-width: 0;
+
+            img {
+                height: clamp(130px, 15vw, 180px);
+                max-width: 100%;
+            }
+
+            .image-info {
+                flex: 1;
+                min-width: 0;
+                padding: 12px;
+
+                .filename {
+                    white-space: normal;
+                    overflow-wrap: anywhere;
+                    overflow: visible;
+                    text-overflow: clip;
+                }
+
+                .image-actions {
+                    margin-top: auto;
+
+                    .row-buttons {
+                        flex-wrap: wrap;
+                        gap: 8px;
+                    }
+
+                    .btn-icon {
+                        flex: 1 1 72px;
+                        min-width: 0;
+                        min-height: 44px;
+                        overflow-wrap: anywhere;
+                    }
+
+                    .btn-icon.convert {
+                        flex: 0 0 auto;
+                    }
+                }
+            }
+        }
+    }
+
+    .modal-content {
+        .admin-image-convert-title {
+            color: #4299e1 !important;
+        }
+
+        input[type="file"] {
+            overflow: hidden;
+            max-width: 100%;
+        }
+
+        .selected-image-filename {
+            display: block;
+            margin-top: 6px;
+            color: #a0aec0;
+            overflow-wrap: anywhere;
+        }
+    }
+
+    @media (max-width: 575.98px) {
+        .admin-images-toolbar {
+            flex-direction: column;
+            align-items: stretch !important;
+
+            .image-category-filter {
+                flex-direction: column;
+                align-items: stretch !important;
+                gap: 8px !important;
+                width: 100%;
+
+                label { text-align: left; }
+                select { width: 100%; }
+            }
+
+            .image-add-button {
+                width: 100%;
+            }
+        }
+
+        .images-grid {
+            grid-template-columns: repeat(auto-fill, minmax(min(100%, 150px), 1fr));
+
+            .image-card {
+                img {
+                    height: 130px;
+                    padding: 10px;
+                }
+
+                .image-info {
+                    padding: 8px;
+
+                    .image-actions .row-buttons {
+                        flex-direction: column;
+
+                        .btn-icon {
+                            flex: 0 0 auto;
+                            width: 100%;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+
+/* --- BUSCADOR DEL GESTOR DE IMÁGENES --- */
+.admin-images-page {
+    .image-search {
+        width: 100%;
+        min-width: 0;
+        margin-top: 20px;
+        text-align: left;
+
+        label {
+            display: block;
+            color: #e0aaff;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .image-search-field {
+            position: relative;
+            display: flex;
+            align-items: center;
+            min-width: 0;
+
+            .image-search-icon {
+                position: absolute;
+                left: 14px;
+                color: #a0aec0;
+                pointer-events: none;
+            }
+
+            input {
+                width: 100%;
+                min-width: 0;
+                min-height: 48px;
+                padding: 10px 48px 10px 42px;
+                border: 1px solid #6d28d9;
+                border-radius: 10px;
+                font-size: 1rem;
+
+                &::placeholder {
+                    color: #a0aec0;
+                }
+
+                &:focus {
+                    border-color: #ec4899;
+                    box-shadow: 0 0 8px rgba(236, 72, 153, 0.4);
+                }
+
+                &::-webkit-search-cancel-button {
+                    display: none;
+                }
+            }
+
+            .image-search-clear {
+                position: absolute;
+                right: 3px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                width: 42px;
+                height: 42px;
+                border: 0;
+                border-radius: 8px;
+                background: transparent;
+                color: #a0aec0;
+                cursor: pointer;
+
+                &:hover,
+                &:focus-visible {
+                    color: #ec4899;
+                    background: rgba(236, 72, 153, 0.1);
+                }
+            }
+        }
+
+        .image-search-count {
+            margin-top: 8px;
+            color: #a0aec0;
+            font-size: 0.85rem;
+            overflow-wrap: anywhere;
+        }
+    }
+
+    @media (max-width: 575.98px) {
+        .image-search-field input {
+            font-size: 1rem;
         }
     }
 }

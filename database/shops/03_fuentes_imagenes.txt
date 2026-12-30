@@ -1,0 +1,127 @@
+FUENTES DE LAS IMÁGENES DEL CATÁLOGO
+Imágenes suministradas por el usuario y archivos de WikiDex (Pokémon © sus titulares).
+Las guarderías se muestran con el modelo y las texturas del mod proporcionado.
+No sustituye ni borra las imágenes antiguas.
+
+antidote.webp | Imagen aportada por el usuario: Antdoto.webp
+awakening.webp | Imagen aportada por el usuario: Despertar.webp
+beast_ball.webp | Imagen aportada por el usuario: EnteBall.webp
+big_malasada.webp | https://www.wikidex.net/wiki/Malasada_maxi | https://images.wikidexcdn.net/mwuploads/wikidex/f/f2/latest/20170714152415/Malasada_maxi_%28Dream_World%29.png
+black_day_care.webp | Modelo y texturas originales del JAR Pixelmon 9.4.3 aportado por el usuario; render de catálogo
+blue_day_care.webp | Modelo y texturas originales del JAR Pixelmon 9.4.3 aportado por el usuario; render de catálogo
+brown_day_care.webp | Modelo y texturas originales del JAR Pixelmon 9.4.3 aportado por el usuario; render de catálogo
+burn_heal.webp | Imagen aportada por el usuario: Antiquemar.webp
+calcium.webp | https://www.wikidex.net/wiki/Calcio | https://images.wikidexcdn.net/mwuploads/wikidex/5/50/latest/20230102194338/Calcio_EP.png
+carbos.webp | https://www.wikidex.net/wiki/Carburante | https://images.wikidexcdn.net/mwuploads/wikidex/0/06/latest/20230102194312/Carburante_EP.png
+casteliacone.webp | Imagen aportada por el usuario: Porcehelado.webp
+cyan_day_care.webp | Modelo y texturas originales del JAR Pixelmon 9.4.3 aportado por el usuario; render de catálogo
+dawn_stone.webp | https://www.wikidex.net/wiki/Piedra_alba | https://images.wikidexcdn.net/mwuploads/wikidex/c/c7/latest/20230106130844/Piedra_alba_EP.png
+dire_hit.webp | https://www.wikidex.net/wiki/Cr%C3%ADtico_X | https://images.wikidexcdn.net/mwuploads/wikidex/9/91/latest/20230404193730/Cr%C3%ADtico_X_EP.png
+dive_ball.webp | Imagen aportada por el usuario: BuceoBall.webp
+dream_ball.webp | Imagen aportada por el usuario: EnsueoBall.webp
+dusk_ball.webp | Imagen aportada por el usuario: OcasoBall.webp
+dusk_stone.webp | https://www.wikidex.net/wiki/Piedra_noche | https://images.wikidexcdn.net/mwuploads/wikidex/2/2f/latest/20230106130820/Piedra_noche_EP.png
+elixir.webp | https://www.wikidex.net/wiki/Elixir | https://images.wikidexcdn.net/mwuploads/wikidex/5/5b/latest/20231026184933/Elixir_EP.png
+energy_powder.webp | Imagen aportada por el usuario: PolvoEnerga.webp
+energy_root.webp | Imagen aportada por el usuario: RazEnerga.webp
+ether.webp | https://www.wikidex.net/wiki/%C3%89ter | https://images.wikidexcdn.net/mwuploads/wikidex/8/89/latest/20230126174204/%C3%89ter_EP.png
+fast_ball.webp | Imagen aportada por el usuario: RapidBall.webp
+fire_stone.webp | https://www.wikidex.net/wiki/Piedra_fuego | https://images.wikidexcdn.net/mwuploads/wikidex/e/eb/latest/20230106130317/Piedra_Fuego_EP.png
+fresh_water.webp | Imagen aportada por el usuario: AguaFresca.webp
+friend_ball.webp | Imagen aportada por el usuario: AmigoBall.webp
+full_heal.webp | Imagen aportada por el usuario: CuraTotal.webp
+full_restore.webp | Imagen aportada por el usuario: RestaurarTodo.webp
+gray_day_care.webp | Modelo y texturas originales del JAR Pixelmon 9.4.3 aportado por el usuario; render de catálogo
+great_ball.webp | https://www.wikidex.net/wiki/Super_Ball | https://images.wikidexcdn.net/mwuploads/wikidex/thumb/5/57/latest/20231226203004/Super_Ball_%28Ilustraci%C3%B3n%29.png/300px-Super_Ball_%28Ilustraci%C3%B3n%29.png
+green_day_care.webp | Modelo y texturas originales del JAR Pixelmon 9.4.3 aportado por el usuario; render de catálogo
+guard_spec.webp | https://www.wikidex.net/wiki/Protecci%C3%B3n_X | https://images.wikidexcdn.net/mwuploads/wikidex/3/3b/latest/20230209202430/Protecci%C3%B3n_X_EP.png
+heal_ball.webp | Imagen aportada por el usuario: SanaBall.webp
+heal_powder.webp | Imagen aportada por el usuario: PolvoCuracin.webp
+heavy_ball.webp | Imagen aportada por el usuario: PesoBall.webp
+hp_up.webp | https://www.wikidex.net/wiki/M%C3%A1s_PS | https://images.wikidexcdn.net/mwuploads/wikidex/5/5b/latest/20230102194214/M%C3%A1s_PS_EP.png
+hyper_potion.webp | Imagen aportada por el usuario: Hiperpocin.webp
+ice_heal.webp | Imagen aportada por el usuario: Antihielo.webp
+ice_stone.webp | https://www.wikidex.net/wiki/Piedra_hielo | https://images.wikidexcdn.net/mwuploads/wikidex/b/be/latest/20230106130433/Piedra_hielo_EP.png
+iron.webp | https://www.wikidex.net/wiki/Hierro | https://images.wikidexcdn.net/mwuploads/wikidex/3/3f/latest/20230102194253/Hierro_EP.png
+lava_cookie.webp | Imagen aportada por el usuario: GalletaLava.webp
+leaf_stone.webp | https://www.wikidex.net/wiki/Piedra_hoja | https://images.wikidexcdn.net/mwuploads/wikidex/8/85/latest/20230106130605/Piedra_hoja_EP.png
+lemonade.webp | Imagen aportada por el usuario: Limonada.webp
+level_ball.webp | Imagen aportada por el usuario: NivelBall.webp
+light_blue_day_care.webp | Modelo y texturas originales del JAR Pixelmon 9.4.3 aportado por el usuario; render de catálogo
+light_gray_day_care.webp | Modelo y texturas originales del JAR Pixelmon 9.4.3 aportado por el usuario; render de catálogo
+lime_day_care.webp | Modelo y texturas originales del JAR Pixelmon 9.4.3 aportado por el usuario; render de catálogo
+love_ball.webp | Imagen aportada por el usuario: AmorBall.webp
+lumiose_galette.webp | Imagen aportada por el usuario: GaletteLuminalia.webp
+lure_ball.webp | Imagen aportada por el usuario: CeboBall.webp
+luxury_ball.webp | Imagen aportada por el usuario: LujoBall.webp
+magenta_day_care.webp | Modelo y texturas originales del JAR Pixelmon 9.4.3 aportado por el usuario; render de catálogo
+master_ball.webp | Imagen aportada por el usuario: masterball.webp
+max_elixir.webp | https://www.wikidex.net/wiki/Elixir_m%C3%A1ximo | https://images.wikidexcdn.net/mwuploads/wikidex/5/53/latest/20230404194135/Elixir_m%C3%A1ximo_EP.png
+max_ether.webp | https://www.wikidex.net/wiki/%C3%89ter_m%C3%A1ximo | https://images.wikidexcdn.net/mwuploads/wikidex/0/01/latest/20230404193930/%C3%89ter_m%C3%A1ximo_EP.png
+max_potion.webp | Imagen aportada por el usuario: pocion_max.webp
+max_revive.webp | Imagen aportada por el usuario: RevivirMximo.webp
+mint_adamant.webp | https://www.wikidex.net/wiki/Menta_firme | https://images.wikidexcdn.net/mwuploads/wikidex/a/ae/latest/20230102193234/Menta_roja_EP.png
+mint_jolly.webp | https://www.wikidex.net/wiki/Menta_alegre | https://images.wikidexcdn.net/mwuploads/wikidex/f/f7/latest/20230102192136/Menta_verde_EP.png
+mint_modest.webp | https://www.wikidex.net/wiki/Menta_modesta | https://images.wikidexcdn.net/mwuploads/wikidex/6/65/latest/20230102193920/Menta_cian_EP.png
+mint_timid.webp | https://www.wikidex.net/wiki/Menta_miedosa | https://images.wikidexcdn.net/mwuploads/wikidex/f/f7/latest/20230102192136/Menta_verde_EP.png
+moomoo_milk.webp | Imagen aportada por el usuario: LecheMu-mu.webp
+moon_ball.webp | Imagen aportada por el usuario: LunaBall.webp
+moon_stone.webp | https://www.wikidex.net/wiki/Piedra_lunar | https://images.wikidexcdn.net/mwuploads/wikidex/4/40/latest/20230106130527/Piedra_lunar_EP.png
+nest_ball.webp | Imagen aportada por el usuario: NidoBall.webp
+net_ball.webp | Imagen aportada por el usuario: MallaBall.webp
+old_gateau.webp | Imagen aportada por el usuario: Barritaplus.webp
+orange_day_care.webp | Modelo y texturas originales del JAR Pixelmon 9.4.3 aportado por el usuario; render de catálogo
+paralyze_heal.webp | Imagen aportada por el usuario: Antiparalizador.webp
+pink_day_care.webp | Modelo y texturas originales del JAR Pixelmon 9.4.3 aportado por el usuario; render de catálogo
+poke_ball.webp | Imagen aportada por el usuario: pokeball.webp
+potion.webp | Imagen aportada por el usuario: pocion.webp
+pp_max.webp | https://www.wikidex.net/wiki/PP_M%C3%A1ximos | https://images.wikidexcdn.net/mwuploads/wikidex/7/7e/latest/20230102194516/PP_m%C3%A1ximos_EP.png
+pp_up.webp | https://www.wikidex.net/wiki/M%C3%A1s_PP | https://images.wikidexcdn.net/mwuploads/wikidex/7/72/latest/20230102194448/M%C3%A1s_PP_EP.png
+premier_ball.webp | Imagen aportada por el usuario: HonorBall.webp
+protein.webp | https://www.wikidex.net/wiki/Prote%C3%ADna | https://images.wikidexcdn.net/mwuploads/wikidex/0/0b/latest/20230102194239/Prote%C3%ADna_EP.png
+purple_day_care.webp | Modelo y texturas originales del JAR Pixelmon 9.4.3 aportado por el usuario; render de catálogo
+quick_ball.webp | Imagen aportada por el usuario: VelozBall.webp
+rage_candy_bar.webp | https://www.wikidex.net/wiki/Caramelo_furia | https://images.wikidexcdn.net/mwuploads/wikidex/8/8f/latest/20140118200532/Caramelo_furia_%28Dream_World%29.png
+red_day_care.webp | Modelo y texturas originales del JAR Pixelmon 9.4.3 aportado por el usuario; render de catálogo
+repeat_ball.webp | Imagen aportada por el usuario: AcopioBall.webp
+revival_herb.webp | Imagen aportada por el usuario: HierbaRevivir.webp
+revive.webp | Imagen aportada por el usuario: Revivir.webp
+safari_ball.webp | Imagen aportada por el usuario: SafariBall.webp
+shalour_sable.webp | https://www.wikidex.net/wiki/Galleta_Yantra | https://images.wikidexcdn.net/mwuploads/wikidex/b/be/latest/20230126180742/Galleta_Yantra_EP.png
+shiny_stone.webp | https://www.wikidex.net/wiki/Piedra_d%C3%ADa | https://images.wikidexcdn.net/mwuploads/wikidex/2/2e/latest/20230106130754/Piedra_d%C3%ADa_EP.png
+soda_pop.webp | Imagen aportada por el usuario: Refresco.webp
+sport_ball.webp | https://www.wikidex.net/wiki/Competi_Ball | https://images.wikidexcdn.net/mwuploads/wikidex/5/59/latest/20230103133637/Competi_Ball_EP.png
+sun_stone.webp | https://www.wikidex.net/wiki/Piedra_solar | https://images.wikidexcdn.net/mwuploads/wikidex/1/13/latest/20230106130543/Piedra_solar_EP.png
+super_potion.webp | Imagen aportada por el usuario: Superpocin.webp
+thunder_stone.webp | https://www.wikidex.net/wiki/Piedra_trueno | https://images.wikidexcdn.net/mwuploads/wikidex/3/30/latest/20230106130335/Piedra_trueno_EP.png
+timer_ball.webp | Imagen aportada por el usuario: TurnoBall.webp
+tm9_blank.webp | Textura original del mod aportada por el usuario (sin ilustración oficial equivalente)
+ultra_ball.webp | Imagen aportada por el usuario: ultraball.webp
+water_stone.webp | https://www.wikidex.net/wiki/Piedra_agua | https://images.wikidexcdn.net/mwuploads/wikidex/1/14/latest/20230106130249/Piedra_agua_EP.png
+white_day_care.webp | Modelo y texturas originales del JAR Pixelmon 9.4.3 aportado por el usuario; render de catálogo
+x_accuracy.webp | https://www.wikidex.net/wiki/Precisi%C3%B3n_X | https://images.wikidexcdn.net/mwuploads/wikidex/d/d8/latest/20230125023712/Precisi%C3%B3n_X_EP.png
+x_attack.webp | https://www.wikidex.net/wiki/Ataque_X | https://images.wikidexcdn.net/mwuploads/wikidex/2/2a/latest/20230125023830/Ataque_X_EP.png
+x_defense.webp | https://www.wikidex.net/wiki/Defensa_X | https://images.wikidexcdn.net/mwuploads/wikidex/2/2a/latest/20231206140137/Defensa_X_EP.png
+x_special_attack.webp | https://www.wikidex.net/wiki/Ataque_especial_X | https://images.wikidexcdn.net/mwuploads/wikidex/d/d3/latest/20231206140226/Ataque_Especial_X_EP.png
+x_special_defense.webp | https://www.wikidex.net/wiki/Defensa_especial_X | https://images.wikidexcdn.net/mwuploads/wikidex/a/a3/latest/20230405205329/Defensa_especial_X_EP.png
+x_speed.webp | https://www.wikidex.net/wiki/Velocidad_X | https://images.wikidexcdn.net/mwuploads/wikidex/f/fb/latest/20230125023948/Velocidad_X_EP.png
+yellow_day_care.webp | Modelo y texturas originales del JAR Pixelmon 9.4.3 aportado por el usuario; render de catálogo
+zinc.webp | https://www.wikidex.net/wiki/Zinc | https://images.wikidexcdn.net/mwuploads/wikidex/9/95/latest/20230102194422/Zinc_EP.png
+tm_bug.webp | https://www.wikidex.net/wiki/MT | https://images.wikidexcdn.net/mwuploads/wikidex/3/34/latest/20230115172533/MT_tipo_bicho_EP.png
+tm_dark.webp | https://www.wikidex.net/wiki/MT | https://images.wikidexcdn.net/mwuploads/wikidex/1/1e/latest/20230115172416/MT_tipo_siniestro_EP.png
+tm_dragon.webp | https://www.wikidex.net/wiki/MT | https://images.wikidexcdn.net/mwuploads/wikidex/b/b6/latest/20230115172330/MT_tipo_drag%C3%B3n_EP.png
+tm_electric.webp | https://www.wikidex.net/wiki/MT | https://images.wikidexcdn.net/mwuploads/wikidex/0/0f/latest/20230115172106/MT_tipo_el%C3%A9ctrico_EP.png
+tm_fairy.webp | https://www.wikidex.net/wiki/MT | https://images.wikidexcdn.net/mwuploads/wikidex/8/81/latest/20230115172438/MT_tipo_hada_EP.png
+tm_fighting.webp | https://www.wikidex.net/wiki/MT | https://images.wikidexcdn.net/mwuploads/wikidex/8/86/latest/20230115172652/MT_tipo_lucha_EP.png
+tm_fire.webp | https://www.wikidex.net/wiki/MT | https://images.wikidexcdn.net/mwuploads/wikidex/6/63/latest/20230115172030/MT_tipo_fuego_EP.png
+tm_flying.webp | https://www.wikidex.net/wiki/MT | https://images.wikidexcdn.net/mwuploads/wikidex/7/76/latest/20230115172752/MT_tipo_volador_EP.png
+tm_ghost.webp | https://www.wikidex.net/wiki/MT | https://images.wikidexcdn.net/mwuploads/wikidex/c/c0/latest/20230115172557/MT_tipo_fantasma_EP.png
+tm_grass.webp | https://www.wikidex.net/wiki/MT | https://images.wikidexcdn.net/mwuploads/wikidex/a/a4/latest/20230115171958/MT_tipo_planta_EP.png
+tm_ground.webp | https://www.wikidex.net/wiki/MT | https://images.wikidexcdn.net/mwuploads/wikidex/4/4a/latest/20230115172719/MT_tipo_tierra_EP.png
+tm_ice.webp | https://www.wikidex.net/wiki/MT | https://images.wikidexcdn.net/mwuploads/wikidex/1/13/latest/20230115172204/MT_tipo_hielo_EP.png
+tm_normal.webp | https://www.wikidex.net/wiki/MT | https://images.wikidexcdn.net/mwuploads/wikidex/8/81/latest/20230115172628/MT_tipo_normal_EP.png
+tm_poison.webp | https://www.wikidex.net/wiki/MT | https://images.wikidexcdn.net/mwuploads/wikidex/e/e7/latest/20230115172738/MT_tipo_veneno_EP.png
+tm_psychic.webp | https://www.wikidex.net/wiki/MT | https://images.wikidexcdn.net/mwuploads/wikidex/c/c9/latest/20230115172234/MT_tipo_ps%C3%ADquico_EP.png
+tm_rock.webp | https://www.wikidex.net/wiki/MT | https://images.wikidexcdn.net/mwuploads/wikidex/6/6c/latest/20230115172819/MT_tipo_roca_EP.png
+tm_steel.webp | https://www.wikidex.net/wiki/MT | https://images.wikidexcdn.net/mwuploads/wikidex/e/e1/latest/20230115172516/MT_tipo_acero_EP.png
+tm_water.webp | https://www.wikidex.net/wiki/MT | https://images.wikidexcdn.net/mwuploads/wikidex/5/58/latest/20230115172135/MT_tipo_agua_EP.png

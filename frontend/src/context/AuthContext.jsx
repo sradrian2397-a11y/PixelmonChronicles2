@@ -23,7 +23,7 @@ export const AuthProvider = ({ children }) => {
             .then((response) => {
                 setUser(response.data.user);
                 setIsAuthenticated(true);
-                localStorage.setItem('user', JSON.stringify(response.data.user));
+                localStorage.setItem('user', JSON.stringify({id:response.data.user.id,username:response.data.user.username,rol:response.data.user.rol}));
             })
             .catch(() => {
                 setUser(null);
@@ -36,14 +36,15 @@ export const AuthProvider = ({ children }) => {
     const login = (userData) => {
         setUser(userData);
         setIsAuthenticated(true);
-        localStorage.setItem('user', JSON.stringify(userData));
+        localStorage.setItem('user', JSON.stringify({id:userData.id,username:userData.username,rol:userData.rol}));
     };
 
     const logout = async () => {
         try {
             await axios.post(`${ENV.REACT_APP_BACKEND_URL}/api/auth/logout`, {}, { withCredentials: true });
         } catch (e) {
-            console.error('Error al cerrar sesión:', e);
+            window.alert('No se pudo cerrar la sesión en el servidor. Inténtalo de nuevo.');
+            return;
         }
         setUser(null);
         setIsAuthenticated(false);

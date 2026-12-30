@@ -1,0 +1,53 @@
+Productos NO publicados del catálogo inicial que aún no tienen ilustración asignada por este parche:
+Curri con Legumbres | pixelmon:dish_curry_beans
+Curri con Huevo Duro | pixelmon:dish_curry_boiled_egg
+Curri con Huesos | pixelmon:dish_curry_bone
+Curri con hamburguesas | pixelmon:dish_curry_burger
+Curri con Queso | pixelmon:dish_curry_cheese
+Curri al Coco | pixelmon:dish_curry_coconut
+Curri con Nata | pixelmon:dish_curry_cream
+Curri Decorado | pixelmon:dish_curry_decorative
+Curri con Frituras | pixelmon:dish_curry_fried_food
+Curri Gigamax | pixelmon:dish_curry_gigantamix
+Curri con fideos instantáneos | pixelmon:dish_curry_instant_noodle
+Curri Gourmet | pixelmon:dish_curry_juicy
+Curry de setas variadas | pixelmon:dish_curry_mushroom
+Curri con Pasta | pixelmon:dish_curry_pasta
+Curri con Patatas | pixelmon:dish_curry_potato
+Curri a la Marinera | pixelmon:dish_curry_rich
+Curri con Verduras | pixelmon:dish_curry_salad
+Curri con Salchichas | pixelmon:dish_curry_sausage
+Curri Especiado | pixelmon:dish_curry_seasoned
+Curri con Cola a la Parrilla | pixelmon:dish_curry_smoke_poke
+Curri con Pan Tostado | pixelmon:dish_curry_toast
+Curri Tropical | pixelmon:dish_curry_tropical
+Carta aérea | pixelmon:pokemail_air
+Carta flores | pixelmon:pokemail_bloom
+Carta pared | pixelmon:pokemail_brick
+Carta puente F | pixelmon:pokemail_bridged
+Carta puente P | pixelmon:pokemail_bridgem
+Carta puente S | pixelmon:pokemail_bridges
+Carta puente V | pixelmon:pokemail_bridgev
+Carta pompas | pixelmon:pokemail_bubble
+Carta sueño | pixelmon:pokemail_dream
+Carta fabulosa | pixelmon:pokemail_fab
+Carta favoritos | pixelmon:pokemail_favored
+Carta fuego | pixelmon:pokemail_flame
+Carta brillo | pixelmon:pokemail_glitter
+Carta hierba | pixelmon:pokemail_grass
+Carta inicial | pixelmon:pokemail_greet
+Carta corazón | pixelmon:pokemail_heart
+Carta Pregunta | pixelmon:pokemail_inquiry
+Carta gustos | pixelmon:pokemail_like
+Carta imán | pixelmon:pokemail_mech
+Carta mosaico | pixelmon:pokemail_mosaic
+Carta naranja | pixelmon:pokemail_orange
+Carta respuesta | pixelmon:pokemail_reply
+Carta retro | pixelmon:pokemail_retro
+Carta invitar | pixelmon:pokemail_rsvp
+Carta nieve | pixelmon:pokemail_snow
+Carta sideral | pixelmon:pokemail_space
+Carta acero | pixelmon:pokemail_steel
+Carta gracias | pixelmon:pokemail_thanks
+Carta ola | pixelmon:pokemail_wave
+Carta madera | pixelmon:pokemail_wood
